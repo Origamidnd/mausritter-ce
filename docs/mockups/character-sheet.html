@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mausritter CE — макет листа мыши</title>
+<!--
+  Design plan
+  Subject: one mouse adventurer's sheet. Its job: show at a glance what the mouse holds,
+  wears and carries; stats and history are secondary.
+  Palette: Ledger #E4E2D6 (cool grey paper), Card #F8F6EE, Oak-gall ink #29241E,
+           Faded ink #6E665A, Moss #56613A (accent: active, roll), Wax #8E2F2A (damage, failure),
+           Thread #B49A6B (stitching).
+  Type: Kurale (display: name, numbers, card titles; has Cyrillic), Alegreya Sans (body),
+        Alegreya Sans SC (labels).
+  Signature: inventory regions as stitched linen pockets with sewn-on name tags.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans+SC:wght@500;700&family=Kurale&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ledger: #e4e2d6;
+    --card: #f8f6ee;
+    --ink: #29241e;
+    --faded: #6e665a;
+    --moss: #56613a;
+    --wax: #8e2f2a;
+    --thread: #b49a6b;
+    --linen: #d9d5c4;
+    --cell: 120px;
+    --gap: 10px;
+    --display: "Kurale", Georgia, serif;
+    --body: "Alegreya Sans", "Segoe UI", sans-serif;
+    --label: "Alegreya Sans SC", "Alegreya Sans", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: start center;
+    padding: 32px 12px;
+    background: #3a3631;
+    font-family: var(--body);
+    color: var(--ink);
+  }
+
+  .toolbar {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 4px;
+  }
+
+  .toolbar button {
+    font: 600 13px var(--label);
+    padding: 4px 10px;
+    border: 1px solid #000;
+    background: #57514a;
+    color: #eee;
+    cursor: pointer;
+  }
+
+  .toolbar button[aria-pressed="true"] { background: var(--card); color: var(--ink); }
+
+  /* Foundry window frame, roughly as v14 draws it */
+  .window {
+    width: 780px;
+    max-width: 100%;
+    background: #1d1b18;
+    border-radius: 6px;
+    box-shadow: 0 10px 40px rgb(0 0 0 / 0.5);
+    overflow: hidden;
+  }
+
+  .window-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 10px;
+    color: #ddd;
+    font: 13px var(--body);
+  }
+
+  .sheet {
+    position: relative;
+    padding: 22px 26px 26px;
+    background:
+      radial-gradient(circle at 20% 10%, rgb(255 255 255 / 0.35), transparent 40%),
+      radial-gradient(circle at 80% 90%, rgb(110 102 90 / 0.08), transparent 45%),
+      var(--ledger);
+  }
+
+  /* ---- Header: who the mouse is ---- */
+  .identity {
+    display: grid;
+    grid-template-columns: 96px 1fr auto;
+    gap: 18px;
+    align-items: center;
+  }
+
+  .portrait {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    background: var(--card);
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+  }
+
+  .name {
+    margin: 0;
+    font: 40px/1 var(--display);
+    letter-spacing: 0.01em;
+  }
+
+  .details {
+    margin: 6px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    color: var(--faded);
+    font-size: 15px;
+  }
+
+  .details b { font: 500 12px var(--label); color: var(--ink); margin-right: 4px; }
+
+  .rank {
+    text-align: right;
+    font: 13px var(--label);
+    color: var(--faded);
+  }
+
+  .rank strong {
+    display: block;
+    font: 34px/1 var(--display);
+    color: var(--ink);
+  }
+
+  /* ---- Numbers row ---- */
+  .numbers {
+    margin-top: 18px;
+    padding: 12px 0;
+    border-block: 1.5px solid var(--ink);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.1fr 1fr 0.8fr;
+    gap: 0;
+  }
+
+  .numbers > div {
+    text-align: center;
+    padding: 0 8px;
+  }
+
+  .numbers > div + div { border-left: 1px solid rgb(41 36 30 / 0.25); }
+
+  .stat-label {
+    font: 700 13px var(--label);
+    letter-spacing: 0.06em;
+    color: var(--faded);
+  }
+
+  button.stat-label {
+    border: 0;
+    background: none;
+    padding: 2px 6px;
+    border-radius: 3px;
+    cursor: pointer;
+    color: var(--moss);
+  }
+
+  button.stat-label:hover,
+  button.stat-label:focus-visible { background: rgb(86 97 58 / 0.12); outline: none; }
+
+  .value {
+    font: 34px/1.1 var(--display);
+  }
+
+  .value small {
+    font-size: 18px;
+    color: var(--faded);
+  }
+
+  .value.hurt { color: var(--wax); }
+
+  /* ---- Tabs ---- */
+  .tabs {
+    display: flex;
+    gap: 18px;
+    margin: 16px 0 12px;
+    font: 700 15px var(--label);
+  }
+
+  .tabs button {
+    border: 0;
+    background: none;
+    padding: 0 0 2px;
+    color: var(--faded);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+  }
+
+  .tabs button[aria-selected="true"] { color: var(--ink); border-color: var(--ink); }
+
+  /* ---- Inventory: stitched pockets ---- */
+  .inventory {
+    display: grid;
+    grid-template-columns: max-content max-content max-content;
+    justify-content: space-between;
+    gap: 16px 14px;
+    align-items: start;
+  }
+
+  .pocket {
+    position: relative;
+    padding: 26px 10px 10px;
+    background: var(--linen);
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 6px var(--linen), inset 0 0 0 7.5px var(--thread);
+  }
+
+  /* the stitch line */
+  .pocket::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1.5px dashed var(--thread);
+    border-radius: 7px;
+    pointer-events: none;
+  }
+
+  .tag {
+    position: absolute;
+    top: -9px;
+    left: 14px;
+    padding: 1px 10px 2px;
+    background: var(--card);
+    border: 1px solid var(--thread);
+    font: 700 12px var(--label);
+    letter-spacing: 0.08em;
+    color: var(--ink);
+    transform: rotate(-1.5deg);
+  }
+
+  .tag small { font-weight: 500; color: var(--faded); letter-spacing: 0; }
+
+  .slots {
+    display: grid;
+    grid-auto-rows: var(--cell);
+    grid-template-columns: repeat(var(--cols), var(--cell));
+    gap: var(--gap);
+  }
+
+  .slot {
+    border: 1.5px dashed rgb(41 36 30 / 0.22);
+    border-radius: 6px;
+    position: relative;
+  }
+
+  .slot .hint {
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font: 11px var(--label);
+    color: rgb(41 36 30 / 0.4);
+  }
+
+  .slot.over { background: rgb(86 97 58 / 0.15); border-color: var(--moss); }
+
+  .slot.locked {
+    border-style: solid;
+    border-color: transparent;
+    background: repeating-linear-gradient(135deg, rgb(41 36 30 / 0.06) 0 6px, transparent 6px 12px);
+  }
+
+  /* ---- Item cards ---- */
+  .card {
+    position: relative;
+    z-index: 1;
+    background: var(--card);
+    border: 1.5px solid var(--ink);
+    border-radius: 7px;
+    padding: 6px 7px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 1px 2px 0 rgb(41 36 30 / 0.18);
+    cursor: grab;
+    overflow: hidden;
+  }
+
+  .card:focus-visible { outline: 2px solid var(--moss); outline-offset: 2px; }
+
+  .card .title {
+    font: 15px/1.1 var(--display);
+    border: 0;
+    background: none;
+    padding: 0;
+    text-align: left;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .card .title:hover { color: var(--moss); text-decoration: underline; }
+
+  .card .art {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    color: rgb(41 36 30 / 0.75);
+  }
+
+  .card .foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: end;
+    gap: 4px;
+    font: 500 11px var(--label);
+    color: var(--faded);
+  }
+
+  .card .stat {
+    font: 17px var(--display);
+    color: var(--ink);
+  }
+
+  .dots { display: flex; gap: 4px; }
+
+  .dots button {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink);
+    background: var(--ledger);
+    box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.25);
+    cursor: pointer;
+  }
+
+  .dots button[aria-pressed="true"] { background: var(--ink); box-shadow: none; }
+
+  .card .controls {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    display: flex;
+    gap: 2px;
+    opacity: 0;
+    transition: opacity 0.12s;
+  }
+
+  .card:hover .controls, .card:focus-within .controls { opacity: 1; }
+
+  .controls button {
+    width: 20px;
+    height: 20px;
+    border: 0;
+    border-radius: 3px;
+    background: rgb(41 36 30 / 0.08);
+    color: var(--ink);
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  .card.wide { grid-column: span 2; }
+  .card.tall { grid-row: span 2; }
+
+  .card.condition {
+    background: #f3e7e3;
+    border-color: var(--wax);
+    border-style: solid;
+  }
+
+  .card.condition .title { color: var(--wax); }
+
+  .card.condition .text {
+    flex: 1;
+    font-size: 12.5px;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-top: 4px;
+  }
+
+  .card.spell .title::before { content: "✶ "; color: var(--moss); }
+
+  .notes { display: none; }
+
+  @media (max-width: 760px) {
+    :root { --cell: 86px; }
+    .inventory { grid-template-columns: auto auto; }
+    .numbers { grid-template-columns: repeat(3, 1fr); row-gap: 10px; }
+    .numbers > div:nth-child(4) { border-left: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card .controls { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar" role="group" aria-label="Language">
+  <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+  <button type="button" data-lang="en" aria-pressed="false">EN</button>
+</div>
+
+<div class="window">
+  <div class="window-header"><span data-i18n="window">Мышь: Бри Ольховка</span><span>⋮ ✕</span></div>
+
+  <div class="sheet">
+    <section class="identity">
+      <div class="portrait" aria-hidden="true">
+        <svg width="70" height="70" viewBox="0 0 70 70" fill="none" stroke="#29241e" stroke-width="2">
+          <circle cx="22" cy="20" r="11" /><circle cx="48" cy="20" r="11" />
+          <path d="M14 44c0-12 9-20 21-20s21 8 21 20-9 18-21 18-21-6-21-18z" />
+          <circle cx="28" cy="42" r="1.8" fill="#29241e" /><circle cx="42" cy="42" r="1.8" fill="#29241e" />
+          <path d="M35 49l-3 3h6zM20 50l-9-2M20 53l-9 2M50 50l9-2M50 53l9 2" />
+        </svg>
+      </div>
+      <div>
+        <h1 class="name">Бри Ольховка</h1>
+        <p class="details">
+          <span><b data-i18n="background">Происхождение</b><span data-i18n="v-background">Пчеловод</span></span>
+          <span><b data-i18n="birthsign">Знак</b><span data-i18n="v-birthsign">Луна</span></span>
+          <span><b data-i18n="coat">Окрас</b><span data-i18n="v-coat">серый, полосатый</span></span>
+          <span><b data-i18n="look">Особенность</b><span data-i18n="v-look">шрамы</span></span>
+        </p>
+      </div>
+      <div class="rank">
+        <span data-i18n="level">Уровень</span><strong>2</strong>
+        <span data-i18n="xp">опыт 1 200</span>
+      </div>
+    </section>
+
+    <section class="numbers">
+      <div>
+        <button type="button" class="stat-label" data-i18n="str" title="Спасбросок силы">СИЛ</button>
+        <div class="value">9<small>/10</small></div>
+      </div>
+      <div>
+        <button type="button" class="stat-label" data-i18n="dex">ЛОВ</button>
+        <div class="value">7<small>/7</small></div>
+      </div>
+      <div>
+        <button type="button" class="stat-label" data-i18n="wil">ВОЛ</button>
+        <div class="value">11<small>/11</small></div>
+      </div>
+      <div>
+        <span class="stat-label" data-i18n="hp">ОЗ</span>
+        <div class="value hurt">2<small>/6</small></div>
+      </div>
+      <div>
+        <span class="stat-label" data-i18n="pips">Зёрнышки</span>
+        <div class="value">35</div>
+      </div>
+      <div>
+        <span class="stat-label" data-i18n="grit">Выдержка</span>
+        <div class="value">1</div>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="inventory" data-i18n="t-inventory">Снаряжение</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="notes" data-i18n="t-notes">Заметки</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="notes" data-i18n="t-bio">Биография</button>
+    </nav>
+
+    <section class="inventory" data-panel="inventory">
+      <div class="pocket">
+        <span class="tag" data-i18n="paws">Лапы</span>
+        <div class="slots" style="--cols: 1">
+          <div class="slot" data-slot="paw-0"><span class="hint" data-i18n="main">основная</span></div>
+          <div class="slot" data-slot="paw-1"><span class="hint" data-i18n="off">вторая</span></div>
+        </div>
+      </div>
+
+      <div class="pocket">
+        <span class="tag" data-i18n="body">Тело</span>
+        <div class="slots" style="--cols: 1">
+          <div class="slot" data-slot="body-0"></div>
+          <div class="slot" data-slot="body-1"></div>
+        </div>
+      </div>
+
+      <div class="pocket">
+        <span class="tag"><span data-i18n="pack">Мешок</span> <small data-i18n="pack-note">· достать — действие</small></span>
+        <div class="slots" style="--cols: 3">
+          <div class="slot" data-slot="pack-0"></div><div class="slot" data-slot="pack-1"></div><div class="slot" data-slot="pack-2"></div>
+          <div class="slot" data-slot="pack-3"></div><div class="slot" data-slot="pack-4"></div><div class="slot" data-slot="pack-5"></div>
+        </div>
+      </div>
+
+      <div class="pocket grit" style="grid-column: 1 / -1; justify-self: start">
+        <span class="tag"><span data-i18n="grit-slot">Выдержка</span> <small data-i18n="grit-note">· состояния здесь не мешают</small></span>
+        <div class="slots" style="--cols: 3">
+          <div class="slot" data-slot="grit-0"></div>
+          <div class="slot locked"><span class="hint" data-i18n="grit-l3">с 3 уровня</span></div>
+          <div class="slot locked"><span class="hint" data-i18n="grit-l5">с 5 уровня</span></div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="notes" data-panel="notes">
+      <p data-i18n="notes-empty">Здесь будут заметки и биография с обычным редактором Foundry.</p>
+    </section>
+  </div>
+</div>
+
+<!-- Cards are placed into slots by the script, like the system will from item.system.position -->
+<template id="cards">
+  <article class="card" tabindex="0" data-at="paw-0" data-name="sword">
+    <div class="controls"><button title="Повернуть">⟳</button><button title="Изменить">✎</button><button title="Удалить">✕</button></div>
+    <button class="title" type="button" data-i18n="c-sword">Меч</button>
+    <div class="art"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2"><path d="M40 6l8 0 0 8-24 24-8-8zM14 32l8 8M10 36l8 8M8 46l4-4" /></svg></div>
+    <div class="foot"><span class="dots"><button aria-pressed="true"></button><button></button><button></button></span><span class="stat">d6/<b>d8</b></span></div>
+  </article>
+
+  <article class="card" tabindex="0" data-at="paw-1" data-name="torches">
+    <div class="controls"><button>⟳</button><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-torches">Факелы</button>
+    <div class="art"><svg width="50" height="50" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 22h8l-2 24h-4zM26 4c6 6 6 12 0 16-6-4-6-10 0-16z" /></svg></div>
+    <div class="foot"><span class="dots"><button aria-pressed="true"></button><button aria-pressed="true"></button><button></button></span></div>
+  </article>
+
+  <article class="card tall" tabindex="0" data-at="body-0" data-name="armour">
+    <div class="controls"><button>⟳</button><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-armour">Лёгкая броня</button>
+    <div class="art"><svg width="64" height="74" viewBox="0 0 64 74" fill="none" stroke="currentColor" stroke-width="2"><path d="M32 6l22 8v18c0 18-10 30-22 36C20 62 10 50 10 32V14z" /><path d="M32 6v62M10 32h44" /></svg></div>
+    <div class="foot"><span class="dots"><button></button><button></button><button></button></span><span class="stat" data-i18n="c-armour-stat">1 защ</span></div>
+  </article>
+
+  <article class="card" tabindex="0" data-at="pack-0" data-name="rations">
+    <div class="controls"><button>⟳</button><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-rations">Пайки</button>
+    <div class="art"><svg width="54" height="44" viewBox="0 0 54 44" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 30c0-14 10-22 21-22s21 8 21 22v6H6z" /><path d="M14 24c2-4 6-6 10-6M30 20l3 3M38 26l3 3" /></svg></div>
+    <div class="foot"><span class="dots"><button></button><button></button><button></button></span></div>
+  </article>
+
+  <article class="card spell" tabindex="0" data-at="pack-1" data-name="fireball">
+    <div class="controls"><button>⟳</button><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-fireball">Огненный шар</button>
+    <div class="art"><svg width="54" height="54" viewBox="0 0 54 54" fill="none" stroke="currentColor" stroke-width="2"><rect x="12" y="6" width="30" height="42" rx="3" /><path d="M27 16c5 5 7 9 3 15-2 3-8 3-9-1-1-3 1-5 3-6 0 3 2 4 3 3 1-3-1-6 0-11z" /></svg></div>
+    <div class="foot"><span class="dots"><button aria-pressed="true"></button><button></button><button></button></span></div>
+  </article>
+
+  <article class="card condition" tabindex="0" data-at="pack-2" data-name="injured">
+    <div class="controls"><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-injured">Ранен</button>
+    <div class="text" data-i18n="c-injured-text">Спасброски силы и ловкости — с помехой.</div>
+    <div class="foot"><span data-i18n="c-injured-clear">Избавиться: полный отдых</span></div>
+  </article>
+
+  <article class="card wide" tabindex="0" data-at="pack-3" data-name="rope">
+    <div class="controls"><button>⟳</button><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-pole">Деревянный шест</button>
+    <div class="art"><svg width="150" height="30" viewBox="0 0 150 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18L144 10M144 10l-4-4M144 10l-3 5" /></svg></div>
+    <div class="foot"><span class="dots"><button></button><button></button><button></button></span><span data-i18n="c-pole-tag">6 дюймов</span></div>
+  </article>
+
+  <article class="card condition" tabindex="0" data-at="grit-0" data-name="frightened">
+    <div class="controls"><button>✎</button><button>✕</button></div>
+    <button class="title" type="button" data-i18n="c-frightened">Испуган</button>
+    <div class="text" data-i18n="c-frightened-text">Лежит в ячейке выдержки и не действует.</div>
+    <div class="foot"><span data-i18n="c-frightened-clear">Избавиться: передышка</span></div>
+  </article>
+</template>
+
+<script>
+  const i18n = {
+    en: {
+      window: "Mouse: Bree Alderhollow", background: "Background", "v-background": "Beekeeper",
+      birthsign: "Birthsign", "v-birthsign": "Moon", coat: "Coat", "v-coat": "grey, striped",
+      look: "Detail", "v-look": "scars", level: "Level", xp: "XP 1,200",
+      str: "STR", dex: "DEX", wil: "WIL", hp: "HP", pips: "Pips", grit: "Grit",
+      "t-inventory": "Inventory", "t-notes": "Notes", "t-bio": "Biography",
+      paws: "Paws", main: "main", off: "off", body: "Body", pack: "Pack",
+      "pack-note": "· takes an action to draw", "grit-slot": "Grit",
+      "grit-note": "· conditions here have no effect", "grit-l3": "from level 3", "grit-l5": "from level 5",
+      "notes-empty": "Notes and biography go here, with Foundry's usual editor.",
+      "c-sword": "Sword", "c-torches": "Torches", "c-armour": "Light armour", "c-armour-stat": "1 armour",
+      "c-rations": "Rations", "c-fireball": "Fireball",
+      "c-injured": "Injured", "c-injured-text": "Disadvantage on STR and DEX saves.",
+      "c-injured-clear": "Clear: full rest", "c-pole": "Wooden pole", "c-pole-tag": "6 inches",
+      "c-frightened": "Frightened", "c-frightened-text": "Sits in a grit slot and has no effect.",
+      "c-frightened-clear": "Clear: short rest",
+    },
+  };
+  const ru = {};
+  document.querySelectorAll("[data-i18n]").forEach((el) => (ru[el.dataset.i18n] = el.textContent));
+
+  // Place cards into their slots.
+  const template = document.getElementById("cards").content;
+  for (const card of template.querySelectorAll(".card")) {
+    document.querySelector(`[data-slot="${card.dataset.at}"]`).replaceWith(card.cloneNode(true));
+  }
+  // A tall or wide card takes the room of the slot it covers.
+  document.querySelector('[data-slot="body-1"]').remove();
+  document.querySelector('[data-slot="pack-4"]').remove();
+  document.querySelectorAll("[data-i18n]").forEach((el) => (ru[el.dataset.i18n] ??= el.textContent));
+
+  function setLang(lang) {
+    const dict = lang === "en" ? i18n.en : ru;
+    document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = dict[el.dataset.i18n] ?? el.textContent));
+    document.querySelector(".name").textContent = lang === "en" ? "Bree Alderhollow" : "Бри Ольховка";
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  }
+  document.querySelectorAll("[data-lang]").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
+  // Usage dots: click to mark, right-click to clear, like the real sheet.
+  document.addEventListener("click", (e) => {
+    const dot = e.target.closest(".dots button");
+    if (!dot) return;
+    const dots = [...dot.parentElement.children];
+    const marked = dots.filter((d) => d.getAttribute("aria-pressed") === "true").length;
+    dots.forEach((d, i) => d.setAttribute("aria-pressed", i < Math.min(marked + 1, dots.length)));
+  });
+  document.addEventListener("contextmenu", (e) => {
+    const dot = e.target.closest(".dots button");
+    if (!dot) return;
+    e.preventDefault();
+    const dots = [...dot.parentElement.children];
+    const marked = dots.filter((d) => d.getAttribute("aria-pressed") === "true").length;
+    dots.forEach((d, i) => d.setAttribute("aria-pressed", i < Math.max(marked - 1, 0)));
+  });
+
+  // Tabs
+  document.querySelectorAll("[role=tab]").forEach((tab) =>
+    tab.addEventListener("click", () => {
+      document.querySelectorAll("[role=tab]").forEach((t) => t.setAttribute("aria-selected", t === tab));
+      document.querySelector('[data-panel="inventory"]').style.display = tab.dataset.tab === "inventory" ? "" : "none";
+      document.querySelector('[data-panel="notes"]').style.display = tab.dataset.tab === "notes" ? "block" : "none";
+    }),
+  );
+
+  // Drag cards between free slots, snapping to the grid.
+  let dragged = null;
+  document.addEventListener("dragstart", (e) => { dragged = e.target.closest(".card"); });
+  document.querySelectorAll(".card").forEach((c) => (c.draggable = true));
+  document.addEventListener("dragover", (e) => {
+    const slot = e.target.closest(".slot");
+    if (slot && dragged) { e.preventDefault(); slot.classList.add("over"); }
+  });
+  document.addEventListener("dragleave", (e) => e.target.closest(".slot")?.classList.remove("over"));
+  document.addEventListener("drop", (e) => {
+    const slot = e.target.closest(".slot");
+    if (!slot || !dragged || dragged.classList.contains("wide") || dragged.classList.contains("tall")) return;
+    e.preventDefault();
+    const empty = document.createElement("div");
+    empty.className = "slot";
+    dragged.replaceWith(empty);
+    slot.replaceWith(dragged);
+    dragged = null;
+  });
+</script>
+</body>
+</html>

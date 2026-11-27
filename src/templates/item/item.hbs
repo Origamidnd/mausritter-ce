@@ -1,0 +1,47 @@
+<div class="item-sheet-body">
+  <header class="sheet-header">
+    <img class="item-img" src="{{item.img}}" alt="" data-action="editImage" data-edit="img" />
+    <input class="name" type="text" name="name" value="{{item.name}}" />
+    <span class="type-label">{{localize (concat "TYPES.Item." item.type)}}</span>
+  </header>
+
+  <div class="fields">
+    {{#if isWeapon}}
+      {{formGroup systemFields.category value=system.category choices=weaponCategories localize=true}}
+      {{formGroup systemFields.damage.fields.one value=system.damage.one localize=true}}
+      {{formGroup systemFields.damage.fields.two value=system.damage.two localize=true}}
+      {{formGroup systemFields.twoPaws value=system.twoPaws localize=true}}
+    {{/if}}
+    {{#if isArmor}}
+      {{formGroup systemFields.category value=system.category choices=armorCategories localize=true}}
+      {{formGroup systemFields.armor value=system.armor localize=true}}
+    {{/if}}
+    {{#if isContainer}}
+      {{formGroup systemFields.contents.fields.value value=system.contents.value localize=true}}
+      {{formGroup systemFields.contents.fields.max value=system.contents.max localize=true}}
+    {{/if}}
+    {{#if isCondition}}
+      {{formGroup systemFields.clear value=system.clear localize=true}}
+    {{/if}}
+    {{#if isGear}}
+      {{formGroup systemFields.usage.fields.value value=system.usage.value localize=true}}
+      {{formGroup systemFields.usage.fields.max value=system.usage.max localize=true}}
+      {{formGroup systemFields.cost value=system.cost localize=true}}
+      {{formGroup systemFields.tag value=system.tag localize=true}}
+    {{/if}}
+    {{formGroup systemFields.size.fields.width value=system.size.width localize=true}}
+    {{formGroup systemFields.size.fields.height value=system.size.height localize=true}}
+    {{formGroup systemFields.color value=system.color localize=true}}
+  </div>
+
+  <h3>{{#if isCondition}}{{localize "MAUSRITTER.Sheet.Effect"}}{{else if isSpell}}{{localize "MAUSRITTER.Sheet.SpellEffect"}}{{else}}{{localize "MAUSRITTER.Item.Base.FIELDS.description.label"}}{{/if}}</h3>
+  <prose-mirror name="system.description" value="{{system.description}}" toggled="true" {{#unless editable}}disabled{{/unless}}>
+    {{{descriptionHTML}}}
+  </prose-mirror>
+  {{#if isSpell}}
+    <h3>{{localize "MAUSRITTER.Item.Spell.FIELDS.recharge.label"}}</h3>
+    <prose-mirror name="system.recharge" value="{{system.recharge}}" toggled="true" {{#unless editable}}disabled{{/unless}}>
+      {{{rechargeHTML}}}
+    </prose-mirror>
+  {{/if}}
+</div>

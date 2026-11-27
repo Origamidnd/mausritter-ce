@@ -1,4 +1,5 @@
 import { SAVE_FORMULAS, splitDamage } from "../rules.mjs";
+import { arrange, layoutFor } from "../inventory.mjs";
 import { postCard } from "../chat.mjs";
 import { choose, t } from "../dialogs.mjs";
 
@@ -7,6 +8,18 @@ const statName = (stat) => t(`MAUSRITTER.Stat.${stat}.long`);
 export class MausritterActor extends foundry.documents.Actor {
   get armor() {
     return this.system.armor ?? 0;
+  }
+
+  get inventoryLayout() {
+    const { grit, size } = this.system;
+    return layoutFor(this.type, { grit, width: size?.width, height: size?.height });
+  }
+
+  arrangeInventory() {
+    const items = this.items.contents
+      .sort((a, b) => a.sort - b.sort)
+      .map((item) => item.inventoryEntry);
+    return arrange(this.inventoryLayout, items);
   }
 
   async rollSave(stat, { mode } = {}) {

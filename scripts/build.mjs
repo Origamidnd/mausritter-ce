@@ -16,6 +16,22 @@ for (const dir of ["module", "templates", "lang", "assets"]) {
 }
 await cp(path.join(root, "src", "system.json"), path.join(out, "system.json"));
 
+const FONTS = {
+  kurale: ["latin-400", "cyrillic-400"],
+  "alegreya-sans": ["latin-400", "cyrillic-400", "latin-700", "cyrillic-700"],
+  "alegreya-sans-sc": ["latin-500", "cyrillic-500", "latin-700", "cyrillic-700"],
+};
+const fontsOut = path.join(out, "assets", "fonts");
+await mkdir(fontsOut, { recursive: true });
+for (const [family, variants] of Object.entries(FONTS)) {
+  const dir = path.join(root, "node_modules", "@fontsource", family);
+  for (const variant of variants) {
+    const file = `${family}-${variant}-normal.woff2`;
+    await cp(path.join(dir, "files", file), path.join(fontsOut, file));
+  }
+  await cp(path.join(dir, "LICENSE"), path.join(fontsOut, `${family}-OFL.txt`));
+}
+
 const css = sass.compile(path.join(root, "src", "styles", "mausritter.scss"), { style: "expanded" });
 await mkdir(path.join(out, "css"), { recursive: true });
 await writeFile(path.join(out, "css", "mausritter.css"), css.css);

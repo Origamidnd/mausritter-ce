@@ -1,0 +1,12 @@
+<section class="tab notes {{tab.cssClass}}" data-tab="notes" data-group="sheet">
+  {{#if biographyHTML}}
+    <h3>{{localize "MAUSRITTER.Actor.Character.FIELDS.biography.label"}}</h3>
+    <prose-mirror name="system.biography" value="{{system.biography}}" toggled="true" {{#unless editable}}disabled{{/unless}}>
+      {{{biographyHTML}}}
+    </prose-mirror>
+  {{/if}}
+  <h3>{{localize "MAUSRITTER.Actor.Base.FIELDS.notes.label"}}</h3>
+  <prose-mirror name="system.notes" value="{{system.notes}}" toggled="true" {{#unless editable}}disabled{{/unless}}>
+    {{{notesHTML}}}
+  </prose-mirror>
+</section>

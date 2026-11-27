@@ -1,8 +1,34 @@
 import { ATTACK_DICE, fillSpellTokens, marksUsage, spellOutcome } from "../rules.mjs";
 import { postCard } from "../chat.mjs";
 import { choose, t } from "../dialogs.mjs";
+import { place } from "../inventory.mjs";
 
 export class MausritterItem extends foundry.documents.Item {
+  get inventoryEntry() {
+    return {
+      id: this.id,
+      size: this.system.size,
+      position: this.system.position,
+      condition: this.type === "condition",
+    };
+  }
+
+  // Items created together are placed one after another, so they do not all land in one cell.
+  static async _preCreateOperation(documents, operation, user) {
+    if ((await super._preCreateOperation(documents, operation, user)) === false) return false;
+    const actor = operation.parent;
+    if (!(actor instanceof foundry.documents.Actor)) return;
+    const layout = actor.inventoryLayout;
+    const { placed } = actor.arrangeInventory();
+    for (const item of documents) {
+      const block = place(layout, placed, item.inventoryEntry);
+      if (!block) continue;
+      placed.push(block);
+      const { area, x, y, rotated } = block;
+      item.updateSource({ "system.position": { area, x, y, rotated } });
+    }
+  }
+
   use(options) {
     if (this.type === "weapon") return this.attack(options);
     if (this.type === "spell") return this.cast(options);

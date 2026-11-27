@@ -6,6 +6,13 @@ export function gritForLevel(level) {
   return GRIT_BY_LEVEL[Math.min(Math.max(level, 0), GRIT_BY_LEVEL.length - 1)];
 }
 
+export const MAX_GRIT = Math.max(...GRIT_BY_LEVEL);
+
+// The level at which each grit slot opens: [2, 3, 5].
+export const GRIT_UNLOCK_LEVELS = Array.from({ length: MAX_GRIT }, (_, i) =>
+  GRIT_BY_LEVEL.findIndex((grit) => grit > i),
+);
+
 export const WEAPON_CATEGORIES = {
   improvised: { one: "d6", two: "d6" },
   light: { one: "d6", two: "" },

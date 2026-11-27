@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { fillSpellTokens, spellOutcome, splitDamage } from "../src/module/rules.mjs";
+import {
+  fillSpellTokens,
+  GRIT_UNLOCK_LEVELS,
+  spellOutcome,
+  splitDamage,
+} from "../src/module/rules.mjs";
 
 describe("spellOutcome", () => {
   it("marks usage on 4-6 and miscasts on 6", () => {
@@ -38,5 +43,11 @@ describe("fillSpellTokens", () => {
     const outcome = { dice: 2, sum: 9 };
     expect(fillSpellTokens("Deal [SUM] + [DICE] damage", outcome)).toBe("Deal 9 + 2 damage");
     expect(fillSpellTokens("[сум] урона, [мощь] существ", outcome)).toBe("9 урона, 2 существ");
+  });
+});
+
+describe("GRIT_UNLOCK_LEVELS", () => {
+  it("lists the levels where each grit slot opens", () => {
+    expect(GRIT_UNLOCK_LEVELS).toEqual([2, 3, 5]);
   });
 });

@@ -5,6 +5,32 @@ import { MausritterItem } from "./documents/item.mjs";
 import { MausritterCombatant } from "./documents/combatant.mjs";
 import { activateCardButtons, CARD_TEMPLATE } from "./chat.mjs";
 import * as macros from "./macros.mjs";
+import * as actorSheets from "./sheets/actor-sheet.mjs";
+import { MausritterItemSheet } from "./sheets/item-sheet.mjs";
+
+const TEMPLATES = [CARD_TEMPLATE, "systems/mausritter-ce/templates/actor/card.hbs"];
+
+function registerSheets() {
+  const { DocumentSheetConfig } = foundry.applications.apps;
+  const { Actor, Item } = foundry.documents;
+  const sheets = {
+    character: actorSheets.CharacterSheet,
+    hireling: actorSheets.HirelingSheet,
+    creature: actorSheets.CreatureSheet,
+    storage: actorSheets.StorageSheet,
+  };
+  for (const [type, sheet] of Object.entries(sheets)) {
+    DocumentSheetConfig.registerSheet(Actor, "mausritter-ce", sheet, {
+      types: [type],
+      makeDefault: true,
+      label: "MAUSRITTER.Sheet.Label",
+    });
+  }
+  DocumentSheetConfig.registerSheet(Item, "mausritter-ce", MausritterItemSheet, {
+    makeDefault: true,
+    label: "MAUSRITTER.Sheet.Label",
+  });
+}
 
 Hooks.once("init", () => {
   CONFIG.Actor.documentClass = MausritterActor;
@@ -28,7 +54,8 @@ Hooks.once("init", () => {
     spell: itemData.SpellData,
   });
 
-  foundry.applications.handlebars.loadTemplates([CARD_TEMPLATE]);
+  registerSheets();
+  foundry.applications.handlebars.loadTemplates(TEMPLATES);
   game.mausritter = { rollSave: macros.rollSave, useItem: macros.useItem };
 });
 

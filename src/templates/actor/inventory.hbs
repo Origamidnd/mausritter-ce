@@ -1,0 +1,30 @@
+<section class="tab inventory {{tab.cssClass}}" data-tab="inventory" data-group="sheet">
+  <div class="pockets">
+    {{#each areas}}
+      <div class="pocket {{key}}">
+        <span class="pocket-tag">{{label}}{{#if note}} <small>· {{note}}</small>{{/if}}</span>
+        <div class="area-grid" data-area="{{key}}" data-cols="{{cols}}" data-rows="{{rows}}"
+          style="--cols: {{cols}}; --rows: {{rows}};">
+          {{#each slots}}<div class="slot" style="grid-column: {{col}}; grid-row: {{row}};"></div>{{/each}}
+          {{#each cards}}{{> "systems/mausritter-ce/templates/actor/card.hbs"}}{{/each}}
+        </div>
+        {{#if locked.length}}
+          <div class="locked-slots">
+            {{#each locked}}<div class="slot locked">{{this}}</div>{{/each}}
+          </div>
+        {{/if}}
+      </div>
+    {{/each}}
+  </div>
+
+  {{#if overflow.length}}
+    <div class="pocket loose {{#if areas.length}}encumbered{{/if}}">
+      <span class="pocket-tag">
+        {{#if areas.length}}{{localize "MAUSRITTER.Inventory.Encumbered"}}{{else}}{{localize "MAUSRITTER.Inventory.AttacksTraits"}}{{/if}}
+      </span>
+      <div class="loose-cards">
+        {{#each overflow}}{{> "systems/mausritter-ce/templates/actor/card.hbs"}}{{/each}}
+      </div>
+    </div>
+  {{/if}}
+</section>

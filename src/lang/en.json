@@ -301,6 +301,51 @@
       "hungry": "Hungry",
       "injured": "Injured",
       "drained": "Drained"
+    },
+    "Tab": {
+      "inventory": "Inventory",
+      "notes": "Notes"
+    },
+    "Area": {
+      "paw": {
+        "label": "Paws"
+      },
+      "body": {
+        "label": "Body"
+      },
+      "pack": {
+        "label": "Pack",
+        "note": "takes an action to draw"
+      },
+      "grit": {
+        "label": "Grit",
+        "note": "conditions here have no effect",
+        "locked": "from level {level}"
+      },
+      "store": {
+        "label": "Storage"
+      }
+    },
+    "Inventory": {
+      "NoRoom": "There is no room for that here",
+      "Encumbered": "Encumbered: no slot for these",
+      "AttacksTraits": "Attacks and traits"
+    },
+    "Sheet": {
+      "Label": "Mausritter CE sheet",
+      "AddItem": "Add item",
+      "Xp": "XP",
+      "Hp": "HP",
+      "Grit": "Grit",
+      "Rotate": "Rotate",
+      "Edit": "Edit",
+      "Delete": "Delete",
+      "DeleteConfirm": "Delete {item}?",
+      "UsageHint": "Click to mark usage, right-click to clear",
+      "GripHint": "Click to switch between one and both paws",
+      "ArmorValue": "{armor} armour",
+      "Effect": "Effect",
+      "SpellEffect": "Effect"
     }
   }
 }

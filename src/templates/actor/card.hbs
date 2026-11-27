@@ -1,0 +1,31 @@
+<article class="card draggable {{type}} {{#if depleted}}depleted{{/if}} {{#if rotated}}rotated{{/if}}" data-item-id="{{id}}"
+  style="{{style}}">
+  <div class="controls">
+    {{#unless (eq type "condition")}}
+      <button type="button" data-action="rotateItem" data-tooltip="MAUSRITTER.Sheet.Rotate"><i class="fa-solid fa-rotate"></i></button>
+    {{/unless}}
+    <button type="button" data-action="editItem" data-tooltip="MAUSRITTER.Sheet.Edit"><i class="fa-solid fa-pen"></i></button>
+    <button type="button" data-action="deleteItem" data-tooltip="MAUSRITTER.Sheet.Delete"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <button type="button" class="title" data-action="useItem">{{name}}</button>
+  {{#if (eq type "condition")}}
+    <div class="effect">{{effect}}</div>
+  {{else}}
+    <div class="art"><img src="{{img}}" alt="" /></div>
+  {{/if}}
+  <div class="foot">
+    {{#if dots.length}}
+      <span class="usage-dots" data-action="markUsage" data-tooltip="MAUSRITTER.Sheet.UsageHint">
+        {{#each dots}}<i class="{{#if this}}marked{{/if}}"></i>{{/each}}
+      </span>
+    {{/if}}
+    {{#if damage}}
+      <button type="button" class="damage" data-action="toggleGrip" data-tooltip="MAUSRITTER.Sheet.GripHint">
+        {{#if damage.one}}<span class="{{#unless damage.twoPaws}}active{{/unless}}">{{damage.one}}</span>{{/if}}{{#if (and damage.one damage.two)}}/{{/if}}{{#if damage.two}}<span class="{{#if (or damage.twoPaws (not damage.one))}}active{{/if}}">{{damage.two}}</span>{{/if}}
+      </button>
+    {{/if}}
+    {{#if armor}}<span class="stat">{{localize "MAUSRITTER.Sheet.ArmorValue" armor=armor}}</span>{{/if}}
+    {{#if clear}}<span class="clear">{{localize "MAUSRITTER.Chat.Clear" clear=clear}}</span>{{/if}}
+    {{#if tag}}<span class="tag-text">{{tag}}</span>{{/if}}
+  </div>
+</article>

@@ -1,0 +1,93 @@
+// Inventory grid: an actor has named areas (paws, body, pack...), each a small grid of cells.
+// An item covers a w×h block of cells; rotating it swaps w and h.
+
+import { MAX_GRIT } from "./rules.mjs";
+
+export function layoutFor(type, { grit = 0, width = 3, height = 2 } = {}) {
+  switch (type) {
+    case "character":
+      return [
+        { key: "paw", cols: 1, rows: 2 },
+        { key: "body", cols: 1, rows: 2 },
+        { key: "pack", cols: 3, rows: 2 },
+        { key: "grit", cols: Math.min(grit, MAX_GRIT), rows: 1, conditionsOnly: true },
+      ];
+    case "hireling":
+      return [
+        { key: "paw", cols: 1, rows: 2 },
+        { key: "body", cols: 1, rows: 2 },
+        { key: "pack", cols: 1, rows: 2 },
+      ];
+    case "storage":
+      return [{ key: "store", cols: width, rows: height }];
+    default:
+      return [];
+  }
+}
+
+export function footprint({ size, position }) {
+  const { width: w, height: h } = size;
+  return position?.rotated ? { w: h, h: w } : { w, h };
+}
+
+const overlaps = (a, b) =>
+  a.area === b.area && a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+
+export function fits(layout, placed, block, { condition = false } = {}) {
+  const area = layout.find((a) => a.key === block.area);
+  if (!area || (area.conditionsOnly && !condition)) return false;
+  if (block.x < 0 || block.y < 0 || block.x + block.w > area.cols || block.y + block.h > area.rows)
+    return false;
+  const self = (other) => block.id != null && other.id === block.id;
+  return !placed.some((other) => !self(other) && overlaps(other, block));
+}
+
+export function findFree(layout, placed, { id, w, h, condition = false }) {
+  for (const area of layout) {
+    if (area.conditionsOnly) continue;
+    for (const [bw, bh, rotated] of [
+      [w, h, false],
+      [h, w, true],
+    ]) {
+      for (let y = 0; y < area.rows; y++) {
+        for (let x = 0; x < area.cols; x++) {
+          const block = { id, area: area.key, x, y, w: bw, h: bh };
+          if (fits(layout, placed, block, { condition }))
+            return { ...block, rotated: rotated && w !== h };
+        }
+      }
+    }
+  }
+  return null;
+}
+
+// Where an item goes: the requested spot if it fits, else its stored spot, else the first free one.
+export function place(layout, placed, entry, target = entry.position) {
+  const { w, h } = footprint(entry);
+  const { condition } = entry;
+  if (target?.area) {
+    const block = {
+      id: entry.id,
+      area: target.area,
+      x: target.x,
+      y: target.y,
+      w,
+      h,
+      rotated: !!entry.position?.rotated,
+    };
+    if (fits(layout, placed, block, { condition })) return block;
+  }
+  return findFree(layout, placed, { id: entry.id, ...footprint({ size: entry.size }), condition });
+}
+
+// Places items in order; whatever does not fit ends up in `overflow`: the actor is encumbered.
+export function arrange(layout, items) {
+  const placed = [];
+  const overflow = [];
+  for (const item of items) {
+    const block = place(layout, placed, item);
+    if (block) placed.push(block);
+    else overflow.push(item.id);
+  }
+  return { placed, overflow };
+}
