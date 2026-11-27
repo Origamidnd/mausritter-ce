@@ -1,0 +1,19 @@
+<div class="mausritter chat-card">
+  <header>
+    {{#if img}}<img src="{{img}}" alt="" />{{/if}}
+    <div>
+      <h3>{{title}}</h3>
+      {{#if subtitle}}<p class="subtitle">{{subtitle}}</p>{{/if}}
+    </div>
+  </header>
+  {{#each rolls}}{{{this}}}{{/each}}
+  {{#if lines.length}}
+    <ul class="lines">
+      {{#each lines}}<li class="{{cls}}">{{text}}</li>{{/each}}
+    </ul>
+  {{/if}}
+  {{#if description}}<div class="description">{{{description}}}</div>{{/if}}
+  {{#each buttons}}
+    <button type="button" data-mr-action="{{action}}" {{#each data}}data-{{@key}}="{{this}}" {{/each}}>{{label}}</button>
+  {{/each}}
+</div>

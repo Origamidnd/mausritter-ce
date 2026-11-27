@@ -244,6 +244,63 @@
           }
         }
       }
+    },
+    "Roll": {
+      "SaveOf": "{stat} save",
+      "Target": "Target: {target} or less",
+      "Success": "Success",
+      "Failure": "Failure",
+      "Mode": {
+        "normal": "Normal",
+        "advantage": "Advantage",
+        "disadvantage": "Disadvantage"
+      },
+      "AttackWith": "Attack with {item}",
+      "Attack": {
+        "impaired": "Impaired",
+        "normal": "Normal",
+        "enhanced": "Enhanced"
+      }
+    },
+    "Damage": {
+      "Title": "Damage",
+      "Taken": "Takes {amount} damage",
+      "Armor": "Armour absorbs {armor}",
+      "Str": "{amount} damage to STR",
+      "Dead": "STR is zero: dead"
+    },
+    "Rest": {
+      "Title": "Rest",
+      "short": "Short rest",
+      "long": "Long rest",
+      "full": "Full rest",
+      "Restore": "Restore which attribute?"
+    },
+    "Spell": {
+      "Power": "Cast {item}: power",
+      "Cast": "Cast with power {power}",
+      "Result": "[DICE] {dice}, [SUM] {sum}",
+      "UsageMarked": "Usage marked: {count}",
+      "Miscast": "Miscast! {amount} damage to WIL",
+      "Depleted": "{item} is depleted and cannot be cast"
+    },
+    "Usage": {
+      "Check": "Usage check",
+      "Marked": "Usage marked",
+      "Kept": "No usage marked"
+    },
+    "Chat": {
+      "Clear": "Clear: {clear}",
+      "ApplyDamage": "Apply {amount} damage to selected",
+      "SelectTokens": "Select one or more tokens first",
+      "ItemMissing": "Item not found"
+    },
+    "Condition": {
+      "exhausted": "Exhausted",
+      "frightened": "Frightened",
+      "hungry": "Hungry",
+      "injured": "Injured",
+      "drained": "Drained"
     }
   }
 }

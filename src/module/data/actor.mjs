@@ -33,6 +33,12 @@ class Leveled extends CreatureLike {
   prepareDerivedData() {
     this.grit = gritForLevel(this.level);
   }
+
+  get armor() {
+    return this.parent.items
+      .filter((item) => item.type === "armor" && item.system.worn)
+      .reduce((total, item) => total + item.system.armor, 0);
+  }
 }
 
 export class CharacterData extends Leveled {

@@ -2,6 +2,8 @@ import { ARMOR_CATEGORIES, WEAPON_CATEGORIES } from "../rules.mjs";
 import * as migrations from "../migrations.mjs";
 import { integer, resource, text } from "./fields.mjs";
 
+const WORN_AREAS = ["paw", "body"];
+
 const { BooleanField, HTMLField, SchemaField, StringField } = foundry.data.fields;
 
 class ItemData extends foundry.abstract.TypeDataModel {
@@ -42,6 +44,10 @@ class GearData extends ItemData {
     };
   }
 
+  get worn() {
+    return WORN_AREAS.includes(this.position.area);
+  }
+
   get depleted() {
     return this.usage.max > 0 && this.usage.value >= this.usage.max;
   }
@@ -68,6 +74,11 @@ export class WeaponData extends GearData {
       }),
       twoPaws: new BooleanField(),
     };
+  }
+
+  get die() {
+    const { one, two } = this.damage;
+    return (this.twoPaws && two) || one || two;
   }
 
   static migrateData(source) {

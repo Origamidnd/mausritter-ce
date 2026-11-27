@@ -2,3 +2,48 @@
   --mr-ink: #1d1a17;
   --mr-paper: #f4efe4;
 }
+
+.mausritter.chat-card {
+  header {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.25rem;
+
+    img {
+      width: 36px;
+      height: 36px;
+      border: none;
+    }
+
+    h3 {
+      margin: 0;
+      border: none;
+    }
+  }
+
+  .subtitle {
+    margin: 0;
+    opacity: 0.75;
+  }
+
+  .lines {
+    margin: 0.25rem 0;
+    padding: 0;
+    list-style: none;
+
+    .success {
+      color: var(--color-level-success, #2a7a2a);
+      font-weight: bold;
+    }
+
+    .failure {
+      color: var(--color-level-error, #a02020);
+      font-weight: bold;
+    }
+  }
+
+  button {
+    margin-top: 0.25rem;
+  }
+}
