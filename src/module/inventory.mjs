@@ -5,20 +5,33 @@ import { MAX_GRIT } from "./rules.mjs";
 
 export const WIELDABLE = ["weapon", "armor"];
 
+// Names of the empty slots, by column then row; slots without a name show their number.
+const CARRIED_LABELS = [
+  ["carried.main", "carried.off"],
+  ["body.label", "body.label"],
+];
+
 export function layoutFor(type, { grit = 0, width = 3, height = 2 } = {}) {
   switch (type) {
     // Paws and body share one 2×2 area: column 0 is the paws, column 1 the body, so light armour
     // (off paw + body) and two-handed weapons (both paws) fit as the rules describe.
     case "character":
       return [
-        { key: "carried", cols: 2, rows: 2 },
-        { key: "pack", cols: 3, rows: 2 },
-        { key: "grit", cols: Math.min(grit, MAX_GRIT), rows: 1, conditionsOnly: true },
+        { key: "carried", cols: 2, rows: 2, labels: CARRIED_LABELS, captions: ["paws", "body"] },
+        { key: "pack", cols: 3, rows: 2, captions: ["pack"] },
+        {
+          key: "grit",
+          cols: Math.min(grit, MAX_GRIT),
+          rows: 1,
+          conditionsOnly: true,
+          labels: [["grit.label"]],
+          captions: ["grit"],
+        },
       ];
     case "hireling":
       return [
-        { key: "carried", cols: 2, rows: 2 },
-        { key: "pack", cols: 2, rows: 1 },
+        { key: "carried", cols: 2, rows: 2, labels: CARRIED_LABELS, captions: ["paws", "body"] },
+        { key: "pack", cols: 2, rows: 1, captions: ["pack"] },
       ];
     case "storage":
       return [{ key: "store", cols: width, rows: height }];

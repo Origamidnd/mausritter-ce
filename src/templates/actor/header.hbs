@@ -1,90 +1,76 @@
 <div class="sheet-top">
-<header class="sheet-header">
-  <img class="portrait" src="{{actor.img}}" alt="" data-action="editImage" data-edit="img" />
-  <div class="identity">
-    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'Name'}}" />
-    <div class="details">
-      {{#if (eq actor.type "character")}}
-        {{#each details}}
-          <label>
-            <span>{{label}}</span>
-            <input type="text" name="system.details.{{key}}" value="{{value}}" />
-          </label>
-        {{/each}}
-      {{else if (eq actor.type "hireling")}}
-        <label><span>{{localize "MAUSRITTER.Actor.Hireling.FIELDS.disposition.label"}}</span>
-          <input type="text" name="system.disposition" value="{{system.disposition}}" /></label>
-        <label><span>{{localize "MAUSRITTER.Actor.Hireling.FIELDS.wage.label"}}</span>
-          <input type="number" name="system.wage" value="{{system.wage}}" min="0" /></label>
-      {{else if (eq actor.type "creature")}}
-        <label class="wide"><span>{{localize "MAUSRITTER.Actor.Creature.FIELDS.wants.label"}}</span>
-          <input type="text" name="system.wants" value="{{system.wants}}" /></label>
-      {{else if (eq actor.type "storage")}}
-        <label><span>{{localize "MAUSRITTER.Actor.Storage.FIELDS.kind.label"}}</span>
-          <input type="text" name="system.kind" value="{{system.kind}}" /></label>
-        <label><span>{{localize "MAUSRITTER.Actor.Storage.FIELDS.size.width.label"}}</span>
-          <input type="number" name="system.size.width" value="{{system.size.width}}" min="1" /></label>
-        <label><span>{{localize "MAUSRITTER.Actor.Storage.FIELDS.size.height.label"}}</span>
-          <input type="number" name="system.size.height" value="{{system.size.height}}" min="1" /></label>
+  <header class="head">
+    <div class="portrait-col">
+      <img class="portrait" src="{{actor.img}}" alt="" data-action="editImage" data-edit="img" />
+      {{#if system.hp}}
+        <div class="box hp {{#if hurt}}hurt{{/if}}">
+          <span class="key">{{localize "MAUSRITTER.Sheet.Hp"}}</span>
+          <input class="val" type="number" name="system.hp.value" value="{{system.hp.value}}" min="0"
+            aria-label="{{localize 'MAUSRITTER.Actor.Base.FIELDS.hp.value.label'}}" />
+          <input class="val max" type="number" name="system.hp.max" value="{{system.hp.max}}" min="0"
+            aria-label="{{localize 'MAUSRITTER.Actor.Base.FIELDS.hp.max.label'}}" />
+        </div>
       {{/if}}
     </div>
-  </div>
-  {{#if system.level}}
-    <div class="rank">
-      <label>{{localize "MAUSRITTER.Actor.Character.FIELDS.level.label"}}
-        <input class="big" type="number" name="system.level" value="{{system.level}}" min="1" /></label>
-      <label>{{localize "MAUSRITTER.Sheet.Xp"}}
-        <input type="number" name="system.xp" value="{{system.xp}}" min="0" /></label>
+
+    <div class="identity">
+      <input class="name" type="text" name="name" value="{{actor.name}}" aria-label="{{localize 'Name'}}" />
+      <dl class="ledger">
+        {{#each ledger}}
+          <dt>{{label}}</dt>
+          <dd>
+            {{#if multiline}}
+              <textarea name="{{name}}" rows="2">{{value}}</textarea>
+            {{else}}
+              <input type="{{type}}" name="{{name}}" value="{{value}}" {{#if min}}min="{{min}}"{{/if}} />
+            {{/if}}
+          </dd>
+        {{/each}}
+      </dl>
+    </div>
+
+    {{#if system.level}}
+      <div class="rank">
+        <span class="label">{{localize "MAUSRITTER.Actor.Character.FIELDS.level.label"}}</span>
+        <input class="lvl" type="number" name="system.level" value="{{system.level}}" min="1" />
+        <label class="xp">
+          <span>{{localize "MAUSRITTER.Sheet.Xp"}}</span>
+          <input type="number" name="system.xp" value="{{system.xp}}" min="0" />
+          <span>{{localize "MAUSRITTER.Sheet.XpOf" next=nextLevelXp}}</span>
+        </label>
+      </div>
+    {{/if}}
+  </header>
+
+  {{#if boxes.length}}
+    <section class="stats">
+      {{#each boxes}}
+        <div class="box">
+          {{#if stat}}
+            <button type="button" class="key roll" data-action="rollSave" data-stat="{{stat}}"
+              data-tooltip="{{localize 'MAUSRITTER.Roll.SaveOf' stat=label}}">{{label}}</button>
+          {{else}}
+            <span class="key">{{label}}</span>
+          {{/if}}
+          {{#if name}}
+            <input class="val" type="number" name="{{name}}" value="{{value}}" min="0" aria-label="{{label}}" />
+          {{else}}
+            <span class="val">{{value}}</span>
+          {{/if}}
+          {{#if maxName}}
+            <input class="val max" type="number" name="{{maxName}}" value="{{max}}" min="0" aria-label="{{label}} max" />
+          {{/if}}
+        </div>
+      {{/each}}
+    </section>
+  {{/if}}
+
+  {{#if editable}}
+    <div class="sheet-actions">
+      <button type="button" class="btn" data-action="createItem"><i class="fa-solid fa-plus"></i> {{localize "MAUSRITTER.Sheet.AddItem"}}</button>
+      {{#if system.level}}
+        <button type="button" class="btn" data-action="rest"><i class="fa-solid fa-campfire"></i> {{localize "MAUSRITTER.Rest.Title"}}</button>
+      {{/if}}
     </div>
   {{/if}}
-</header>
-
-{{#if stats.length}}
-  <section class="numbers">
-    {{#each stats}}
-      <div>
-        <button type="button" class="stat-label roll" data-action="rollSave" data-stat="{{key}}"
-          data-tooltip="{{localize 'MAUSRITTER.Roll.SaveOf' stat=label}}">{{label}}</button>
-        <div class="value">
-          <input type="number" name="system.stats.{{key}}.value" value="{{value}}" min="0" /><span class="max">/<input
-              type="number" name="system.stats.{{key}}.max" value="{{max}}" min="0" /></span>
-        </div>
-      </div>
-    {{/each}}
-    <div>
-      <span class="stat-label">{{localize "MAUSRITTER.Sheet.Hp"}}</span>
-      <div class="value {{#if (lt system.hp.value system.hp.max)}}hurt{{/if}}">
-        <input type="number" name="system.hp.value" value="{{system.hp.value}}" min="0" /><span class="max">/<input
-            type="number" name="system.hp.max" value="{{system.hp.max}}" min="0" /></span>
-      </div>
-    </div>
-    {{#if (eq actor.type "character")}}
-      <div>
-        <span class="stat-label">{{localize "MAUSRITTER.Actor.Character.FIELDS.pips.label"}}</span>
-        <div class="value"><input type="number" name="system.pips" value="{{system.pips}}" min="0" /></div>
-      </div>
-    {{/if}}
-    {{#if (eq actor.type "creature")}}
-      <div>
-        <span class="stat-label">{{localize "MAUSRITTER.Actor.Creature.FIELDS.armor.label"}}</span>
-        <div class="value"><input type="number" name="system.armor" value="{{system.armor}}" min="0" /></div>
-      </div>
-    {{/if}}
-    {{#if (eq actor.type "character")}}
-      <div>
-        <span class="stat-label">{{localize "MAUSRITTER.Sheet.Grit"}}</span>
-        <div class="value">{{system.grit}}</div>
-      </div>
-    {{/if}}
-  </section>
-{{/if}}
-
-{{#if editable}}
-  <div class="sheet-actions">
-    <button type="button" data-action="createItem"><i class="fa-solid fa-plus"></i> {{localize "MAUSRITTER.Sheet.AddItem"}}</button>
-    {{#if system.level}}
-      <button type="button" data-action="rest"><i class="fa-solid fa-campfire"></i> {{localize "MAUSRITTER.Rest.Title"}}</button>
-    {{/if}}
-  </div>
-{{/if}}
 </div>

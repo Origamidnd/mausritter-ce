@@ -55,3 +55,9 @@ const SPELL_TOKENS = { DICE: "dice", SUM: "sum", мощь: "dice", сум: "sum"
 
 export const fillSpellTokens = (text, outcome) =>
   text.replace(/\[(DICE|SUM|мощь|сум)\]/g, (_, token) => outcome[SPELL_TOKENS[token]]);
+
+const XP_FOR_LEVEL = [0, 0, 1000, 3000, 6000];
+
+// Total XP needed to reach `level`: the table, then 5000 more for every level after 4.
+export const xpForLevel = (level) =>
+  level < XP_FOR_LEVEL.length ? XP_FOR_LEVEL[Math.max(level, 0)] : 6000 + (level - 4) * 5000;

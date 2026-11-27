@@ -15,9 +15,12 @@ Mausritter is copyright Losing Games.
 Rules text in the compendiums comes from the Mausritter System Reference Document 2.3.1. The
 Russian text is our own translation of the SRD. Mouse name tables are our own.
 
+Item card art (`assets/items/`) is by Isaac Williams, taken from the official Mausritter
+"Item & Condition cards", used as the Mausritter Third Party Licence allows for item card art.
+
 ## Fonts
 
-- Kurale by Cyreal, SIL Open Font License 1.1
-- Alegreya Sans and Alegreya Sans SC by Huerta Tipográfica, SIL Open Font License 1.1
+- Triod Postnaja by Daniel Johnson, SIL Open Font License 1.1
+- Overpass by The Overpass Project Authors, SIL Open Font License 1.1
 
 The licence texts ship with the system in `assets/fonts/`.

@@ -24,9 +24,7 @@ await cp(path.join(root, "content"), path.join(out, "data"), { recursive: true }
 await cp(path.join(root, "CREDITS.md"), path.join(out, "CREDITS.md"));
 
 const FONTS = {
-  kurale: ["latin-400", "cyrillic-400"],
-  "alegreya-sans": ["latin-400", "cyrillic-400", "latin-700", "cyrillic-700"],
-  "alegreya-sans-sc": ["latin-500", "cyrillic-500", "latin-700", "cyrillic-700"],
+  overpass: ["latin-400", "cyrillic-400", "latin-600", "cyrillic-600", "latin-700", "cyrillic-700"],
 };
 const fontsOut = path.join(out, "assets", "fonts");
 await mkdir(fontsOut, { recursive: true });

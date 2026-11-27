@@ -26,8 +26,8 @@
   },
   "system": {
    "description": {
-    "en": "",
-    "ru": ""
+    "en": "<p>WIL save to approach the source of fear.</p>",
+    "ru": "<p>Спасбросок воли, чтобы приблизиться к источнику страха.</p>"
    },
    "clear": {
     "en": "Short rest",
@@ -84,8 +84,8 @@
     "ru": "<p>Спасброски воли — с помехой.</p>"
    },
    "clear": {
-    "en": "Long rest",
-    "ru": "Длительный отдых"
+    "en": "Full rest",
+    "ru": "Полный отдых"
    }
   }
  }

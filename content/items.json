@@ -25,7 +25,8 @@
     "en": "Always mark usage after a fight",
     "ru": "Всегда отмечай применение после боя"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/improvised.webp"
  },
  {
   "key": "dagger",
@@ -49,7 +50,8 @@
     "one": "d6",
     "two": ""
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/dagger.webp"
  },
  {
   "key": "needle",
@@ -73,7 +75,8 @@
     "one": "d6",
     "two": ""
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/needle.webp"
  },
  {
   "key": "sword",
@@ -97,7 +100,8 @@
     "one": "d6",
     "two": "d8"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/sword.webp"
  },
  {
   "key": "axe",
@@ -121,7 +125,8 @@
     "one": "d6",
     "two": "d8"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/axe.webp"
  },
  {
   "key": "hammer",
@@ -145,7 +150,8 @@
     "one": "d6",
     "two": "d8"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/hammer.webp"
  },
  {
   "key": "pickaxe",
@@ -193,7 +199,8 @@
     "one": "",
     "two": "d10"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spear.webp"
  },
  {
   "key": "trashhook",
@@ -217,7 +224,8 @@
     "one": "",
     "two": "d10"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/trashhook.webp"
  },
  {
   "key": "sling",
@@ -241,7 +249,8 @@
     "one": "d6",
     "two": ""
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/sling.webp"
  },
  {
   "key": "bow",
@@ -265,7 +274,8 @@
     "one": "",
     "two": "d8"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/bow.webp"
  },
  {
   "key": "stones",
@@ -288,7 +298,8 @@
     "en": "Ammunition, body slot",
     "ru": "Амуниция, ячейка тела"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/stones.webp"
  },
  {
   "key": "arrows",
@@ -311,7 +322,8 @@
     "en": "Ammunition, body slot",
     "ru": "Амуниция, ячейка тела"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/arrows.webp"
  },
  {
   "key": "light-armour",
@@ -332,7 +344,8 @@
    },
    "category": "light",
    "armor": 1
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/light-armour.webp"
  },
  {
   "key": "shield-jerkin",
@@ -353,7 +366,8 @@
    },
    "category": "light",
    "armor": 1
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/light-armour.webp"
  },
  {
   "key": "heavy-armour",
@@ -374,7 +388,8 @@
    },
    "category": "heavy",
    "armor": 1
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/heavy-armour.webp"
  },
  {
   "key": "lead-coat",
@@ -395,7 +410,8 @@
    },
    "category": "heavy",
    "armor": 1
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/heavy-armour.webp"
  },
  {
   "key": "torches",
@@ -418,7 +434,8 @@
     "en": "Mark usage every 6 Turns",
     "ru": "Отмечай применение каждые 6 ходов"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/torches.webp"
  },
  {
   "key": "lantern",
@@ -441,7 +458,8 @@
     "en": "Refill with oil",
     "ru": "Заправляется маслом"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/lantern.webp"
  },
  {
   "key": "electric-lantern",
@@ -464,7 +482,8 @@
     "en": "Recharge with batteries",
     "ru": "Нужны батарейки"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/electric-lantern.webp"
  },
  {
   "key": "rations",
@@ -483,7 +502,8 @@
     "value": 0,
     "max": 3
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/rations.webp"
  },
  {
   "key": "dried-mushroom",
@@ -506,7 +526,8 @@
     "en": "As rations",
     "ru": "Как пайки"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/rations.webp"
  },
  {
   "key": "pip-purse",
@@ -525,7 +546,8 @@
     "value": 0,
     "max": 250
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/pip-purse.webp"
  },
  {
   "key": "cookpots",
@@ -1369,7 +1391,8 @@
     "en": "<p>Burn in the heart of a raging fire for three days and nights.</p>",
     "ru": "<p>Три дня и три ночи пролежать в сердце бушующего пламени.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-3.webp"
  },
  {
   "key": "spell-heal",
@@ -1396,7 +1419,8 @@
     "en": "<p>Cut self for d6 STR damage, sprinkle the spell with the blood.</p>",
     "ru": "<p>Нанеси себе d6 урона силе и окропи заклинание своей кровью.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-4.webp"
  },
  {
   "key": "spell-magic-missile",
@@ -1423,7 +1447,8 @@
     "en": "<p>Drop from a height of at least 30ft. Touch the spell within one Turn.</p>",
     "ru": "<p>Упасть с высоты не меньше 30 футов. Коснись заклинания в течение хода.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-5.webp"
  },
  {
   "key": "spell-fear",
@@ -1450,7 +1475,8 @@
     "en": "<p>Receive the Frightened Condition from a hostile creature while carrying the spell.</p>",
     "ru": "<p>Получи состояние «Испуган» от враждебного существа, держа заклинание при себе.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-1.webp"
  },
  {
   "key": "spell-darkness",
@@ -1477,7 +1503,8 @@
     "en": "<p>Leave uncovered in a lightless place for three days.</p>",
     "ru": "<p>Оставить открытым в месте без единого луча света на три дня.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-2.webp"
  },
  {
   "key": "spell-restore",
@@ -1504,7 +1531,8 @@
     "en": "<p>Bury in a peaceful field or riverbank for three days.</p>",
     "ru": "<p>Закопать в тихом поле или на берегу реки на три дня.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-3.webp"
  },
  {
   "key": "spell-be-understood",
@@ -1531,7 +1559,8 @@
     "en": "<p>Give away freely to a creature of another species.</p>",
     "ru": "<p>Отдать безвозмездно существу другого вида.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-4.webp"
  },
  {
   "key": "spell-ghost-beetle",
@@ -1558,7 +1587,8 @@
     "en": "<p>Bury in a beetle graveyard for three nights.</p>",
     "ru": "<p>Закопать на кладбище жуков на три ночи.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-5.webp"
  },
  {
   "key": "spell-light",
@@ -1585,7 +1615,8 @@
     "en": "<p>Catch in the first light of a sunrise and the last light of sunset for three days.</p>",
     "ru": "<p>Ловить первый луч рассвета и последний луч заката три дня подряд.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-1.webp"
  },
  {
   "key": "spell-invisible-ring",
@@ -1612,7 +1643,8 @@
     "en": "<p>Build an iron ring the same size as last cast. Pass the spell though it. Dissolves the ring.</p>",
     "ru": "<p>Выковать железное кольцо того же размера, что при прошлом чтении, и провести сквозь него заклинание. Кольцо растворится.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-2.webp"
  },
  {
   "key": "spell-knock",
@@ -1639,7 +1671,8 @@
     "en": "<p>Put in a locked box, inside a locked box, inside a locked box. Leave for three days.</p>",
     "ru": "<p>Положить в запертую шкатулку, в запертой шкатулке, в запертой шкатулке. Оставить на три дня.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-3.webp"
  },
  {
   "key": "spell-grease",
@@ -1666,7 +1699,8 @@
     "en": "<p>Rub all over in animal fat. Leave until it putrefies.</p>",
     "ru": "<p>Натереть животным жиром и оставить, пока он не протухнет.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-4.webp"
  },
  {
   "key": "spell-grow",
@@ -1693,7 +1727,8 @@
     "en": "<p>Leave in the highest branches of a tall tree for three days.</p>",
     "ru": "<p>Оставить в верхних ветвях высокого дерева на три дня.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-5.webp"
  },
  {
   "key": "spell-invisibility",
@@ -1720,7 +1755,8 @@
     "en": "<p>Go a day without opening your eyes once, while holding the spell.</p>",
     "ru": "<p>Провести день, ни разу не открыв глаз и держа заклинание в лапах.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-1.webp"
  },
  {
   "key": "spell-catnip",
@@ -1747,6 +1783,7 @@
     "en": "<p>Give a cat a gift it truly desires.</p>",
     "ru": "<p>Подарить кошке то, чего она по-настоящему желает.</p>"
    }
-  }
+  },
+  "img": "systems/mausritter-ce/assets/items/spell-2.webp"
  }
 ]

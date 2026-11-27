@@ -304,25 +304,30 @@
     },
     "Tab": {
       "inventory": "Inventory",
-      "notes": "Notes"
+      "notes": "Notes",
+      "attacks": "Attacks"
     },
     "Area": {
       "carried": {
-        "label": "Paws & body",
-        "paws": "Paws",
-        "body": "Body"
+        "main": "Main paw",
+        "off": "Off paw"
       },
       "pack": {
         "label": "Pack",
-        "note": "takes an action to draw"
+        "caption": "In a fight, getting something out takes your action."
       },
       "grit": {
         "label": "Grit",
-        "note": "conditions here have no effect",
-        "locked": "from level {level}"
+        "locked": "from level {level}",
+        "caption": "A condition here has no effect until it is cleared."
       },
-      "store": {
-        "label": "Storage"
+      "paws": {
+        "label": "Paws",
+        "caption": "What the mouse is holding right now."
+      },
+      "body": {
+        "label": "Body",
+        "caption": "Swap into a paw as a free action."
       }
     },
     "Inventory": {
@@ -334,7 +339,7 @@
       "Label": "Mausritter CE sheet",
       "AddItem": "Add item",
       "Xp": "XP",
-      "Hp": "HP",
+      "Hp": "Hit Protection",
       "Grit": "Grit",
       "Rotate": "Rotate",
       "Edit": "Edit",
@@ -344,7 +349,7 @@
       "GripHint": "Click to switch between one and both paws",
       "ArmorValue": "{armor} armour",
       "Effect": "Effect",
-      "SpellEffect": "Effect"
+      "XpOf": "of {next}"
     },
     "Generator": {
       "Title": "Roll a mouse",

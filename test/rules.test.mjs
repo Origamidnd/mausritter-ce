@@ -4,6 +4,7 @@ import {
   GRIT_UNLOCK_LEVELS,
   spellOutcome,
   splitDamage,
+  xpForLevel,
 } from "../src/module/rules.mjs";
 
 describe("spellOutcome", () => {
@@ -49,5 +50,11 @@ describe("fillSpellTokens", () => {
 describe("GRIT_UNLOCK_LEVELS", () => {
   it("lists the levels where each grit slot opens", () => {
     expect(GRIT_UNLOCK_LEVELS).toEqual([2, 3, 5]);
+  });
+});
+
+describe("xpForLevel", () => {
+  it("follows the advancement table, then 5000 per level", () => {
+    expect([1, 2, 3, 4, 5, 6].map(xpForLevel)).toEqual([0, 1000, 3000, 6000, 11000, 16000]);
   });
 });

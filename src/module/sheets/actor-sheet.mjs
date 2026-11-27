@@ -1,6 +1,7 @@
 import { fits, footprint } from "../inventory.mjs";
-import { GRIT_UNLOCK_LEVELS, STATS } from "../rules.mjs";
+import { GRIT_UNLOCK_LEVELS, STATS, xpForLevel } from "../rules.mjs";
 import { choose, t } from "../dialogs.mjs";
+import { replaceBrokenImages } from "./images.mjs";
 
 const { HandlebarsApplicationMixin, DialogV2 } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -29,13 +30,66 @@ function cardContext(item, block) {
     armor: item.type === "armor" ? system.armor : null,
     damage: item.type === "weapon" ? { ...system.damage, twoPaws: system.twoPaws } : null,
     clear: item.type === "condition" ? system.clear : null,
-    effect: item.type === "condition" ? system.description.replace(/<[^>]*>/g, " ").trim() : "",
+    contents: item.type === "storage" ? `${system.contents.value} / ${system.contents.max}` : null,
+    effect: item.type === "condition" ? system.description.replace(/<[^>]*>/g, " ").trim() : null,
   };
+}
+
+const field = (system, path) => game.i18n.localize(system.schema.getField(path).label);
+
+function ledger(actor) {
+  const { system } = actor;
+  const text = (path) => ({
+    label: field(system, path),
+    name: `system.${path}`,
+    value: foundry.utils.getProperty(system, path),
+    type: "text",
+  });
+  const number = (path, min = 0) => ({ ...text(path), type: "number", min });
+  switch (actor.type) {
+    case "character":
+      return DETAILS.map((key) => text(`details.${key}`));
+    case "hireling":
+      return [text("disposition"), number("wage")];
+    case "creature":
+      return [{ ...text("wants"), multiline: true }];
+    case "storage":
+      return [text("kind"), number("size.width", 1), number("size.height", 1)];
+    default:
+      return [];
+  }
+}
+
+function boxes(actor) {
+  const { system } = actor;
+  if (!system.stats) return [];
+  const list = STATS.map((key) => ({
+    stat: key,
+    label: t(`MAUSRITTER.Stat.${key}.long`),
+    name: `system.stats.${key}.value`,
+    value: system.stats[key].value,
+    maxName: `system.stats.${key}.max`,
+    max: system.stats[key].max,
+  }));
+  if ("pips" in system)
+    list.push({ label: field(system, "pips"), name: "system.pips", value: system.pips });
+  // Creatures store their armour; mice and hirelings get it from worn armour, so it is read-only.
+  if ("armor" in system) {
+    const stored = "armor" in system.schema.fields;
+    list.push({
+      label: t("MAUSRITTER.Actor.Creature.FIELDS.armor.label"),
+      name: stored ? "system.armor" : null,
+      value: system.armor,
+    });
+  }
+  if (actor.type === "character")
+    list.push({ label: t("MAUSRITTER.Sheet.Grit"), value: system.grit });
+  return list;
 }
 
 export class MausritterActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static DEFAULT_OPTIONS = {
-    classes: ["mausritter", "sheet", "actor"],
+    classes: ["mausritter", "sheet", "actor", "themed", "theme-light"],
     position: { width: 800, height: "auto" },
     window: { resizable: true },
     form: { submitOnChange: true },
@@ -69,30 +123,24 @@ export class MausritterActorSheet extends HandlebarsApplicationMixin(ActorSheetV
 
   async _prepareContext(options) {
     const context = await super._prepareContext(options);
-    const { system } = this.actor;
+    const actor = this.actor;
+    const { system } = actor;
     return Object.assign(context, {
-      actor: this.actor,
+      actor,
       system,
-      stats: system.stats
-        ? STATS.map((key) => ({
-            key,
-            ...system.stats[key],
-            label: t(`MAUSRITTER.Stat.${key}.abbr`),
-          }))
-        : [],
-      details: system.details
-        ? DETAILS.map((key) => ({
-            key,
-            value: system.details[key],
-            label: t(`MAUSRITTER.Actor.Character.FIELDS.details.${key}.label`),
-          }))
-        : [],
+      ledger: ledger(actor),
+      boxes: boxes(actor),
+      hurt: system.hp && system.hp.value < system.hp.max,
+      nextLevelXp: system.level
+        ? xpForLevel(system.level + 1).toLocaleString(game.i18n.lang)
+        : null,
     });
   }
 
   async _preparePartContext(partId, context, options) {
     context = await super._preparePartContext(partId, context, options);
     context.tab = context.tabs?.[partId];
+    if (partId === "header") Object.assign(context, this.#headerContext());
     if (partId === "inventory") Object.assign(context, this.#inventoryContext());
     if (partId === "notes") {
       const enrich = (html) =>
@@ -107,19 +155,38 @@ export class MausritterActorSheet extends HandlebarsApplicationMixin(ActorSheetV
     return context;
   }
 
+  #headerContext() {
+    const actor = this.actor;
+    const { system } = actor;
+    return {
+      ledger: ledger(actor),
+      boxes: boxes(actor),
+      hurt: system.hp && system.hp.value < system.hp.max,
+      nextLevelXp: system.level
+        ? xpForLevel(system.level + 1).toLocaleString(game.i18n.lang)
+        : null,
+    };
+  }
+
   #inventoryContext() {
     const actor = this.actor;
     const { placed, overflow } = actor.arrangeInventory();
     const areas = actor.inventoryLayout.map((area) => ({
       ...area,
-      label: t(`MAUSRITTER.Area.${area.key}.label`),
-      note: game.i18n.has(`MAUSRITTER.Area.${area.key}.note`)
-        ? t(`MAUSRITTER.Area.${area.key}.note`)
-        : "",
-      slots: Array.from({ length: area.cols * area.rows }, (_, i) => ({
-        col: (i % area.cols) + 1,
-        row: Math.floor(i / area.cols) + 1,
+      captions: (area.captions ?? []).map((key) => ({
+        title: t(`MAUSRITTER.Area.${key}.label`),
+        text: t(`MAUSRITTER.Area.${key}.caption`),
       })),
+      slots: Array.from({ length: area.cols * area.rows }, (_, i) => {
+        const x = i % area.cols;
+        const y = Math.floor(i / area.cols);
+        const label = area.labels?.[x]?.[y];
+        return {
+          col: x + 1,
+          row: y + 1,
+          ...(label ? { label: t(`MAUSRITTER.Area.${label}`) } : { number: i + 1 }),
+        };
+      }),
       locked:
         area.key === "grit"
           ? GRIT_UNLOCK_LEVELS.slice(area.cols).map((level) =>
@@ -135,6 +202,7 @@ export class MausritterActorSheet extends HandlebarsApplicationMixin(ActorSheetV
 
   _onFirstRender(context, options) {
     super._onFirstRender(context, options);
+    replaceBrokenImages(this.element);
     this.element.addEventListener("contextmenu", (event) => {
       const dots = event.target.closest(".usage-dots");
       if (!dots) return;
@@ -312,11 +380,17 @@ export class CharacterSheet extends MausritterActorSheet {
 }
 
 export class HirelingSheet extends MausritterActorSheet {
-  static DEFAULT_OPTIONS = { classes: ["hireling"], position: { width: 560 } };
+  static DEFAULT_OPTIONS = { classes: ["hireling"], position: { width: 640 } };
 }
 
 export class CreatureSheet extends MausritterActorSheet {
-  static DEFAULT_OPTIONS = { classes: ["creature"], position: { width: 560 } };
+  static DEFAULT_OPTIONS = { classes: ["creature"], position: { width: 600 } };
+
+  _prepareTabs(group) {
+    const tabs = super._prepareTabs(group);
+    if (tabs.inventory) tabs.inventory.label = "MAUSRITTER.Tab.attacks";
+    return tabs;
+  }
 }
 
 export class StorageSheet extends MausritterActorSheet {

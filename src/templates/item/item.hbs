@@ -1,40 +1,52 @@
 <div class="item-sheet-body">
-  <header class="sheet-header">
-    <img class="item-img" src="{{item.img}}" alt="" data-action="editImage" data-edit="img" />
-    <input class="name" type="text" name="name" value="{{item.name}}" />
-    <span class="type-label">{{localize (concat "TYPES.Item." item.type)}}</span>
+  <header class="item-head">
+    <img class="pic" src="{{item.img}}" alt="" data-action="editImage" data-edit="img" />
+    <div>
+      <span class="label">{{localize (concat "TYPES.Item." item.type)}}</span>
+      <input class="name" type="text" name="name" value="{{item.name}}" aria-label="{{localize 'Name'}}" />
+    </div>
   </header>
 
   <div class="fields">
     {{#if isWeapon}}
-      {{formGroup systemFields.category value=system.category choices=weaponCategories localize=true}}
-      {{formGroup systemFields.damage.fields.one value=system.damage.one localize=true}}
-      {{formGroup systemFields.damage.fields.two value=system.damage.two localize=true}}
-      {{formGroup systemFields.twoPaws value=system.twoPaws localize=true}}
+      <label><span>{{localize systemFields.category.label}}</span>{{formInput systemFields.category value=system.category choices=weaponCategories}}</label>
+      <div class="row-field">
+        <span>{{localize "MAUSRITTER.Item.Weapon.FIELDS.twoPaws.label"}}</span>
+        <span class="seg">
+          <button type="button" data-action="setGrip" data-two="false" aria-pressed="{{not system.twoPaws}}">{{localize systemFields.damage.fields.one.label}} {{system.damage.one}}</button>
+          <button type="button" data-action="setGrip" data-two="true" aria-pressed="{{system.twoPaws}}">{{localize systemFields.damage.fields.two.label}} {{system.damage.two}}</button>
+        </span>
+      </div>
+      <label><span>{{localize systemFields.damage.fields.one.label}}</span>{{formInput systemFields.damage.fields.one value=system.damage.one}}</label>
+      <label><span>{{localize systemFields.damage.fields.two.label}}</span>{{formInput systemFields.damage.fields.two value=system.damage.two}}</label>
     {{/if}}
     {{#if isArmor}}
-      {{formGroup systemFields.category value=system.category choices=armorCategories localize=true}}
-      {{formGroup systemFields.armor value=system.armor localize=true}}
+      <label><span>{{localize systemFields.category.label}}</span>{{formInput systemFields.category value=system.category choices=armorCategories}}</label>
+      <label><span>{{localize systemFields.armor.label}}</span>{{formInput systemFields.armor value=system.armor}}</label>
     {{/if}}
     {{#if isContainer}}
-      {{formGroup systemFields.contents.fields.value value=system.contents.value localize=true}}
-      {{formGroup systemFields.contents.fields.max value=system.contents.max localize=true}}
+      <label><span>{{localize systemFields.contents.fields.value.label}}</span>{{formInput systemFields.contents.fields.value value=system.contents.value}}</label>
+      <label><span>{{localize systemFields.contents.fields.max.label}}</span>{{formInput systemFields.contents.fields.max value=system.contents.max}}</label>
     {{/if}}
     {{#if isCondition}}
-      {{formGroup systemFields.clear value=system.clear localize=true}}
+      <label class="wide"><span>{{localize systemFields.clear.label}}</span>{{formInput systemFields.clear value=system.clear}}</label>
     {{/if}}
     {{#if isGear}}
-      {{formGroup systemFields.usage.fields.value value=system.usage.value localize=true}}
-      {{formGroup systemFields.usage.fields.max value=system.usage.max localize=true}}
-      {{formGroup systemFields.cost value=system.cost localize=true}}
-      {{formGroup systemFields.tag value=system.tag localize=true}}
+      <label><span>{{localize systemFields.usage.label}}</span>
+        <span class="pair">{{formInput systemFields.usage.fields.value value=system.usage.value}} / {{formInput systemFields.usage.fields.max value=system.usage.max}}</span>
+      </label>
+      <label><span>{{localize systemFields.cost.label}}</span>{{formInput systemFields.cost value=system.cost}}</label>
+      <label class="wide"><span>{{localize systemFields.tag.label}}</span>{{formInput systemFields.tag value=system.tag}}</label>
     {{/if}}
-    {{formGroup systemFields.size.fields.width value=system.size.width localize=true}}
-    {{formGroup systemFields.size.fields.height value=system.size.height localize=true}}
-    {{formGroup systemFields.color value=system.color localize=true}}
+    <div class="row-field wide">
+      <span>{{localize systemFields.size.label}}</span>
+      <span class="seg">
+        {{#each sizes}}<button type="button" data-action="setSize" data-width="{{width}}" data-height="{{height}}" aria-pressed="{{active}}">{{width}}×{{height}}</button>{{/each}}
+      </span>
+    </div>
   </div>
 
-  <h3>{{#if isCondition}}{{localize "MAUSRITTER.Sheet.Effect"}}{{else if isSpell}}{{localize "MAUSRITTER.Sheet.SpellEffect"}}{{else}}{{localize "MAUSRITTER.Item.Base.FIELDS.description.label"}}{{/if}}</h3>
+  <h3>{{#if isCondition}}{{localize "MAUSRITTER.Sheet.Effect"}}{{else}}{{localize "MAUSRITTER.Item.Base.FIELDS.description.label"}}{{/if}}</h3>
   <prose-mirror name="system.description" value="{{system.description}}" toggled="true" {{#unless editable}}disabled{{/unless}}>
     {{{descriptionHTML}}}
   </prose-mirror>

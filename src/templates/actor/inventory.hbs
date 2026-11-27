@@ -1,30 +1,33 @@
 <section class="tab inventory {{tab.cssClass}}" data-tab="inventory" data-group="sheet">
-  <div class="pockets">
-    {{#each areas}}
-      <div class="pocket {{key}}">
-        <span class="pocket-tag">{{label}}{{#if note}} <small>· {{note}}</small>{{/if}}</span>
-        {{#if (eq key "carried")}}
-          <div class="column-labels"><span>{{localize "MAUSRITTER.Area.carried.paws"}}</span><span>{{localize "MAUSRITTER.Area.carried.body"}}</span></div>
-        {{/if}}
-        <div class="area-grid" data-area="{{key}}" data-cols="{{cols}}" data-rows="{{rows}}"
-          style="--cols: {{cols}}; --rows: {{rows}};">
-          {{#each slots}}<div class="slot" style="grid-column: {{col}}; grid-row: {{row}};"></div>{{/each}}
-          {{#each cards}}{{> "systems/mausritter-ce/templates/actor/card.hbs"}}{{/each}}
-        </div>
-        {{#if locked.length}}
-          <div class="locked-slots">
-            {{#each locked}}<div class="slot locked">{{this}}</div>{{/each}}
+  {{#if areas.length}}
+    <div class="areas">
+      {{#each areas}}
+        <div class="area {{key}}">
+          <div class="area-grid" data-area="{{key}}" data-cols="{{cols}}" data-rows="{{rows}}"
+            style="--cols: {{cols}}; --rows: {{rows}};">
+            {{#each slots}}
+              <div class="slot" style="grid-column: {{col}}; grid-row: {{row}};">
+                {{#if number}}<span class="num">{{number}}</span>{{else}}<span class="ghost">{{label}}</span>{{/if}}
+              </div>
+            {{/each}}
+            {{#each cards}}{{> "systems/mausritter-ce/templates/actor/card.hbs"}}{{/each}}
           </div>
-        {{/if}}
-      </div>
-    {{/each}}
-  </div>
+          {{#if locked.length}}
+            <div class="locked-slots">
+              {{#each locked}}<div class="slot locked"><span>{{this}}</span></div>{{/each}}
+            </div>
+          {{/if}}
+          <div class="captions">
+            {{#each captions}}<div><b>{{title}}</b>{{text}}</div>{{/each}}
+          </div>
+        </div>
+      {{/each}}
+    </div>
+  {{/if}}
 
   {{#if overflow.length}}
-    <div class="pocket loose {{#if areas.length}}encumbered{{/if}}">
-      <span class="pocket-tag">
-        {{#if areas.length}}{{localize "MAUSRITTER.Inventory.Encumbered"}}{{else}}{{localize "MAUSRITTER.Inventory.AttacksTraits"}}{{/if}}
-      </span>
+    <div class="loose {{#if areas.length}}encumbered{{/if}}">
+      <h3>{{#if areas.length}}{{localize "MAUSRITTER.Inventory.Encumbered"}}{{else}}{{localize "MAUSRITTER.Inventory.AttacksTraits"}}{{/if}}</h3>
       <div class="loose-cards">
         {{#each overflow}}{{> "systems/mausritter-ce/templates/actor/card.hbs"}}{{/each}}
       </div>
