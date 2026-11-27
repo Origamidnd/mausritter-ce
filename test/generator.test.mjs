@@ -68,5 +68,6 @@ describe("itemData", () => {
     expect(itemData(fireball, "ru").name).toBe("Огненный шар");
     expect(itemData(fireball, "ru").system.description).toContain("[сум]");
     expect(itemData(fireball, "de").name).toBe("Fireball");
+    expect(itemData(fireball, "ru").system.recharge).toContain("пламени");
   });
 });

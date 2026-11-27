@@ -1,0 +1,92 @@
+[
+ {
+  "key": "exhausted",
+  "type": "condition",
+  "name": {
+   "en": "Exhausted",
+   "ru": "Изнурён"
+  },
+  "system": {
+   "description": {
+    "en": "",
+    "ru": ""
+   },
+   "clear": {
+    "en": "Long rest",
+    "ru": "Длительный отдых"
+   }
+  }
+ },
+ {
+  "key": "frightened",
+  "type": "condition",
+  "name": {
+   "en": "Frightened",
+   "ru": "Испуган"
+  },
+  "system": {
+   "description": {
+    "en": "",
+    "ru": ""
+   },
+   "clear": {
+    "en": "Short rest",
+    "ru": "Передышка"
+   }
+  }
+ },
+ {
+  "key": "hungry",
+  "type": "condition",
+  "name": {
+   "en": "Hungry",
+   "ru": "Голоден"
+  },
+  "system": {
+   "description": {
+    "en": "",
+    "ru": ""
+   },
+   "clear": {
+    "en": "Eat a meal",
+    "ru": "Поесть"
+   }
+  }
+ },
+ {
+  "key": "injured",
+  "type": "condition",
+  "name": {
+   "en": "Injured",
+   "ru": "Ранен"
+  },
+  "system": {
+   "description": {
+    "en": "<p>Disadvantage on STR and DEX saves.</p>",
+    "ru": "<p>Спасброски силы и ловкости — с помехой.</p>"
+   },
+   "clear": {
+    "en": "Full rest",
+    "ru": "Полный отдых"
+   }
+  }
+ },
+ {
+  "key": "drained",
+  "type": "condition",
+  "name": {
+   "en": "Drained",
+   "ru": "Опустошён"
+  },
+  "system": {
+   "description": {
+    "en": "<p>Disadvantage on WIL saves.</p>",
+    "ru": "<p>Спасброски воли — с помехой.</p>"
+   },
+   "clear": {
+    "en": "Long rest",
+    "ru": "Длительный отдых"
+   }
+  }
+ }
+]

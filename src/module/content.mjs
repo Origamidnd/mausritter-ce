@@ -13,16 +13,25 @@ export const localized = (text, lang) => (text ? (text[lang] ?? text.en) : "");
 
 export const contentLanguage = (locale) => (locale.startsWith("ru") ? "ru" : "en");
 
+const isTranslation = (value) =>
+  value && typeof value === "object" && !Array.isArray(value) && typeof value.en === "string";
+
+// Replaces every {en, ru, ...} value, however deep, with the text in `lang`.
+export function localizeDeep(value, lang) {
+  if (isTranslation(value)) return localized(value, lang);
+  if (Array.isArray(value)) return value.map((v) => localizeDeep(v, lang));
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, localizeDeep(v, lang)]));
+  }
+  return value;
+}
+
 export function itemData(entry, lang) {
-  const system = structuredClone(entry.system);
-  if (entry.description) system.description = localized(entry.description, lang);
-  if (entry.recharge) system.recharge = localized(entry.recharge, lang);
-  if (entry.tag) system.tag = localized(entry.tag, lang);
   return {
     name: localized(entry.name, lang),
     type: entry.type,
     img: entry.img ?? DEFAULT_IMG[entry.type],
-    system,
+    system: localizeDeep(entry.system ?? {}, lang),
     flags: { "mausritter-ce": { key: entry.key } },
   };
 }

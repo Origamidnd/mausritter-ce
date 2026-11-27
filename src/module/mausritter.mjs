@@ -8,6 +8,7 @@ import * as macros from "./macros.mjs";
 import * as actorSheets from "./sheets/actor-sheet.mjs";
 import { MausritterItemSheet } from "./sheets/item-sheet.mjs";
 import { createMouse } from "./apps/generator.mjs";
+import { contentLanguage } from "./content.mjs";
 
 const TEMPLATES = [CARD_TEMPLATE, "systems/mausritter-ce/templates/actor/card.hbs"];
 
@@ -75,4 +76,24 @@ Hooks.on("renderActorDirectory", (app, html) => {
   button.innerHTML = `<i class="fa-solid fa-dice"></i> ${game.i18n.localize("MAUSRITTER.Generator.Title")}`;
   button.addEventListener("click", () => createMouse());
   html.querySelector(".header-actions")?.append(button);
+});
+
+// Compendiums come in one set per language; keep only the reader's, so search and link pickers
+// do not offer the other one.
+Hooks.once("setup", () => {
+  const lang = contentLanguage(game.i18n.lang);
+  for (const pack of [...game.packs]) {
+    const packLang = pack.metadata.flags?.[game.system.id]?.lang;
+    if (packLang && packLang !== lang) game.packs.delete(pack.collection);
+  }
+});
+
+Hooks.on("renderCompendiumDirectory", (app, html) => {
+  const ours = new Set(game.system.packFolders?.map((folder) => folder.name));
+  for (const folder of html.querySelectorAll(".folder")) {
+    const name = folder
+      .querySelector(":scope > header, :scope > .folder-header")
+      ?.textContent.trim();
+    if (ours.has(name) && !folder.querySelector("[data-pack]")) folder.remove();
+  }
 });

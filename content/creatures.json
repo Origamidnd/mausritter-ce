@@ -1,0 +1,664 @@
+[
+ {
+  "key": "cat",
+  "name": {
+   "en": "Cat",
+   "ru": "Кошка"
+  },
+  "hp": 15,
+  "str": 15,
+  "dex": 15,
+  "wil": 10,
+  "armor": 1,
+  "wants": {
+   "en": "To be served. If mice pledge fealty and give bribes, they may be allowed to live",
+   "ru": "Чтобы ей служили. Если мыши присягнут на верность и принесут дары, их могут оставить в живых."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Swipe",
+     "ru": "Удар лапой"
+    },
+    "damage": "d6"
+   },
+   {
+    "name": {
+     "en": "Bite",
+     "ru": "Укус"
+    },
+    "damage": "d8"
+   }
+  ],
+  "traits": [
+   {
+    "en": "Warband scale",
+    "ru": "Масштаб боевого отряда"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Cat lords",
+    "ru": "Кошачьи лорды"
+   },
+   "list": [
+    {
+     "en": "Balthazar — Loves to eat the finest delicacies"
+    },
+    {
+     "en": "Melchior — Loves gold, jewels and wealth"
+    },
+    {
+     "en": "Solomon — Plays cruel games with captives"
+    },
+    {
+     "en": "Hammurabi — Rules with harsh, unbending logic"
+    },
+    {
+     "en": "Nefertiti — Loves art, poetry and beautiful things"
+    },
+    {
+     "en": "Zenobia — Forming an army of conquest, wants to rule"
+    }
+   ]
+  }
+ },
+ {
+  "key": "centipede",
+  "name": {
+   "en": "Centipede",
+   "ru": "Многоножка"
+  },
+  "hp": 8,
+  "str": 10,
+  "dex": 12,
+  "wil": 8,
+  "armor": 1,
+  "wants": {
+   "en": "To wander and devour",
+   "ru": "Бродить и пожирать."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Venomous bite",
+     "ru": "Ядовитый укус"
+    },
+    "damage": "d6",
+    "note": {
+     "en": "<p>Damages dex instead of str</p>",
+     "ru": "<p>Урон по ловкости вместо силы</p>"
+    }
+   }
+  ],
+  "traits": [
+   {
+    "en": "Critical damage: Venom takes effect, d12 damage to STR",
+    "ru": "Критический урон: действует яд, d12 урона по силе"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Chilling centipedes",
+    "ru": "Жуткие многоножки"
+   },
+   "list": [
+    {
+     "en": "Giant — As big as a snake. 12hp, STR 15, Armour 2"
+    },
+    {
+     "en": "Swimming — Drags prey under water"
+    },
+    {
+     "en": "Tiger — Yellow and black bands, d8 damage bite"
+    },
+    {
+     "en": "Glutton — Always hungry, never stops growing"
+    },
+    {
+     "en": "Racer — A delicacy, if you can catch them"
+    },
+    {
+     "en": "Feathered — Can glide short distances"
+    }
+   ]
+  }
+ },
+ {
+  "key": "crow",
+  "name": {
+   "en": "Crow",
+   "ru": "Ворона"
+  },
+  "hp": 12,
+  "str": 12,
+  "dex": 15,
+  "wil": 15,
+  "armor": 1,
+  "wants": {
+   "en": "To protect the secret hallowed places from those that would do them harm",
+   "ru": "Защищать тайные священные места от тех, кто может им навредить."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Peck",
+     "ru": "Клевок"
+    },
+    "damage": "d8"
+   }
+  ],
+  "traits": [
+   {
+    "en": "Flies 3x normal speed, knows two songs",
+    "ru": "Летает втрое быстрее обычного, знает две песни"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Crow songs",
+    "ru": "Вороньи песни"
+   },
+   "list": [
+    {
+     "en": "Dawn — Create a blindingly bright light"
+    },
+    {
+     "en": "Sorrow — All who hear: Make WIL save or take Frightened"
+    },
+    {
+     "en": "Sight — Vaguely foretell a future event"
+    },
+    {
+     "en": "Wind — Powerful gust. Make STR save or knocked down."
+    },
+    {
+     "en": "Past — See past event concerning those present"
+    },
+    {
+     "en": "Truth — All who hear: Cannot lie while the song lasts"
+    }
+   ]
+  }
+ },
+ {
+  "key": "faerie",
+  "name": {
+   "en": "Faerie",
+   "ru": "Фея"
+  },
+  "hp": 6,
+  "str": 10,
+  "dex": 15,
+  "wil": 15,
+  "armor": 0,
+  "wants": {
+   "en": "To further the Faerie Queen’s strange agenda",
+   "ru": "Продвигать странные замыслы Королевы фей."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Silver rapier",
+     "ru": "Серебряная рапира"
+    },
+    "damage": "d8"
+   }
+  ],
+  "traits": [
+   {
+    "en": "Knows one spell",
+    "ru": "Знает одно заклинание"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Faerie agendas",
+    "ru": "Замыслы фей"
+   },
+   "list": [
+    {
+     "en": "Kidnapping baby mice, to raise as their own"
+    },
+    {
+     "en": "Giving gifts that cause violent jealousy"
+    },
+    {
+     "en": "Playing music that bewitches mice into their service"
+    },
+    {
+     "en": "Using a glamour to appear as a mouse in distress"
+    },
+    {
+     "en": "Rotting the food in winter storehouses"
+    },
+    {
+     "en": "Tricking a settlement out of their legal standing"
+    }
+   ]
+  }
+ },
+ {
+  "key": "frog",
+  "name": {
+   "en": "Frog",
+   "ru": "Лягушка"
+  },
+  "hp": 6,
+  "str": 12,
+  "dex": 15,
+  "wil": 8,
+  "armor": 1,
+  "wants": {
+   "en": "To gallantly complete their quest",
+   "ru": "Доблестно завершить свой подвиг."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Spear",
+     "ru": "Копьё"
+    },
+    "damage": "d10"
+   },
+   {
+    "name": {
+     "en": "Tongue",
+     "ru": "Язык"
+    },
+    "damage": "d6"
+   }
+  ],
+  "traits": [
+   {
+    "en": "Critical damage: Leap out of reach",
+    "ru": "Критический урон: отпрыгивает за пределы досягаемости"
+   },
+   {
+    "en": "Always goes first unless surprised, leaps 2x normal speed",
+    "ru": "Всегда ходит первой, если не застигнута врасплох; прыгает вдвое дальше обычного"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Frog knights-errant",
+    "ru": "Странствующие лягушачьи рыцари"
+   },
+   "list": [
+    {
+     "en": "Gwal — Strong, kind of heart and simple of mind"
+    },
+    {
+     "en": "Phillip — Cursed human, searching for a cure"
+    },
+    {
+     "en": "Lurf — Unsound sense of honor, rash in anger"
+    },
+    {
+     "en": "Slup — Set on slaying a great beast, no matter the cost"
+    },
+    {
+     "en": "Uuu — Desperate to prove their strength at jousting"
+    },
+    {
+     "en": "Puc — Searching for the legendary Mug of Truth"
+    }
+   ]
+  }
+ },
+ {
+  "key": "ghost",
+  "name": {
+   "en": "Ghost",
+   "ru": "Призрак"
+  },
+  "hp": 9,
+  "str": 5,
+  "dex": 10,
+  "wil": 10,
+  "armor": 0,
+  "wants": {
+   "en": "Freedom from the pain that binds them to the mortal realm",
+   "ru": "Освободиться от боли, что держит его в мире смертных."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Chilling touch",
+     "ru": "Леденящее касание"
+    },
+    "damage": "d8",
+    "note": {
+     "en": "<p>Damages wil</p>",
+     "ru": "<p>Урон по воле</p>"
+    }
+   }
+  ],
+  "traits": [
+   {
+    "en": "Ghostly power",
+    "ru": "Призрачная сила"
+   },
+   {
+    "en": "Critical damage: Possess the creature",
+    "ru": "Критический урон: вселяется в существо"
+   },
+   {
+    "en": "Only harmed by silver or magic weapons",
+    "ru": "Ранить можно только серебряным или магическим оружием"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Ghostly powers",
+    "ru": "Призрачные силы"
+   },
+   "list": [
+    {
+     "en": "Shimmer — Create d3 illusions of itself"
+    },
+    {
+     "en": "Poltergeist — Throws a creature/object d6 x 6\""
+    },
+    {
+     "en": "Entrap — Pull a creature into the spirit realm for a Round"
+    },
+    {
+     "en": "Doom — Give Frightened Condition to a creature"
+    },
+    {
+     "en": "Rot — Destroys all rations carried by a creature"
+    },
+    {
+     "en": "Incorporeal — Float into wall/floor, reappear elsewhere"
+    }
+   ]
+  }
+ },
+ {
+  "key": "mouse",
+  "name": {
+   "en": "Mouse",
+   "ru": "Мышь"
+  },
+  "hp": 3,
+  "str": 9,
+  "dex": 9,
+  "wil": 9,
+  "armor": 0,
+  "wants": {
+   "en": "To feel safe",
+   "ru": "Чувствовать себя в безопасности."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Sword",
+     "ru": "Меч"
+    },
+    "damage": "d6"
+   },
+   {
+    "name": {
+     "en": "Bow",
+     "ru": "Лук"
+    },
+    "damage": "d6"
+   }
+  ],
+  "traits": [],
+  "variants": {
+   "title": {
+    "en": "Rival mouse adventurers",
+    "ru": "Соперники-авантюристы"
+   },
+   "list": [
+    {
+     "en": "Thistle — Disgraced knight, still haughty"
+    },
+    {
+     "en": "Belladonna — Off-kilter wizard, looking for spells"
+    },
+    {
+     "en": "Hayseed — Trying to steal enough to buy back their farm"
+    },
+    {
+     "en": "Mandrake — Con artist. Appears unthreatening"
+    },
+    {
+     "en": "Marigold — Loves fire. Fears its absence"
+    },
+    {
+     "en": "Leif — Massive mouse exiled from far away land"
+    }
+   ]
+  }
+ },
+ {
+  "key": "owl",
+  "name": {
+   "en": "Owl",
+   "ru": "Сова"
+  },
+  "hp": 15,
+  "str": 15,
+  "dex": 15,
+  "wil": 15,
+  "armor": 1,
+  "wants": {
+   "en": "To collect rare knowledge and spells",
+   "ru": "Собирать редкие знания и заклинания."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Bite",
+     "ru": "Укус"
+    },
+    "damage": "d10"
+   }
+  ],
+  "traits": [
+   {
+    "en": "Flies 3x normal speed. Knows two spells",
+    "ru": "Летает втрое быстрее обычного. Знает два заклинания"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Owl sorcerers",
+    "ru": "Совы-чародеи"
+   },
+   "list": [
+    {
+     "en": "Bezalel — Builds mechanical servants"
+    },
+    {
+     "en": "Morgana — In league with a faerie kingdom"
+    },
+    {
+     "en": "Prospero — Creates chimeric servants"
+    },
+    {
+     "en": "Sparrowhawk — Can shape-shift into any other bird"
+    },
+    {
+     "en": "Crowley — Binds ghosts into spells"
+    },
+    {
+     "en": "Lechuza — Human witch trapped in owl form"
+    }
+   ]
+  }
+ },
+ {
+  "key": "rat",
+  "name": {
+   "en": "Rat",
+   "ru": "Крыса"
+  },
+  "hp": 3,
+  "str": 12,
+  "dex": 8,
+  "wil": 8,
+  "armor": 0,
+  "wants": {
+   "en": "Easy wealth, to take from the weak",
+   "ru": "Лёгкой наживы, отнимать у слабых."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Cleaver",
+     "ru": "Тесак"
+    },
+    "damage": "d6"
+   }
+  ],
+  "traits": [],
+  "variants": {
+   "title": {
+    "en": "Rat gangs",
+    "ru": "Крысиные банды"
+   },
+   "list": [
+    {
+     "en": "Dedratz — Construct elaborate scavenged traps"
+    },
+    {
+     "en": "Water Rats — Expert riverboat navigators"
+    },
+    {
+     "en": "Lab Rats — Bizarre looks, innate magical abilities"
+    },
+    {
+     "en": "Trashknights — 1 armour tin breastplates and helms"
+    },
+    {
+     "en": "Gentlerats — Top hats and rumpled suits"
+    },
+    {
+     "en": "The Kings — Tails locked together in gordian knot"
+    }
+   ]
+  }
+ },
+ {
+  "key": "snake",
+  "name": {
+   "en": "Snake",
+   "ru": "Змея"
+  },
+  "hp": 12,
+  "str": 12,
+  "dex": 10,
+  "wil": 10,
+  "armor": 2,
+  "wants": {
+   "en": "To sleep undisturbed",
+   "ru": "Спать, чтобы никто не тревожил."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Bite",
+     "ru": "Укус"
+    },
+    "damage": "d8"
+   }
+  ],
+  "traits": [
+   {
+    "en": "Critical damage: Swallow whole, d4 STR damage per Round until rescued or escape",
+    "ru": "Критический урон: проглатывает целиком, d4 урона по силе каждый раунд, пока жертву не спасут или она не вырвется"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Strange snakes",
+    "ru": "Странные змеи"
+   },
+   "list": [
+    {
+     "en": "Wood — Carved stick of wood, ensorcelled into life"
+    },
+    {
+     "en": "Shadow — Slithers always just out of sight"
+    },
+    {
+     "en": "Bone — Snake skeleton, raised from the dead"
+    },
+    {
+     "en": "Eel — Lives underwater. Raises stolen snake eggs"
+    },
+    {
+     "en": "Scroll — Born with a spell etched into its scales"
+    },
+    {
+     "en": "Drake — Has wings, breathes small gouts of fame"
+    }
+   ]
+  }
+ },
+ {
+  "key": "spider",
+  "name": {
+   "en": "Spider",
+   "ru": "Паук"
+  },
+  "hp": 6,
+  "str": 8,
+  "dex": 15,
+  "wil": 10,
+  "armor": 1,
+  "wants": {
+   "en": "To feed its babies",
+   "ru": "Накормить своих детёнышей."
+  },
+  "attacks": [
+   {
+    "name": {
+     "en": "Poison bite",
+     "ru": "Ядовитый укус"
+    },
+    "damage": "d6",
+    "note": {
+     "en": "<p>Damages dex instead of str</p>",
+     "ru": "<p>Урон по ловкости вместо силы</p>"
+    }
+   }
+  ],
+  "traits": [
+   {
+    "en": "Critical damage: Carry away in web",
+    "ru": "Критический урон: уносит, опутав паутиной"
+   }
+  ],
+  "variants": {
+   "title": {
+    "en": "Spider species",
+    "ru": "Виды пауков"
+   },
+   "list": [
+    {
+     "en": "Widow — Bright red markings, d10 damage bite"
+    },
+    {
+     "en": "Wolf — Furry, hunts in packs of d6 spiders"
+    },
+    {
+     "en": "Longlegs — Mostly peaceful, can walk on water"
+    },
+    {
+     "en": "Architect — Weave confusing tunnels of webs"
+    },
+    {
+     "en": "Blink — As an action, can teleport d6 x 10\""
+    },
+    {
+     "en": "Ghost — Can only be harmed by silver or magic weapons"
+    }
+   ]
+  }
+ }
+]

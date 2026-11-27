@@ -1,0 +1,2711 @@
+[
+ {
+  "key": "weather-spring",
+  "name": {
+   "en": "Weather: spring",
+   "ru": "Погода: весна"
+  },
+  "formula": "2d6",
+  "results": [
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Rain storm (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     3,
+     5
+    ],
+    "text": {
+     "en": "Drizzle"
+    }
+   },
+   {
+    "range": [
+     6,
+     8
+    ],
+    "text": {
+     "en": "Overcast"
+    }
+   },
+   {
+    "range": [
+     9,
+     11
+    ],
+    "text": {
+     "en": "Bright and sunny"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Clear and warm"
+    }
+   }
+  ]
+ },
+ {
+  "key": "events-spring",
+  "name": {
+   "en": "Seasonal events: spring",
+   "ru": "События сезона: весна"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Flooding washes away an important landmark"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Mother bird, very protective of her eggs"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Merchant’s cart sunken in a pool of mud"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Migrating butterflies, hungry for nectar"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Mice weaving wreathes of flowers to prepare for..."
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Wedding festival, a joyous procession"
+    }
+   }
+  ]
+ },
+ {
+  "key": "weather-summer",
+  "name": {
+   "en": "Weather: summer",
+   "ru": "Погода: лето"
+  },
+  "formula": "2d6",
+  "results": [
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Thunder storm (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     3,
+     5
+    ],
+    "text": {
+     "en": "Very hot (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     6,
+     8
+    ],
+    "text": {
+     "en": "Clear, hot"
+    }
+   },
+   {
+    "range": [
+     9,
+     11
+    ],
+    "text": {
+     "en": "Pleasantly sunny"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Beautifully warm"
+    }
+   }
+  ]
+ },
+ {
+  "key": "events-summer",
+  "name": {
+   "en": "Seasonal events: summer",
+   "ru": "События сезона: лето"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Heat wave makes travel exhausting for next week"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Baby bird, fallen from nest"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Pleasant and refreshing sun shower"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Swarm of locusts destroy a settlement’s crops"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Mice building elaborate costumes to prepare for..."
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Midsummer festival, a wild dance"
+    }
+   }
+  ]
+ },
+ {
+  "key": "weather-autumn",
+  "name": {
+   "en": "Weather: autumn",
+   "ru": "Погода: осень"
+  },
+  "formula": "2d6",
+  "results": [
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Wild winds (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     3,
+     5
+    ],
+    "text": {
+     "en": "Heavy rain (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     6,
+     8
+    ],
+    "text": {
+     "en": "Cool"
+    }
+   },
+   {
+    "range": [
+     9,
+     11
+    ],
+    "text": {
+     "en": "Patchy rain"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Clear and crisp"
+    }
+   }
+  ]
+ },
+ {
+  "key": "events-autumn",
+  "name": {
+   "en": "Seasonal events: autumn",
+   "ru": "События сезона: осень"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "An important tree is felled by wild winds"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Mother bird, distraught from children leaving home"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "A large patch of mushrooms emerges overnight"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Rumors that truffles are growing nearby"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Mice carrying bundles of grain and baking pies for..."
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Harvest festival, a grand feast"
+    }
+   }
+  ]
+ },
+ {
+  "key": "weather-winter",
+  "name": {
+   "en": "Weather: winter",
+   "ru": "Погода: зима"
+  },
+  "formula": "2d6",
+  "results": [
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Snow storm (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     3,
+     5
+    ],
+    "text": {
+     "en": "Sleet (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     6,
+     8
+    ],
+    "text": {
+     "en": "Bitter cold (poor travel weather)"
+    }
+   },
+   {
+    "range": [
+     9,
+     11
+    ],
+    "text": {
+     "en": "Overcast"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Clear and crisp"
+    }
+   }
+  ]
+ },
+ {
+  "key": "events-winter",
+  "name": {
+   "en": "Seasonal events: winter",
+   "ru": "События сезона: зима"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Snow prevents above-ground movement for a week"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Bird with a broken wing, old and grey"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Lost migrating duck, separated by the flock"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Travellers disappear in a fast moving storm"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Mice building an effigy of old Winter to prepare for..."
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Midwinter festival, a magnificent bonfire"
+    }
+   }
+  ]
+ },
+ {
+  "key": "hex-type",
+  "name": {
+   "en": "Hex type",
+   "ru": "Тип гекса"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     2
+    ],
+    "text": {
+     "en": "Countryside"
+    }
+   },
+   {
+    "range": [
+     3,
+     4
+    ],
+    "text": {
+     "en": "Forest"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "River"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Human town"
+    }
+   }
+  ]
+ },
+ {
+  "key": "landmarks-countryside",
+  "name": {
+   "en": "Landmarks: countryside",
+   "ru": "Ориентиры: сельская местность"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Anthill"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Beech, lightning split"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Bone-white tree"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Cow skeleton"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Field of flowers"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Field of wheat"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Hedge row"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Hollow tree stump"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Huge flat rock"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Lily-lined pond"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Massive fallen tree"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Old craggy oak"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Old farmhouse"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Quiet dirt road"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Rabbit warren"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Sparrow nest"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Stand of pine trees"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Steep hill"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Stone wall"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Tangle of fig roots"
+    }
+   }
+  ]
+ },
+ {
+  "key": "landmarks-forest",
+  "name": {
+   "en": "Landmarks: forest",
+   "ru": "Ориентиры: лес"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Abandoned shack"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Bright clearing"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Cascading waterfalls"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Cliff face"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Cold, fresh spring"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Dense underbrush"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Face in ancient oak"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Fox hole"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Grove of ferns"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Hollow tree stump"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Huge pine tree"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Human walking track"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Human-made clearing"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Meandering brook"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Overgrown ruins"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Ring of stones"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Rocky outcropping"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Sunken hollow"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Tangle of roots"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Termite-riddled tree"
+    }
+   }
+  ]
+ },
+ {
+  "key": "landmarks-river",
+  "name": {
+   "en": "Landmarks: river",
+   "ru": "Ориентиры: река"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Canal lock"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Converging tributaries"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Draping willow"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Eroded riverbank"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Fallen tree crossing"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "High waterfall"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Huge boulder"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Huge concrete dam"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Isolated island"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Muddy flats"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Rocky rapids"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Row of dead trees"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Silty dam"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Stepping-stones"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Stone bridge"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Stony shallows"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Submerged trash"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Sunken barge"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Twisted roots"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Wooden bridge"
+    }
+   }
+  ]
+ },
+ {
+  "key": "landmarks-human-town",
+  "name": {
+   "en": "Landmarks: human town",
+   "ru": "Ориентиры: человеческий город"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Abandoned car"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Apartment balcony"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Blackberry hedge"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Busy road"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Drainpipe outlet"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Dumped furniture"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Greenhouse"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Mouse ruins"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Newly built house"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Overgrown garden bed"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Pigeon nest"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Pile of trash"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Rocky riverbed"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Shopping trolley"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Stagnant pond"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Steel bridge"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Trash-filled skip"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Tree-lined footpath"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Underground car park"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Woodshed"
+    }
+   }
+  ]
+ },
+ {
+  "key": "landmark-details",
+  "name": {
+   "en": "Landmark details",
+   "ru": "Детали ориентира"
+  },
+  "formula": "1d48",
+  "results": [
+   {
+    "range": [
+     1,
+     8
+    ],
+    "text": {
+     "en": "Mouse settlement..."
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Small mouse farm (What threatens their crops?)"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Noblemouse’s castle (What does it defend against?)"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Friendly mouse roadhouse (What is in the basement?)"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Mouse hunting lodge (What is their quarry?)"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Mining outpost (What have they uncovered?)"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Mouse hermit’s hut (Why do they shun society?)"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Natural caves (What is living here?)"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Hedge-knight’s tower (What is their quest?)"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Songbird’s nest (What sad tales do they sing of?)"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Tribe of huge, peaceful beasts (What do they fear?)"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Rat bandit hideout (Who do they prey on?)"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Crow coven’s spire (What spells do they caw?)"
+    }
+   },
+   {
+    "range": [
+     21,
+     21
+    ],
+    "text": {
+     "en": "Hive of insects (What do they hunger for?)"
+    }
+   },
+   {
+    "range": [
+     22,
+     22
+    ],
+    "text": {
+     "en": "Den of a great predator (What treasure do they guard?)"
+    }
+   },
+   {
+    "range": [
+     23,
+     23
+    ],
+    "text": {
+     "en": "Frog fortress (What lies hidden in the dungeon?)"
+    }
+   },
+   {
+    "range": [
+     24,
+     24
+    ],
+    "text": {
+     "en": "Mouse wizard’s tower (What is spell almost finished?)"
+    }
+   },
+   {
+    "range": [
+     25,
+     25
+    ],
+    "text": {
+     "en": "Dangerous natural feature (How can it be avoided?)"
+    }
+   },
+   {
+    "range": [
+     26,
+     26
+    ],
+    "text": {
+     "en": "Lonely shrine (Who maintains it? What do they worship?)"
+    }
+   },
+   {
+    "range": [
+     27,
+     27
+    ],
+    "text": {
+     "en": "Noblemouse’s manor (Why was it abandoned?)"
+    }
+   },
+   {
+    "range": [
+     28,
+     28
+    ],
+    "text": {
+     "en": "Abandoned settlement (What clues did they leave?)"
+    }
+   },
+   {
+    "range": [
+     29,
+     29
+    ],
+    "text": {
+     "en": "Ruined watchtower (What did it guard from?)"
+    }
+   },
+   {
+    "range": [
+     30,
+     30
+    ],
+    "text": {
+     "en": "Natural feature, peaceful and safe (Who gathers here?)"
+    }
+   },
+   {
+    "range": [
+     31,
+     31
+    ],
+    "text": {
+     "en": "Natural feature, out of place (How did it form?)"
+    }
+   },
+   {
+    "range": [
+     32,
+     32
+    ],
+    "text": {
+     "en": "Rickety bridge (What does it cross over?)"
+    }
+   },
+   {
+    "range": [
+     33,
+     33
+    ],
+    "text": {
+     "en": "Ancient bat cult temple (What was summoned?)"
+    }
+   },
+   {
+    "range": [
+     34,
+     34
+    ],
+    "text": {
+     "en": "Faerie ring (What business do the faeries have here?)"
+    }
+   },
+   {
+    "range": [
+     35,
+     35
+    ],
+    "text": {
+     "en": "Beetle graveyard (What do the ghosts want?)"
+    }
+   },
+   {
+    "range": [
+     36,
+     36
+    ],
+    "text": {
+     "en": "Mouse witch’s hut (What does she brew?)"
+    }
+   },
+   {
+    "range": [
+     37,
+     37
+    ],
+    "text": {
+     "en": "Small, deep pond (What is at the bottom?)"
+    }
+   },
+   {
+    "range": [
+     38,
+     38
+    ],
+    "text": {
+     "en": "Out-of-season plantlife (Why are they growing here?)"
+    }
+   },
+   {
+    "range": [
+     39,
+     39
+    ],
+    "text": {
+     "en": "Owl sorcerer’s nest (What are they searching for?)"
+    }
+   },
+   {
+    "range": [
+     40,
+     40
+    ],
+    "text": {
+     "en": "Strange magical anomaly (Why is it spreading?)"
+    }
+   },
+   {
+    "range": [
+     41,
+     41
+    ],
+    "text": {
+     "en": "Crashed Lilliputian airship (How can it be repaired?)"
+    }
+   },
+   {
+    "range": [
+     42,
+     42
+    ],
+    "text": {
+     "en": "Humming stone (What happens when touched?)"
+    }
+   },
+   {
+    "range": [
+     43,
+     43
+    ],
+    "text": {
+     "en": "Completely lifeless (What disaster has occurred?)"
+    }
+   },
+   {
+    "range": [
+     44,
+     44
+    ],
+    "text": {
+     "en": "Regularly used by humans (What do they do here?)"
+    }
+   },
+   {
+    "range": [
+     45,
+     45
+    ],
+    "text": {
+     "en": "Damaged by humans (What have they done?)"
+    }
+   },
+   {
+    "range": [
+     46,
+     46
+    ],
+    "text": {
+     "en": "Ancient ruins of a past civilisation (Who built this?)"
+    }
+   },
+   {
+    "range": [
+     47,
+     47
+    ],
+    "text": {
+     "en": "Cat lord’s hunting ground (What trophies remain?)"
+    }
+   },
+   {
+    "range": [
+     48,
+     48
+    ],
+    "text": {
+     "en": "Repurposed human construction (How is it used?)"
+    }
+   }
+  ]
+ },
+ {
+  "key": "npc-social",
+  "name": {
+   "en": "Non-player mice: social position",
+   "ru": "Мыши ведущего: положение"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Poor (pays d6p)"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Common (pays d6 x 10p)"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Common (pays d6 x 10p)"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Burghermouse (pays d6 x 50p)"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Guildmouse (pays d4 x 100p)"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Noblemouse (pays d4 x 1000p)"
+    }
+   }
+  ]
+ },
+ {
+  "key": "npc-birthsign",
+  "name": {
+   "en": "Non-player mice: birthsign",
+   "ru": "Мыши ведущего: знак рождения"
+  },
+  "formula": "1d6",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Star — Brave / Reckless"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Wheel — Industrious / Unimaginative"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Acorn — Inquisitive / Stubborn"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Storm — Generous / Wrathful"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Moon — Wise / Mysterious"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Mother — Nurturing / Worrying"
+    }
+   }
+  ]
+ },
+ {
+  "key": "npc-appearance",
+  "name": {
+   "en": "Non-player mice: appearance",
+   "ru": "Мыши ведущего: внешность"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Soulful eyes"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Bright, patched clothes"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Wreath of daisies"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Grubby clothes"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Large floppy hat"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Pockets full of seed"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Bent twig walking stick"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Carries rusted pinsword"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Long, wild fur"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Very, very old"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Bandaged tail"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Tail tied with a bow"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Missing an ear"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Long whiskers"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Twinkling eyes"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Huge, heavy black cloak"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Old battle scars"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Very young"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Shaved fur"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Braided fur"
+    }
+   }
+  ]
+ },
+ {
+  "key": "npc-quirk",
+  "name": {
+   "en": "Non-player mice: quirk",
+   "ru": "Мыши ведущего: причуда"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Constantly grooming"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Obsessed with weather"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Very high energy"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Traveled, knowledgeable"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Cursed by a wizard"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Scares easily"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Ashamed of past crimes"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Very competitive"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Flamboyant drunkard"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Extremely polite"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Unreservedly honest"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Slow, careful speech"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Quick, erratic speech"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Secret servant of a cat"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Raised by rats"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Outcast from home"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Many pet insects"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Hates being outdoors"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Local hero"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Very twitchy whiskers"
+    }
+   }
+  ]
+ },
+ {
+  "key": "npc-wants",
+  "name": {
+   "en": "Non-player mice: wants",
+   "ru": "Мыши ведущего: желание"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Freedom"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Safety"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Escape"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Excitement"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Power"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Meaning"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Health"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Wealth"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Protection"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Love"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "To protect"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Food"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Friendship"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Rest"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Knowledge"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Savagery"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Beauty"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Revenge"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "To serve"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Fun"
+    }
+   }
+  ]
+ },
+ {
+  "key": "npc-relationship",
+  "name": {
+   "en": "Non-player mice: relationship",
+   "ru": "Мыши ведущего: отношения"
+  },
+  "formula": "1d20",
+  "results": [
+   {
+    "range": [
+     1,
+     1
+    ],
+    "text": {
+     "en": "Parent"
+    }
+   },
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Sibling"
+    }
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Cousin"
+    }
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Second cousin"
+    }
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Grandparent"
+    }
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Related, but don’t know it"
+    }
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Married"
+    }
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Former lovers"
+    }
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "In love, unrequited"
+    }
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Drinking buddies"
+    }
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Debt owed"
+    }
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Long and tumultuous"
+    }
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Sworn enemies"
+    }
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Guild brothers"
+    }
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Childhood friends"
+    }
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "One stole from the other"
+    }
+   },
+   {
+    "range": [
+     17,
+     17
+    ],
+    "text": {
+     "en": "Worked together"
+    }
+   },
+   {
+    "range": [
+     18,
+     18
+    ],
+    "text": {
+     "en": "Grew up together"
+    }
+   },
+   {
+    "range": [
+     19,
+     19
+    ],
+    "text": {
+     "en": "Serve the same lord"
+    }
+   },
+   {
+    "range": [
+     20,
+     20
+    ],
+    "text": {
+     "en": "Never met before"
+    }
+   }
+  ]
+ },
+ {
+  "key": "spells",
+  "name": {
+   "en": "Spells",
+   "ru": "Заклинания"
+  },
+  "formula": "2d8",
+  "results": [
+   {
+    "range": [
+     2,
+     2
+    ],
+    "text": {
+     "en": "Fireball"
+    },
+    "item": "spell-fireball"
+   },
+   {
+    "range": [
+     3,
+     3
+    ],
+    "text": {
+     "en": "Heal"
+    },
+    "item": "spell-heal"
+   },
+   {
+    "range": [
+     4,
+     4
+    ],
+    "text": {
+     "en": "Magic Missile"
+    },
+    "item": "spell-magic-missile"
+   },
+   {
+    "range": [
+     5,
+     5
+    ],
+    "text": {
+     "en": "Fear"
+    },
+    "item": "spell-fear"
+   },
+   {
+    "range": [
+     6,
+     6
+    ],
+    "text": {
+     "en": "Darkness"
+    },
+    "item": "spell-darkness"
+   },
+   {
+    "range": [
+     7,
+     7
+    ],
+    "text": {
+     "en": "Restore"
+    },
+    "item": "spell-restore"
+   },
+   {
+    "range": [
+     8,
+     8
+    ],
+    "text": {
+     "en": "Be Understood"
+    },
+    "item": "spell-be-understood"
+   },
+   {
+    "range": [
+     9,
+     9
+    ],
+    "text": {
+     "en": "Ghost Beetle"
+    },
+    "item": "spell-ghost-beetle"
+   },
+   {
+    "range": [
+     10,
+     10
+    ],
+    "text": {
+     "en": "Light"
+    },
+    "item": "spell-light"
+   },
+   {
+    "range": [
+     11,
+     11
+    ],
+    "text": {
+     "en": "Invisible Ring"
+    },
+    "item": "spell-invisible-ring"
+   },
+   {
+    "range": [
+     12,
+     12
+    ],
+    "text": {
+     "en": "Knock"
+    },
+    "item": "spell-knock"
+   },
+   {
+    "range": [
+     13,
+     13
+    ],
+    "text": {
+     "en": "Grease"
+    },
+    "item": "spell-grease"
+   },
+   {
+    "range": [
+     14,
+     14
+    ],
+    "text": {
+     "en": "Grow"
+    },
+    "item": "spell-grow"
+   },
+   {
+    "range": [
+     15,
+     15
+    ],
+    "text": {
+     "en": "Invisibility"
+    },
+    "item": "spell-invisibility"
+   },
+   {
+    "range": [
+     16,
+     16
+    ],
+    "text": {
+     "en": "Catnip"
+    },
+    "item": "spell-catnip"
+   }
+  ]
+ }
+]

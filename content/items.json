@@ -20,11 +20,11 @@
    "damage": {
     "one": "d6",
     "two": "d6"
+   },
+   "tag": {
+    "en": "Always mark usage after a fight",
+    "ru": "Всегда отмечай применение после боя"
    }
-  },
-  "tag": {
-   "en": "Always mark usage after a fight",
-   "ru": "Всегда отмечай применение после боя"
   }
  },
  {
@@ -283,11 +283,11 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "tag": {
+    "en": "Ammunition, body slot",
+    "ru": "Амуниция, ячейка тела"
    }
-  },
-  "tag": {
-   "en": "Ammunition, body slot",
-   "ru": "Амуниция, ячейка тела"
   }
  },
  {
@@ -306,11 +306,11 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "tag": {
+    "en": "Ammunition, body slot",
+    "ru": "Амуниция, ячейка тела"
    }
-  },
-  "tag": {
-   "en": "Ammunition, body slot",
-   "ru": "Амуниция, ячейка тела"
   }
  },
  {
@@ -413,11 +413,11 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "tag": {
+    "en": "Mark usage every 6 Turns",
+    "ru": "Отмечай применение каждые 6 ходов"
    }
-  },
-  "tag": {
-   "en": "Mark usage every 6 Turns",
-   "ru": "Отмечай применение каждые 6 ходов"
   }
  },
  {
@@ -436,11 +436,11 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "tag": {
+    "en": "Refill with oil",
+    "ru": "Заправляется маслом"
    }
-  },
-  "tag": {
-   "en": "Refill with oil",
-   "ru": "Заправляется маслом"
   }
  },
  {
@@ -459,11 +459,11 @@
    "usage": {
     "value": 0,
     "max": 6
+   },
+   "tag": {
+    "en": "Recharge with batteries",
+    "ru": "Нужны батарейки"
    }
-  },
-  "tag": {
-   "en": "Recharge with batteries",
-   "ru": "Нужны батарейки"
   }
  },
  {
@@ -501,11 +501,11 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "tag": {
+    "en": "As rations",
+    "ru": "Как пайки"
    }
-  },
-  "tag": {
-   "en": "As rations",
-   "ru": "Как пайки"
   }
  },
  {
@@ -1351,14 +1351,6 @@
    "en": "Fireball",
    "ru": "Огненный шар"
   },
-  "description": {
-   "en": "<p>Shoot a fireball up to 24\". Deal [SUM] + [DICE] damage to all creatures within 6\".</p>",
-   "ru": "<p>Выпусти огненный шар на расстояние до 24\". Он наносит [сум] + [мощь] урона всем существам в радиусе 6\".</p>"
-  },
-  "recharge": {
-   "en": "<p>Burn in the heart of a raging fire for three days and nights.</p>",
-   "ru": "<p>Три дня и три ночи пролежать в сердце бушующего пламени.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1368,6 +1360,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Shoot a fireball up to 24\". Deal [SUM] + [DICE] damage to all creatures within 6\".</p>",
+    "ru": "<p>Выпусти огненный шар на расстояние до 24\". Он наносит [сум] + [мощь] урона всем существам в радиусе 6\".</p>"
+   },
+   "recharge": {
+    "en": "<p>Burn in the heart of a raging fire for three days and nights.</p>",
+    "ru": "<p>Три дня и три ночи пролежать в сердце бушующего пламени.</p>"
    }
   }
  },
@@ -1378,14 +1378,6 @@
    "en": "Heal",
    "ru": "Исцеление"
   },
-  "description": {
-   "en": "<p>Heal [SUM] STR damage and remove the Injured Condition from a creature.</p>",
-   "ru": "<p>Исцели [сум] урона силе и сними с существа состояние «Ранен».</p>"
-  },
-  "recharge": {
-   "en": "<p>Cut self for d6 STR damage, sprinkle the spell with the blood.</p>",
-   "ru": "<p>Нанеси себе d6 урона силе и окропи заклинание своей кровью.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1395,6 +1387,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Heal [SUM] STR damage and remove the Injured Condition from a creature.</p>",
+    "ru": "<p>Исцели [сум] урона силе и сними с существа состояние «Ранен».</p>"
+   },
+   "recharge": {
+    "en": "<p>Cut self for d6 STR damage, sprinkle the spell with the blood.</p>",
+    "ru": "<p>Нанеси себе d6 урона силе и окропи заклинание своей кровью.</p>"
    }
   }
  },
@@ -1405,14 +1405,6 @@
    "en": "Magic Missile",
    "ru": "Волшебная стрела"
   },
-  "description": {
-   "en": "<p>Deal [SUM] + [DICE] damage to a creature within sight.</p>",
-   "ru": "<p>Нанеси [сум] + [мощь] урона существу в пределах видимости.</p>"
-  },
-  "recharge": {
-   "en": "<p>Drop from a height of at least 30ft. Touch the spell within one Turn.</p>",
-   "ru": "<p>Упасть с высоты не меньше 30 футов. Коснись заклинания в течение хода.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1422,6 +1414,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Deal [SUM] + [DICE] damage to a creature within sight.</p>",
+    "ru": "<p>Нанеси [сум] + [мощь] урона существу в пределах видимости.</p>"
+   },
+   "recharge": {
+    "en": "<p>Drop from a height of at least 30ft. Touch the spell within one Turn.</p>",
+    "ru": "<p>Упасть с высоты не меньше 30 футов. Коснись заклинания в течение хода.</p>"
    }
   }
  },
@@ -1432,14 +1432,6 @@
    "en": "Fear",
    "ru": "Страх"
   },
-  "description": {
-   "en": "<p>Give the Frightened Condition to [DICE] creatures.</p>",
-   "ru": "<p>[мощь] существ получают состояние «Испуган».</p>"
-  },
-  "recharge": {
-   "en": "<p>Receive the Frightened Condition from a hostile creature while carrying the spell.</p>",
-   "ru": "<p>Получи состояние «Испуган» от враждебного существа, держа заклинание при себе.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1449,6 +1441,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Give the Frightened Condition to [DICE] creatures.</p>",
+    "ru": "<p>[мощь] существ получают состояние «Испуган».</p>"
+   },
+   "recharge": {
+    "en": "<p>Receive the Frightened Condition from a hostile creature while carrying the spell.</p>",
+    "ru": "<p>Получи состояние «Испуган» от враждебного существа, держа заклинание при себе.</p>"
    }
   }
  },
@@ -1459,14 +1459,6 @@
    "en": "Darkness",
    "ru": "Тьма"
   },
-  "description": {
-   "en": "<p>Create a [SUM] x 2\" diameter sphere of pure darkness for [DICE] Turns.</p>",
-   "ru": "<p>Создай сферу непроглядной тьмы диаметром [сум] × 2\" на [мощь] ходов.</p>"
-  },
-  "recharge": {
-   "en": "<p>Leave uncovered in a lightless place for three days.</p>",
-   "ru": "<p>Оставить открытым в месте без единого луча света на три дня.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1476,6 +1468,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Create a [SUM] x 2\" diameter sphere of pure darkness for [DICE] Turns.</p>",
+    "ru": "<p>Создай сферу непроглядной тьмы диаметром [сум] × 2\" на [мощь] ходов.</p>"
+   },
+   "recharge": {
+    "en": "<p>Leave uncovered in a lightless place for three days.</p>",
+    "ru": "<p>Оставить открытым в месте без единого луча света на три дня.</p>"
    }
   }
  },
@@ -1486,14 +1486,6 @@
    "en": "Restore",
    "ru": "Восстановление"
   },
-  "description": {
-   "en": "<p>Remove Exhausted or Frightened Condition from [DICE] + 1 creatures</p>",
-   "ru": "<p>Сними состояние «Изнурён» или «Испуган» с [мощь] + 1 существ.</p>"
-  },
-  "recharge": {
-   "en": "<p>Bury in a peaceful field or riverbank for three days.</p>",
-   "ru": "<p>Закопать в тихом поле или на берегу реки на три дня.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1503,6 +1495,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Remove Exhausted or Frightened Condition from [DICE] + 1 creatures</p>",
+    "ru": "<p>Сними состояние «Изнурён» или «Испуган» с [мощь] + 1 существ.</p>"
+   },
+   "recharge": {
+    "en": "<p>Bury in a peaceful field or riverbank for three days.</p>",
+    "ru": "<p>Закопать в тихом поле или на берегу реки на три дня.</p>"
    }
   }
  },
@@ -1513,14 +1513,6 @@
    "en": "Be Understood",
    "ru": "Понимание"
   },
-  "description": {
-   "en": "<p>Make your meaning clear to [DICE] creatures of another species for [DICE] Turns.</p>",
-   "ru": "<p>Твои слова становятся понятны [мощь] существам другого вида на [мощь] ходов.</p>"
-  },
-  "recharge": {
-   "en": "<p>Give away freely to a creature of another species.</p>",
-   "ru": "<p>Отдать безвозмездно существу другого вида.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1530,6 +1522,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Make your meaning clear to [DICE] creatures of another species for [DICE] Turns.</p>",
+    "ru": "<p>Твои слова становятся понятны [мощь] существам другого вида на [мощь] ходов.</p>"
+   },
+   "recharge": {
+    "en": "<p>Give away freely to a creature of another species.</p>",
+    "ru": "<p>Отдать безвозмездно существу другого вида.</p>"
    }
   }
  },
@@ -1540,14 +1540,6 @@
    "en": "Ghost Beetle",
    "ru": "Призрачный жук"
   },
-  "description": {
-   "en": "<p>Create an illusory beetle that can carry 6 inventory slots for [DICE] x 6 Turns.</p>",
-   "ru": "<p>Создай призрачного жука, который несёт 6 ячеек снаряжения, на [мощь] × 6 ходов.</p>"
-  },
-  "recharge": {
-   "en": "<p>Bury in a beetle graveyard for three nights.</p>",
-   "ru": "<p>Закопать на кладбище жуков на три ночи.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1557,6 +1549,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Create an illusory beetle that can carry 6 inventory slots for [DICE] x 6 Turns.</p>",
+    "ru": "<p>Создай призрачного жука, который несёт 6 ячеек снаряжения, на [мощь] × 6 ходов.</p>"
+   },
+   "recharge": {
+    "en": "<p>Bury in a beetle graveyard for three nights.</p>",
+    "ru": "<p>Закопать на кладбище жуков на три ночи.</p>"
    }
   }
  },
@@ -1567,14 +1567,6 @@
    "en": "Light",
    "ru": "Свет"
   },
-  "description": {
-   "en": "<p>Force [DICE] creatures to make a WIL save or become stunned. Alternately, create light as bright as a torch for [SUM] turns.</p>",
-   "ru": "<p>Заставь [мощь] существ сделать спасбросок воли, иначе они оглушены. Либо создай свет, яркий как факел, на [сум] ходов.</p>"
-  },
-  "recharge": {
-   "en": "<p>Catch in the first light of a sunrise and the last light of sunset for three days.</p>",
-   "ru": "<p>Ловить первый луч рассвета и последний луч заката три дня подряд.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1584,6 +1576,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Force [DICE] creatures to make a WIL save or become stunned. Alternately, create light as bright as a torch for [SUM] turns.</p>",
+    "ru": "<p>Заставь [мощь] существ сделать спасбросок воли, иначе они оглушены. Либо создай свет, яркий как факел, на [сум] ходов.</p>"
+   },
+   "recharge": {
+    "en": "<p>Catch in the first light of a sunrise and the last light of sunset for three days.</p>",
+    "ru": "<p>Ловить первый луч рассвета и последний луч заката три дня подряд.</p>"
    }
   }
  },
@@ -1594,14 +1594,6 @@
    "en": "Invisible Ring",
    "ru": "Невидимое кольцо"
   },
-  "description": {
-   "en": "<p>Creates [DICE] x 6\" ring of force. It is invisible and immovable. Lasts [DICE] Turns.</p>",
-   "ru": "<p>Создай кольцо силы диаметром [мощь] × 6\". Оно невидимо и неподвижно. Держится [мощь] ходов.</p>"
-  },
-  "recharge": {
-   "en": "<p>Build an iron ring the same size as last cast. Pass the spell though it. Dissolves the ring.</p>",
-   "ru": "<p>Выковать железное кольцо того же размера, что при прошлом чтении, и провести сквозь него заклинание. Кольцо растворится.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1611,6 +1603,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Creates [DICE] x 6\" ring of force. It is invisible and immovable. Lasts [DICE] Turns.</p>",
+    "ru": "<p>Создай кольцо силы диаметром [мощь] × 6\". Оно невидимо и неподвижно. Держится [мощь] ходов.</p>"
+   },
+   "recharge": {
+    "en": "<p>Build an iron ring the same size as last cast. Pass the spell though it. Dissolves the ring.</p>",
+    "ru": "<p>Выковать железное кольцо того же размера, что при прошлом чтении, и провести сквозь него заклинание. Кольцо растворится.</p>"
    }
   }
  },
@@ -1621,14 +1621,6 @@
    "en": "Knock",
    "ru": "Отпирание"
   },
-  "description": {
-   "en": "<p>Open a door or container, as if a Save were made with STR score of 10 + [DICE] x 4.</p>",
-   "ru": "<p>Открой дверь или контейнер так, будто сделан спасбросок силы со значением 10 + [мощь] × 4.</p>"
-  },
-  "recharge": {
-   "en": "<p>Put in a locked box, inside a locked box, inside a locked box. Leave for three days.</p>",
-   "ru": "<p>Положить в запертую шкатулку, в запертой шкатулке, в запертой шкатулке. Оставить на три дня.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1638,6 +1630,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Open a door or container, as if a Save were made with STR score of 10 + [DICE] x 4.</p>",
+    "ru": "<p>Открой дверь или контейнер так, будто сделан спасбросок силы со значением 10 + [мощь] × 4.</p>"
+   },
+   "recharge": {
+    "en": "<p>Put in a locked box, inside a locked box, inside a locked box. Leave for three days.</p>",
+    "ru": "<p>Положить в запертую шкатулку, в запертой шкатулке, в запертой шкатулке. Оставить на три дня.</p>"
    }
   }
  },
@@ -1648,14 +1648,6 @@
    "en": "Grease",
    "ru": "Жир"
   },
-  "description": {
-   "en": "<p>Cover [DICE] x 6\" area in slippery, flammable grease. Creatures in the area must make a DEX save or fall prone.</p>",
-   "ru": "<p>Покрой область [мощь] × 6\" скользким горючим жиром. Существа в ней делают спасбросок ловкости, иначе падают.</p>"
-  },
-  "recharge": {
-   "en": "<p>Rub all over in animal fat. Leave until it putrefies.</p>",
-   "ru": "<p>Натереть животным жиром и оставить, пока он не протухнет.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1665,6 +1657,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Cover [DICE] x 6\" area in slippery, flammable grease. Creatures in the area must make a DEX save or fall prone.</p>",
+    "ru": "<p>Покрой область [мощь] × 6\" скользким горючим жиром. Существа в ней делают спасбросок ловкости, иначе падают.</p>"
+   },
+   "recharge": {
+    "en": "<p>Rub all over in animal fat. Leave until it putrefies.</p>",
+    "ru": "<p>Натереть животным жиром и оставить, пока он не протухнет.</p>"
    }
   }
  },
@@ -1675,14 +1675,6 @@
    "en": "Grow",
    "ru": "Рост"
   },
-  "description": {
-   "en": "<p>Grow a creature to [DICE] + 1 times its original size for 1 Turn.</p>",
-   "ru": "<p>Увеличь существо в [мощь] + 1 раз на 1 ход.</p>"
-  },
-  "recharge": {
-   "en": "<p>Leave in the highest branches of a tall tree for three days.</p>",
-   "ru": "<p>Оставить в верхних ветвях высокого дерева на три дня.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1692,6 +1684,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Grow a creature to [DICE] + 1 times its original size for 1 Turn.</p>",
+    "ru": "<p>Увеличь существо в [мощь] + 1 раз на 1 ход.</p>"
+   },
+   "recharge": {
+    "en": "<p>Leave in the highest branches of a tall tree for three days.</p>",
+    "ru": "<p>Оставить в верхних ветвях высокого дерева на три дня.</p>"
    }
   }
  },
@@ -1702,14 +1702,6 @@
    "en": "Invisibility",
    "ru": "Невидимость"
   },
-  "description": {
-   "en": "<p>Make creature invisible for [DICE] Turns. Any movement reduces duration by 1 Turn.</p>",
-   "ru": "<p>Сделай существо невидимым на [мощь] ходов. Любое движение сокращает срок на 1 ход.</p>"
-  },
-  "recharge": {
-   "en": "<p>Go a day without opening your eyes once, while holding the spell.</p>",
-   "ru": "<p>Провести день, ни разу не открыв глаз и держа заклинание в лапах.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1719,6 +1711,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Make creature invisible for [DICE] Turns. Any movement reduces duration by 1 Turn.</p>",
+    "ru": "<p>Сделай существо невидимым на [мощь] ходов. Любое движение сокращает срок на 1 ход.</p>"
+   },
+   "recharge": {
+    "en": "<p>Go a day without opening your eyes once, while holding the spell.</p>",
+    "ru": "<p>Провести день, ни разу не открыв глаз и держа заклинание в лапах.</p>"
    }
   }
  },
@@ -1729,14 +1729,6 @@
    "en": "Catnip",
    "ru": "Кошачья мята"
   },
-  "description": {
-   "en": "<p>Turn object into an irresistible lure for cats. Lasts [DICE] Turns.</p>",
-   "ru": "<p>Преврати предмет в неотразимую приманку для кошек. Держится [мощь] ходов.</p>"
-  },
-  "recharge": {
-   "en": "<p>Give a cat a gift it truly desires.</p>",
-   "ru": "<p>Подарить кошке то, чего она по-настоящему желает.</p>"
-  },
   "system": {
    "cost": 0,
    "size": {
@@ -1746,6 +1738,14 @@
    "usage": {
     "value": 0,
     "max": 3
+   },
+   "description": {
+    "en": "<p>Turn object into an irresistible lure for cats. Lasts [DICE] Turns.</p>",
+    "ru": "<p>Преврати предмет в неотразимую приманку для кошек. Держится [мощь] ходов.</p>"
+   },
+   "recharge": {
+    "en": "<p>Give a cat a gift it truly desires.</p>",
+    "ru": "<p>Подарить кошке то, чего она по-настоящему желает.</p>"
    }
   }
  }

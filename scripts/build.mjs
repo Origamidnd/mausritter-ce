@@ -1,8 +1,9 @@
-import { cp, mkdir, readdir, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import * as sass from "sass";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
+import { buildPackSources, manifestPacks } from "./packs.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const out = path.join(root, "dist", "mausritter-ce");
@@ -14,8 +15,13 @@ for (const dir of ["module", "templates", "lang", "assets"]) {
   const from = path.join(root, "src", dir);
   if (existsSync(from)) await cp(from, path.join(out, dir), { recursive: true });
 }
-await cp(path.join(root, "src", "system.json"), path.join(out, "system.json"));
+const manifest = JSON.parse(await readFile(path.join(root, "src", "system.json"), "utf8"));
+await writeFile(
+  path.join(out, "system.json"),
+  JSON.stringify({ ...manifest, ...manifestPacks() }, null, 2),
+);
 await cp(path.join(root, "content"), path.join(out, "data"), { recursive: true });
+await cp(path.join(root, "CREDITS.md"), path.join(out, "CREDITS.md"));
 
 const FONTS = {
   kurale: ["latin-400", "cyrillic-400"],
@@ -33,16 +39,27 @@ for (const [family, variants] of Object.entries(FONTS)) {
   await cp(path.join(dir, "LICENSE"), path.join(fontsOut, `${family}-OFL.txt`));
 }
 
-const css = sass.compile(path.join(root, "src", "styles", "mausritter.scss"), { style: "expanded" });
+const css = sass.compile(path.join(root, "src", "styles", "mausritter.scss"), {
+  style: "expanded",
+});
 await mkdir(path.join(out, "css"), { recursive: true });
 await writeFile(path.join(out, "css", "mausritter.css"), css.css);
 
-const packsSrc = path.join(root, "packs");
-for (const entry of await readdir(packsSrc, { withFileTypes: true })) {
-  if (!entry.isDirectory()) continue;
-  await compilePack(path.join(packsSrc, entry.name), path.join(out, "packs", entry.name), {
-    recursive: true,
-  });
-}
+const packSources = path.join(root, "dist", ".pack-sources");
+await rm(packSources, { recursive: true, force: true });
+await Promise.all(
+  Object.entries(await buildPackSources(path.join(root, "content"))).map(
+    async ([name, documents]) => {
+      const dir = path.join(packSources, name);
+      await mkdir(dir, { recursive: true });
+      await Promise.all(
+        documents.map((doc) =>
+          writeFile(path.join(dir, `${doc._id}.json`), JSON.stringify(doc, null, 2)),
+        ),
+      );
+      await compilePack(dir, path.join(out, "packs", name), { log: false });
+    },
+  ),
+);
 
 console.log(`Built ${path.relative(root, out)}`);
