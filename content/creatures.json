@@ -43,22 +43,28 @@
    },
    "list": [
     {
-     "en": "Balthazar — Loves to eat the finest delicacies"
+     "en": "Balthazar — Loves to eat the finest delicacies",
+     "ru": "Бальтазар — обожает изысканные яства"
     },
     {
-     "en": "Melchior — Loves gold, jewels and wealth"
+     "en": "Melchior — Loves gold, jewels and wealth",
+     "ru": "Мельхиор — любит золото, драгоценности и богатство"
     },
     {
-     "en": "Solomon — Plays cruel games with captives"
+     "en": "Solomon — Plays cruel games with captives",
+     "ru": "Соломон — жестоко играет с пленниками"
     },
     {
-     "en": "Hammurabi — Rules with harsh, unbending logic"
+     "en": "Hammurabi — Rules with harsh, unbending logic",
+     "ru": "Хаммурапи — правит суровой, непреклонной логикой"
     },
     {
-     "en": "Nefertiti — Loves art, poetry and beautiful things"
+     "en": "Nefertiti — Loves art, poetry and beautiful things",
+     "ru": "Нефертити — любит искусство, поэзию и всё прекрасное"
     },
     {
-     "en": "Zenobia — Forming an army of conquest, wants to rule"
+     "en": "Zenobia — Forming an army of conquest, wants to rule",
+     "ru": "Зенобия — собирает армию завоевателей, хочет править"
     }
    ]
   }
@@ -104,22 +110,28 @@
    },
    "list": [
     {
-     "en": "Giant — As big as a snake. 12hp, STR 15, Armour 2"
+     "en": "Giant — As big as a snake. 12hp, STR 15, Armour 2",
+     "ru": "Гигантская — размером со змею. 12 ОЗ, сил 15, броня 2"
     },
     {
-     "en": "Swimming — Drags prey under water"
+     "en": "Swimming — Drags prey under water",
+     "ru": "Водоплавающая — утаскивает добычу под воду"
     },
     {
-     "en": "Tiger — Yellow and black bands, d8 damage bite"
+     "en": "Tiger — Yellow and black bands, d8 damage bite",
+     "ru": "Тигровая — жёлто-чёрные полосы, укус d8"
     },
     {
-     "en": "Glutton — Always hungry, never stops growing"
+     "en": "Glutton — Always hungry, never stops growing",
+     "ru": "Обжора — вечно голодна и всё растёт"
     },
     {
-     "en": "Racer — A delicacy, if you can catch them"
+     "en": "Racer — A delicacy, if you can catch them",
+     "ru": "Бегунья — деликатес, если удастся поймать"
     },
     {
-     "en": "Feathered — Can glide short distances"
+     "en": "Feathered — Can glide short distances",
+     "ru": "Пернатая — умеет планировать на короткие расстояния"
     }
    ]
   }
@@ -161,22 +173,28 @@
    },
    "list": [
     {
-     "en": "Dawn — Create a blindingly bright light"
+     "en": "Dawn — Create a blindingly bright light",
+     "ru": "Рассвет — ослепительно яркий свет"
     },
     {
-     "en": "Sorrow — All who hear: Make WIL save or take Frightened"
+     "en": "Sorrow — All who hear: Make WIL save or take Frightened",
+     "ru": "Скорбь — каждый, кто слышит, делает спасбросок воли, иначе «Испуган»"
     },
     {
-     "en": "Sight — Vaguely foretell a future event"
+     "en": "Sight — Vaguely foretell a future event",
+     "ru": "Взор — смутно предсказывает будущее событие"
     },
     {
-     "en": "Wind — Powerful gust. Make STR save or knocked down."
+     "en": "Wind — Powerful gust. Make STR save or knocked down.",
+     "ru": "Ветер — мощный порыв: спасбросок силы, иначе сбивает с ног"
     },
     {
-     "en": "Past — See past event concerning those present"
+     "en": "Past — See past event concerning those present",
+     "ru": "Минувшее — показывает прошлое, связанное с присутствующими"
     },
     {
-     "en": "Truth — All who hear: Cannot lie while the song lasts"
+     "en": "Truth — All who hear: Cannot lie while the song lasts",
+     "ru": "Истина — каждый, кто слышит, не может лгать, пока звучит песня"
     }
    ]
   }
@@ -218,22 +236,28 @@
    },
    "list": [
     {
-     "en": "Kidnapping baby mice, to raise as their own"
+     "en": "Kidnapping baby mice, to raise as their own",
+     "ru": "Похищают мышат, чтобы растить как своих"
     },
     {
-     "en": "Giving gifts that cause violent jealousy"
+     "en": "Giving gifts that cause violent jealousy",
+     "ru": "Дарят подарки, что пробуждают яростную ревность"
     },
     {
-     "en": "Playing music that bewitches mice into their service"
+     "en": "Playing music that bewitches mice into their service",
+     "ru": "Играют музыку, что околдовывает мышей и заставляет служить"
     },
     {
-     "en": "Using a glamour to appear as a mouse in distress"
+     "en": "Using a glamour to appear as a mouse in distress",
+     "ru": "Под личиной притворяются мышью в беде"
     },
     {
-     "en": "Rotting the food in winter storehouses"
+     "en": "Rotting the food in winter storehouses",
+     "ru": "Гноят припасы в зимних кладовых"
     },
     {
-     "en": "Tricking a settlement out of their legal standing"
+     "en": "Tricking a settlement out of their legal standing",
+     "ru": "Хитростью лишают поселение законных прав"
     }
    ]
   }
@@ -286,22 +310,28 @@
    },
    "list": [
     {
-     "en": "Gwal — Strong, kind of heart and simple of mind"
+     "en": "Gwal — Strong, kind of heart and simple of mind",
+     "ru": "Гвал — силён, добр сердцем и простодушен"
     },
     {
-     "en": "Phillip — Cursed human, searching for a cure"
+     "en": "Phillip — Cursed human, searching for a cure",
+     "ru": "Филипп — проклятый человек, ищет исцеления"
     },
     {
-     "en": "Lurf — Unsound sense of honor, rash in anger"
+     "en": "Lurf — Unsound sense of honor, rash in anger",
+     "ru": "Лурф — превратное чувство чести, вспыльчив"
     },
     {
-     "en": "Slup — Set on slaying a great beast, no matter the cost"
+     "en": "Slup — Set on slaying a great beast, no matter the cost",
+     "ru": "Слуп — во что бы то ни стало убьёт великого зверя"
     },
     {
-     "en": "Uuu — Desperate to prove their strength at jousting"
+     "en": "Uuu — Desperate to prove their strength at jousting",
+     "ru": "Ууу — отчаянно хочет доказать силу на турнире"
     },
     {
-     "en": "Puc — Searching for the legendary Mug of Truth"
+     "en": "Puc — Searching for the legendary Mug of Truth",
+     "ru": "Пак — ищет легендарную Кружку Истины"
     }
    ]
   }
@@ -355,22 +385,28 @@
    },
    "list": [
     {
-     "en": "Shimmer — Create d3 illusions of itself"
+     "en": "Shimmer — Create d3 illusions of itself",
+     "ru": "Мерцание — создаёт d3 иллюзий самого себя"
     },
     {
-     "en": "Poltergeist — Throws a creature/object d6 x 6\""
+     "en": "Poltergeist — Throws a creature/object d6 x 6\"",
+     "ru": "Полтергейст — швыряет существо или предмет на d6 × 6\""
     },
     {
-     "en": "Entrap — Pull a creature into the spirit realm for a Round"
+     "en": "Entrap — Pull a creature into the spirit realm for a Round",
+     "ru": "Западня — утягивает существо в мир духов на раунд"
     },
     {
-     "en": "Doom — Give Frightened Condition to a creature"
+     "en": "Doom — Give Frightened Condition to a creature",
+     "ru": "Рок — даёт существу состояние «Испуган»"
     },
     {
-     "en": "Rot — Destroys all rations carried by a creature"
+     "en": "Rot — Destroys all rations carried by a creature",
+     "ru": "Гниль — уничтожает все пайки, что несёт существо"
     },
     {
-     "en": "Incorporeal — Float into wall/floor, reappear elsewhere"
+     "en": "Incorporeal — Float into wall/floor, reappear elsewhere",
+     "ru": "Бесплотность — уходит в стену или пол и появляется в другом месте"
     }
    ]
   }
@@ -414,22 +450,28 @@
    },
    "list": [
     {
-     "en": "Thistle — Disgraced knight, still haughty"
+     "en": "Thistle — Disgraced knight, still haughty",
+     "ru": "Чертополох — опальный рыцарь, всё ещё надменен"
     },
     {
-     "en": "Belladonna — Off-kilter wizard, looking for spells"
+     "en": "Belladonna — Off-kilter wizard, looking for spells",
+     "ru": "Белладонна — чудаковатый волшебник, ищет заклинания"
     },
     {
-     "en": "Hayseed — Trying to steal enough to buy back their farm"
+     "en": "Hayseed — Trying to steal enough to buy back their farm",
+     "ru": "Сенце — хочет наворовать столько, чтобы выкупить ферму"
     },
     {
-     "en": "Mandrake — Con artist. Appears unthreatening"
+     "en": "Mandrake — Con artist. Appears unthreatening",
+     "ru": "Мандрагора — мошенник, выглядит безобидно"
     },
     {
-     "en": "Marigold — Loves fire. Fears its absence"
+     "en": "Marigold — Loves fire. Fears its absence",
+     "ru": "Календула — любит огонь и боится его отсутствия"
     },
     {
-     "en": "Leif — Massive mouse exiled from far away land"
+     "en": "Leif — Massive mouse exiled from far away land",
+     "ru": "Лейф — громадная мышь, изгнанная из далёкой страны"
     }
    ]
   }
@@ -471,22 +513,28 @@
    },
    "list": [
     {
-     "en": "Bezalel — Builds mechanical servants"
+     "en": "Bezalel — Builds mechanical servants",
+     "ru": "Бецалель — строит механических слуг"
     },
     {
-     "en": "Morgana — In league with a faerie kingdom"
+     "en": "Morgana — In league with a faerie kingdom",
+     "ru": "Моргана — в сговоре с волшебным королевством фей"
     },
     {
-     "en": "Prospero — Creates chimeric servants"
+     "en": "Prospero — Creates chimeric servants",
+     "ru": "Просперо — создаёт слуг-химер"
     },
     {
-     "en": "Sparrowhawk — Can shape-shift into any other bird"
+     "en": "Sparrowhawk — Can shape-shift into any other bird",
+     "ru": "Ястребок — может обратиться в любую другую птицу"
     },
     {
-     "en": "Crowley — Binds ghosts into spells"
+     "en": "Crowley — Binds ghosts into spells",
+     "ru": "Кроули — запечатывает призраков в заклинания"
     },
     {
-     "en": "Lechuza — Human witch trapped in owl form"
+     "en": "Lechuza — Human witch trapped in owl form",
+     "ru": "Лечуза — человеческая ведьма, запертая в облике совы"
     }
    ]
   }
@@ -523,22 +571,28 @@
    },
    "list": [
     {
-     "en": "Dedratz — Construct elaborate scavenged traps"
+     "en": "Dedratz — Construct elaborate scavenged traps",
+     "ru": "Дедрац — мастерят хитроумные ловушки из хлама"
     },
     {
-     "en": "Water Rats — Expert riverboat navigators"
+     "en": "Water Rats — Expert riverboat navigators",
+     "ru": "Водяные крысы — умелые лоцманы речных лодок"
     },
     {
-     "en": "Lab Rats — Bizarre looks, innate magical abilities"
+     "en": "Lab Rats — Bizarre looks, innate magical abilities",
+     "ru": "Лабораторные крысы — странный вид, врождённая магия"
     },
     {
-     "en": "Trashknights — 1 armour tin breastplates and helms"
+     "en": "Trashknights — 1 armour tin breastplates and helms",
+     "ru": "Мусорные рыцари — жестяные нагрудники и шлемы, броня 1"
     },
     {
-     "en": "Gentlerats — Top hats and rumpled suits"
+     "en": "Gentlerats — Top hats and rumpled suits",
+     "ru": "Джентльрыси — цилиндры и мятые костюмы"
     },
     {
-     "en": "The Kings — Tails locked together in gordian knot"
+     "en": "The Kings — Tails locked together in gordian knot",
+     "ru": "Короли — хвосты сплетены в гордиев узел"
     }
    ]
   }
@@ -580,22 +634,28 @@
    },
    "list": [
     {
-     "en": "Wood — Carved stick of wood, ensorcelled into life"
+     "en": "Wood — Carved stick of wood, ensorcelled into life",
+     "ru": "Деревянная — резная палка, оживлённая колдовством"
     },
     {
-     "en": "Shadow — Slithers always just out of sight"
+     "en": "Shadow — Slithers always just out of sight",
+     "ru": "Теневая — всегда скользит чуть вне поля зрения"
     },
     {
-     "en": "Bone — Snake skeleton, raised from the dead"
+     "en": "Bone — Snake skeleton, raised from the dead",
+     "ru": "Костяная — скелет змеи, поднятый из мёртвых"
     },
     {
-     "en": "Eel — Lives underwater. Raises stolen snake eggs"
+     "en": "Eel — Lives underwater. Raises stolen snake eggs",
+     "ru": "Угорь — живёт под водой, растит украденные змеиные яйца"
     },
     {
-     "en": "Scroll — Born with a spell etched into its scales"
+     "en": "Scroll — Born with a spell etched into its scales",
+     "ru": "Свиток — родилась с заклинанием, вырезанным на чешуе"
     },
     {
-     "en": "Drake — Has wings, breathes small gouts of fame"
+     "en": "Drake — Has wings, breathes small gouts of fame",
+     "ru": "Дракончик — с крыльями, выдыхает маленькие струи пламени"
     }
    ]
   }
@@ -641,22 +701,28 @@
    },
    "list": [
     {
-     "en": "Widow — Bright red markings, d10 damage bite"
+     "en": "Widow — Bright red markings, d10 damage bite",
+     "ru": "Вдова — ярко-красные отметины, укус d10"
     },
     {
-     "en": "Wolf — Furry, hunts in packs of d6 spiders"
+     "en": "Wolf — Furry, hunts in packs of d6 spiders",
+     "ru": "Волк — пушистый, охотится стаями по d6 пауков"
     },
     {
-     "en": "Longlegs — Mostly peaceful, can walk on water"
+     "en": "Longlegs — Mostly peaceful, can walk on water",
+     "ru": "Долгоножка — в основном мирный, может ходить по воде"
     },
     {
-     "en": "Architect — Weave confusing tunnels of webs"
+     "en": "Architect — Weave confusing tunnels of webs",
+     "ru": "Зодчий — плетёт запутанные туннели из паутины"
     },
     {
-     "en": "Blink — As an action, can teleport d6 x 10\""
+     "en": "Blink — As an action, can teleport d6 x 10\"",
+     "ru": "Мигун — действием телепортируется на d6 × 10\""
     },
     {
-     "en": "Ghost — Can only be harmed by silver or magic weapons"
+     "en": "Ghost — Can only be harmed by silver or magic weapons",
+     "ru": "Призрак — ранить можно только серебряным или магическим оружием"
     }
    ]
   }

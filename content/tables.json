@@ -13,7 +13,8 @@
      2
     ],
     "text": {
-     "en": "Rain storm (poor travel weather)"
+     "en": "Rain storm (poor travel weather)",
+     "ru": "Ливень с грозой (плохая погода для пути)"
     }
    },
    {
@@ -22,7 +23,8 @@
      5
     ],
     "text": {
-     "en": "Drizzle"
+     "en": "Drizzle",
+     "ru": "Морось"
     }
    },
    {
@@ -31,7 +33,8 @@
      8
     ],
     "text": {
-     "en": "Overcast"
+     "en": "Overcast",
+     "ru": "Пасмурно"
     }
    },
    {
@@ -40,7 +43,8 @@
      11
     ],
     "text": {
-     "en": "Bright and sunny"
+     "en": "Bright and sunny",
+     "ru": "Ярко и солнечно"
     }
    },
    {
@@ -49,7 +53,8 @@
      12
     ],
     "text": {
-     "en": "Clear and warm"
+     "en": "Clear and warm",
+     "ru": "Ясно и тепло"
     }
    }
   ]
@@ -68,7 +73,8 @@
      1
     ],
     "text": {
-     "en": "Flooding washes away an important landmark"
+     "en": "Flooding washes away an important landmark",
+     "ru": "Половодье смывает важный ориентир"
     }
    },
    {
@@ -77,7 +83,8 @@
      2
     ],
     "text": {
-     "en": "Mother bird, very protective of her eggs"
+     "en": "Mother bird, very protective of her eggs",
+     "ru": "Птица-мать, ревностно охраняющая яйца"
     }
    },
    {
@@ -86,7 +93,8 @@
      3
     ],
     "text": {
-     "en": "Merchant’s cart sunken in a pool of mud"
+     "en": "Merchant’s cart sunken in a pool of mud",
+     "ru": "Повозка торговца увязла в грязи"
     }
    },
    {
@@ -95,7 +103,8 @@
      4
     ],
     "text": {
-     "en": "Migrating butterflies, hungry for nectar"
+     "en": "Migrating butterflies, hungry for nectar",
+     "ru": "Перелётные бабочки, жаждущие нектара"
     }
    },
    {
@@ -104,7 +113,8 @@
      5
     ],
     "text": {
-     "en": "Mice weaving wreathes of flowers to prepare for..."
+     "en": "Mice weaving wreathes of flowers to prepare for...",
+     "ru": "Мыши плетут цветочные венки, готовясь к…"
     }
    },
    {
@@ -113,7 +123,8 @@
      6
     ],
     "text": {
-     "en": "Wedding festival, a joyous procession"
+     "en": "Wedding festival, a joyous procession",
+     "ru": "Свадебный праздник, радостное шествие"
     }
    }
   ]
@@ -132,7 +143,8 @@
      2
     ],
     "text": {
-     "en": "Thunder storm (poor travel weather)"
+     "en": "Thunder storm (poor travel weather)",
+     "ru": "Гроза (плохая погода для пути)"
     }
    },
    {
@@ -141,7 +153,8 @@
      5
     ],
     "text": {
-     "en": "Very hot (poor travel weather)"
+     "en": "Very hot (poor travel weather)",
+     "ru": "Очень жарко (плохая погода для пути)"
     }
    },
    {
@@ -150,7 +163,8 @@
      8
     ],
     "text": {
-     "en": "Clear, hot"
+     "en": "Clear, hot",
+     "ru": "Ясно, жарко"
     }
    },
    {
@@ -159,7 +173,8 @@
      11
     ],
     "text": {
-     "en": "Pleasantly sunny"
+     "en": "Pleasantly sunny",
+     "ru": "Приятное солнце"
     }
    },
    {
@@ -168,7 +183,8 @@
      12
     ],
     "text": {
-     "en": "Beautifully warm"
+     "en": "Beautifully warm",
+     "ru": "Чудесное тепло"
     }
    }
   ]
@@ -187,7 +203,8 @@
      1
     ],
     "text": {
-     "en": "Heat wave makes travel exhausting for next week"
+     "en": "Heat wave makes travel exhausting for next week",
+     "ru": "Зной делает путь изнурительным на следующую неделю"
     }
    },
    {
@@ -196,7 +213,8 @@
      2
     ],
     "text": {
-     "en": "Baby bird, fallen from nest"
+     "en": "Baby bird, fallen from nest",
+     "ru": "Птенец, выпавший из гнезда"
     }
    },
    {
@@ -205,7 +223,8 @@
      3
     ],
     "text": {
-     "en": "Pleasant and refreshing sun shower"
+     "en": "Pleasant and refreshing sun shower",
+     "ru": "Приятный освежающий грибной дождь"
     }
    },
    {
@@ -214,7 +233,8 @@
      4
     ],
     "text": {
-     "en": "Swarm of locusts destroy a settlement’s crops"
+     "en": "Swarm of locusts destroy a settlement’s crops",
+     "ru": "Саранча уничтожает урожай поселения"
     }
    },
    {
@@ -223,7 +243,8 @@
      5
     ],
     "text": {
-     "en": "Mice building elaborate costumes to prepare for..."
+     "en": "Mice building elaborate costumes to prepare for...",
+     "ru": "Мыши мастерят пышные костюмы, готовясь к…"
     }
    },
    {
@@ -232,7 +253,8 @@
      6
     ],
     "text": {
-     "en": "Midsummer festival, a wild dance"
+     "en": "Midsummer festival, a wild dance",
+     "ru": "Праздник середины лета, буйные пляски"
     }
    }
   ]
@@ -251,7 +273,8 @@
      2
     ],
     "text": {
-     "en": "Wild winds (poor travel weather)"
+     "en": "Wild winds (poor travel weather)",
+     "ru": "Буйный ветер (плохая погода для пути)"
     }
    },
    {
@@ -260,7 +283,8 @@
      5
     ],
     "text": {
-     "en": "Heavy rain (poor travel weather)"
+     "en": "Heavy rain (poor travel weather)",
+     "ru": "Проливной дождь (плохая погода для пути)"
     }
    },
    {
@@ -269,7 +293,8 @@
      8
     ],
     "text": {
-     "en": "Cool"
+     "en": "Cool",
+     "ru": "Прохладно"
     }
    },
    {
@@ -278,7 +303,8 @@
      11
     ],
     "text": {
-     "en": "Patchy rain"
+     "en": "Patchy rain",
+     "ru": "Временами дождь"
     }
    },
    {
@@ -287,7 +313,8 @@
      12
     ],
     "text": {
-     "en": "Clear and crisp"
+     "en": "Clear and crisp",
+     "ru": "Ясно и свежо"
     }
    }
   ]
@@ -306,7 +333,8 @@
      1
     ],
     "text": {
-     "en": "An important tree is felled by wild winds"
+     "en": "An important tree is felled by wild winds",
+     "ru": "Буйный ветер валит важное дерево"
     }
    },
    {
@@ -315,7 +343,8 @@
      2
     ],
     "text": {
-     "en": "Mother bird, distraught from children leaving home"
+     "en": "Mother bird, distraught from children leaving home",
+     "ru": "Птица-мать горюет: птенцы покинули гнездо"
     }
    },
    {
@@ -324,7 +353,8 @@
      3
     ],
     "text": {
-     "en": "A large patch of mushrooms emerges overnight"
+     "en": "A large patch of mushrooms emerges overnight",
+     "ru": "За ночь вырастает целая поляна грибов"
     }
    },
    {
@@ -333,7 +363,8 @@
      4
     ],
     "text": {
-     "en": "Rumors that truffles are growing nearby"
+     "en": "Rumors that truffles are growing nearby",
+     "ru": "Ходят слухи, что неподалёку растут трюфели"
     }
    },
    {
@@ -342,7 +373,8 @@
      5
     ],
     "text": {
-     "en": "Mice carrying bundles of grain and baking pies for..."
+     "en": "Mice carrying bundles of grain and baking pies for...",
+     "ru": "Мыши таскают снопы зерна и пекут пироги к…"
     }
    },
    {
@@ -351,7 +383,8 @@
      6
     ],
     "text": {
-     "en": "Harvest festival, a grand feast"
+     "en": "Harvest festival, a grand feast",
+     "ru": "Праздник урожая, большой пир"
     }
    }
   ]
@@ -370,7 +403,8 @@
      2
     ],
     "text": {
-     "en": "Snow storm (poor travel weather)"
+     "en": "Snow storm (poor travel weather)",
+     "ru": "Метель (плохая погода для пути)"
     }
    },
    {
@@ -379,7 +413,8 @@
      5
     ],
     "text": {
-     "en": "Sleet (poor travel weather)"
+     "en": "Sleet (poor travel weather)",
+     "ru": "Мокрый снег (плохая погода для пути)"
     }
    },
    {
@@ -388,7 +423,8 @@
      8
     ],
     "text": {
-     "en": "Bitter cold (poor travel weather)"
+     "en": "Bitter cold (poor travel weather)",
+     "ru": "Лютый холод (плохая погода для пути)"
     }
    },
    {
@@ -397,7 +433,8 @@
      11
     ],
     "text": {
-     "en": "Overcast"
+     "en": "Overcast",
+     "ru": "Пасмурно"
     }
    },
    {
@@ -406,7 +443,8 @@
      12
     ],
     "text": {
-     "en": "Clear and crisp"
+     "en": "Clear and crisp",
+     "ru": "Ясно и свежо"
     }
    }
   ]
@@ -425,7 +463,8 @@
      1
     ],
     "text": {
-     "en": "Snow prevents above-ground movement for a week"
+     "en": "Snow prevents above-ground movement for a week",
+     "ru": "Снег на неделю не даёт передвигаться по поверхности"
     }
    },
    {
@@ -434,7 +473,8 @@
      2
     ],
     "text": {
-     "en": "Bird with a broken wing, old and grey"
+     "en": "Bird with a broken wing, old and grey",
+     "ru": "Птица со сломанным крылом, старая и седая"
     }
    },
    {
@@ -443,7 +483,8 @@
      3
     ],
     "text": {
-     "en": "Lost migrating duck, separated by the flock"
+     "en": "Lost migrating duck, separated by the flock",
+     "ru": "Перелётная утка отбилась от стаи"
     }
    },
    {
@@ -452,7 +493,8 @@
      4
     ],
     "text": {
-     "en": "Travellers disappear in a fast moving storm"
+     "en": "Travellers disappear in a fast moving storm",
+     "ru": "Путники пропадают в стремительной буре"
     }
    },
    {
@@ -461,7 +503,8 @@
      5
     ],
     "text": {
-     "en": "Mice building an effigy of old Winter to prepare for..."
+     "en": "Mice building an effigy of old Winter to prepare for...",
+     "ru": "Мыши строят чучело старой Зимы, готовясь к…"
     }
    },
    {
@@ -470,7 +513,8 @@
      6
     ],
     "text": {
-     "en": "Midwinter festival, a magnificent bonfire"
+     "en": "Midwinter festival, a magnificent bonfire",
+     "ru": "Праздник середины зимы, великолепный костёр"
     }
    }
   ]
@@ -489,7 +533,8 @@
      2
     ],
     "text": {
-     "en": "Countryside"
+     "en": "Countryside",
+     "ru": "Сельская местность"
     }
    },
    {
@@ -498,7 +543,8 @@
      4
     ],
     "text": {
-     "en": "Forest"
+     "en": "Forest",
+     "ru": "Лес"
     }
    },
    {
@@ -507,7 +553,8 @@
      5
     ],
     "text": {
-     "en": "River"
+     "en": "River",
+     "ru": "Река"
     }
    },
    {
@@ -516,7 +563,8 @@
      6
     ],
     "text": {
-     "en": "Human town"
+     "en": "Human town",
+     "ru": "Человеческий город"
     }
    }
   ]
@@ -535,7 +583,8 @@
      1
     ],
     "text": {
-     "en": "Anthill"
+     "en": "Anthill",
+     "ru": "Муравейник"
     }
    },
    {
@@ -544,7 +593,8 @@
      2
     ],
     "text": {
-     "en": "Beech, lightning split"
+     "en": "Beech, lightning split",
+     "ru": "Бук, расколотый молнией"
     }
    },
    {
@@ -553,7 +603,8 @@
      3
     ],
     "text": {
-     "en": "Bone-white tree"
+     "en": "Bone-white tree",
+     "ru": "Белое, как кость, дерево"
     }
    },
    {
@@ -562,7 +613,8 @@
      4
     ],
     "text": {
-     "en": "Cow skeleton"
+     "en": "Cow skeleton",
+     "ru": "Скелет коровы"
     }
    },
    {
@@ -571,7 +623,8 @@
      5
     ],
     "text": {
-     "en": "Field of flowers"
+     "en": "Field of flowers",
+     "ru": "Цветочный луг"
     }
    },
    {
@@ -580,7 +633,8 @@
      6
     ],
     "text": {
-     "en": "Field of wheat"
+     "en": "Field of wheat",
+     "ru": "Пшеничное поле"
     }
    },
    {
@@ -589,7 +643,8 @@
      7
     ],
     "text": {
-     "en": "Hedge row"
+     "en": "Hedge row",
+     "ru": "Живая изгородь"
     }
    },
    {
@@ -598,7 +653,8 @@
      8
     ],
     "text": {
-     "en": "Hollow tree stump"
+     "en": "Hollow tree stump",
+     "ru": "Полый пень"
     }
    },
    {
@@ -607,7 +663,8 @@
      9
     ],
     "text": {
-     "en": "Huge flat rock"
+     "en": "Huge flat rock",
+     "ru": "Огромный плоский камень"
     }
    },
    {
@@ -616,7 +673,8 @@
      10
     ],
     "text": {
-     "en": "Lily-lined pond"
+     "en": "Lily-lined pond",
+     "ru": "Пруд в кувшинках"
     }
    },
    {
@@ -625,7 +683,8 @@
      11
     ],
     "text": {
-     "en": "Massive fallen tree"
+     "en": "Massive fallen tree",
+     "ru": "Огромное поваленное дерево"
     }
    },
    {
@@ -634,7 +693,8 @@
      12
     ],
     "text": {
-     "en": "Old craggy oak"
+     "en": "Old craggy oak",
+     "ru": "Старый корявый дуб"
     }
    },
    {
@@ -643,7 +703,8 @@
      13
     ],
     "text": {
-     "en": "Old farmhouse"
+     "en": "Old farmhouse",
+     "ru": "Старый фермерский дом"
     }
    },
    {
@@ -652,7 +713,8 @@
      14
     ],
     "text": {
-     "en": "Quiet dirt road"
+     "en": "Quiet dirt road",
+     "ru": "Тихая грунтовая дорога"
     }
    },
    {
@@ -661,7 +723,8 @@
      15
     ],
     "text": {
-     "en": "Rabbit warren"
+     "en": "Rabbit warren",
+     "ru": "Кроличий садок"
     }
    },
    {
@@ -670,7 +733,8 @@
      16
     ],
     "text": {
-     "en": "Sparrow nest"
+     "en": "Sparrow nest",
+     "ru": "Воробьиное гнездо"
     }
    },
    {
@@ -679,7 +743,8 @@
      17
     ],
     "text": {
-     "en": "Stand of pine trees"
+     "en": "Stand of pine trees",
+     "ru": "Сосновая роща"
     }
    },
    {
@@ -688,7 +753,8 @@
      18
     ],
     "text": {
-     "en": "Steep hill"
+     "en": "Steep hill",
+     "ru": "Крутой холм"
     }
    },
    {
@@ -697,7 +763,8 @@
      19
     ],
     "text": {
-     "en": "Stone wall"
+     "en": "Stone wall",
+     "ru": "Каменная стена"
     }
    },
    {
@@ -706,7 +773,8 @@
      20
     ],
     "text": {
-     "en": "Tangle of fig roots"
+     "en": "Tangle of fig roots",
+     "ru": "Сплетение корней фикуса"
     }
    }
   ]
@@ -725,7 +793,8 @@
      1
     ],
     "text": {
-     "en": "Abandoned shack"
+     "en": "Abandoned shack",
+     "ru": "Заброшенная хижина"
     }
    },
    {
@@ -734,7 +803,8 @@
      2
     ],
     "text": {
-     "en": "Bright clearing"
+     "en": "Bright clearing",
+     "ru": "Светлая поляна"
     }
    },
    {
@@ -743,7 +813,8 @@
      3
     ],
     "text": {
-     "en": "Cascading waterfalls"
+     "en": "Cascading waterfalls",
+     "ru": "Каскад водопадов"
     }
    },
    {
@@ -752,7 +823,8 @@
      4
     ],
     "text": {
-     "en": "Cliff face"
+     "en": "Cliff face",
+     "ru": "Отвесная скала"
     }
    },
    {
@@ -761,7 +833,8 @@
      5
     ],
     "text": {
-     "en": "Cold, fresh spring"
+     "en": "Cold, fresh spring",
+     "ru": "Холодный чистый родник"
     }
    },
    {
@@ -770,7 +843,8 @@
      6
     ],
     "text": {
-     "en": "Dense underbrush"
+     "en": "Dense underbrush",
+     "ru": "Густой подлесок"
     }
    },
    {
@@ -779,7 +853,8 @@
      7
     ],
     "text": {
-     "en": "Face in ancient oak"
+     "en": "Face in ancient oak",
+     "ru": "Лицо в древнем дубе"
     }
    },
    {
@@ -788,7 +863,8 @@
      8
     ],
     "text": {
-     "en": "Fox hole"
+     "en": "Fox hole",
+     "ru": "Лисья нора"
     }
    },
    {
@@ -797,7 +873,8 @@
      9
     ],
     "text": {
-     "en": "Grove of ferns"
+     "en": "Grove of ferns",
+     "ru": "Папоротниковая роща"
     }
    },
    {
@@ -806,7 +883,8 @@
      10
     ],
     "text": {
-     "en": "Hollow tree stump"
+     "en": "Hollow tree stump",
+     "ru": "Полый пень"
     }
    },
    {
@@ -815,7 +893,8 @@
      11
     ],
     "text": {
-     "en": "Huge pine tree"
+     "en": "Huge pine tree",
+     "ru": "Огромная сосна"
     }
    },
    {
@@ -824,7 +903,8 @@
      12
     ],
     "text": {
-     "en": "Human walking track"
+     "en": "Human walking track",
+     "ru": "Человеческая тропа"
     }
    },
    {
@@ -833,7 +913,8 @@
      13
     ],
     "text": {
-     "en": "Human-made clearing"
+     "en": "Human-made clearing",
+     "ru": "Расчищенная людьми поляна"
     }
    },
    {
@@ -842,7 +923,8 @@
      14
     ],
     "text": {
-     "en": "Meandering brook"
+     "en": "Meandering brook",
+     "ru": "Петляющий ручей"
     }
    },
    {
@@ -851,7 +933,8 @@
      15
     ],
     "text": {
-     "en": "Overgrown ruins"
+     "en": "Overgrown ruins",
+     "ru": "Заросшие руины"
     }
    },
    {
@@ -860,7 +943,8 @@
      16
     ],
     "text": {
-     "en": "Ring of stones"
+     "en": "Ring of stones",
+     "ru": "Каменный круг"
     }
    },
    {
@@ -869,7 +953,8 @@
      17
     ],
     "text": {
-     "en": "Rocky outcropping"
+     "en": "Rocky outcropping",
+     "ru": "Скалистый уступ"
     }
    },
    {
@@ -878,7 +963,8 @@
      18
     ],
     "text": {
-     "en": "Sunken hollow"
+     "en": "Sunken hollow",
+     "ru": "Глубокая лощина"
     }
    },
    {
@@ -887,7 +973,8 @@
      19
     ],
     "text": {
-     "en": "Tangle of roots"
+     "en": "Tangle of roots",
+     "ru": "Сплетение корней"
     }
    },
    {
@@ -896,7 +983,8 @@
      20
     ],
     "text": {
-     "en": "Termite-riddled tree"
+     "en": "Termite-riddled tree",
+     "ru": "Дерево, источенное термитами"
     }
    }
   ]
@@ -915,7 +1003,8 @@
      1
     ],
     "text": {
-     "en": "Canal lock"
+     "en": "Canal lock",
+     "ru": "Шлюз канала"
     }
    },
    {
@@ -924,7 +1013,8 @@
      2
     ],
     "text": {
-     "en": "Converging tributaries"
+     "en": "Converging tributaries",
+     "ru": "Слияние притоков"
     }
    },
    {
@@ -933,7 +1023,8 @@
      3
     ],
     "text": {
-     "en": "Draping willow"
+     "en": "Draping willow",
+     "ru": "Плакучая ива"
     }
    },
    {
@@ -942,7 +1033,8 @@
      4
     ],
     "text": {
-     "en": "Eroded riverbank"
+     "en": "Eroded riverbank",
+     "ru": "Подмытый берег"
     }
    },
    {
@@ -951,7 +1043,8 @@
      5
     ],
     "text": {
-     "en": "Fallen tree crossing"
+     "en": "Fallen tree crossing",
+     "ru": "Переправа по упавшему дереву"
     }
    },
    {
@@ -960,7 +1053,8 @@
      6
     ],
     "text": {
-     "en": "High waterfall"
+     "en": "High waterfall",
+     "ru": "Высокий водопад"
     }
    },
    {
@@ -969,7 +1063,8 @@
      7
     ],
     "text": {
-     "en": "Huge boulder"
+     "en": "Huge boulder",
+     "ru": "Огромный валун"
     }
    },
    {
@@ -978,7 +1073,8 @@
      8
     ],
     "text": {
-     "en": "Huge concrete dam"
+     "en": "Huge concrete dam",
+     "ru": "Огромная бетонная плотина"
     }
    },
    {
@@ -987,7 +1083,8 @@
      9
     ],
     "text": {
-     "en": "Isolated island"
+     "en": "Isolated island",
+     "ru": "Одинокий остров"
     }
    },
    {
@@ -996,7 +1093,8 @@
      10
     ],
     "text": {
-     "en": "Muddy flats"
+     "en": "Muddy flats",
+     "ru": "Илистая отмель"
     }
    },
    {
@@ -1005,7 +1103,8 @@
      11
     ],
     "text": {
-     "en": "Rocky rapids"
+     "en": "Rocky rapids",
+     "ru": "Каменистые пороги"
     }
    },
    {
@@ -1014,7 +1113,8 @@
      12
     ],
     "text": {
-     "en": "Row of dead trees"
+     "en": "Row of dead trees",
+     "ru": "Ряд мёртвых деревьев"
     }
    },
    {
@@ -1023,7 +1123,8 @@
      13
     ],
     "text": {
-     "en": "Silty dam"
+     "en": "Silty dam",
+     "ru": "Заиленная запруда"
     }
    },
    {
@@ -1032,7 +1133,8 @@
      14
     ],
     "text": {
-     "en": "Stepping-stones"
+     "en": "Stepping-stones",
+     "ru": "Камни-переступки"
     }
    },
    {
@@ -1041,7 +1143,8 @@
      15
     ],
     "text": {
-     "en": "Stone bridge"
+     "en": "Stone bridge",
+     "ru": "Каменный мост"
     }
    },
    {
@@ -1050,7 +1153,8 @@
      16
     ],
     "text": {
-     "en": "Stony shallows"
+     "en": "Stony shallows",
+     "ru": "Каменистое мелководье"
     }
    },
    {
@@ -1059,7 +1163,8 @@
      17
     ],
     "text": {
-     "en": "Submerged trash"
+     "en": "Submerged trash",
+     "ru": "Затонувший мусор"
     }
    },
    {
@@ -1068,7 +1173,8 @@
      18
     ],
     "text": {
-     "en": "Sunken barge"
+     "en": "Sunken barge",
+     "ru": "Затонувшая баржа"
     }
    },
    {
@@ -1077,7 +1183,8 @@
      19
     ],
     "text": {
-     "en": "Twisted roots"
+     "en": "Twisted roots",
+     "ru": "Скрученные корни"
     }
    },
    {
@@ -1086,7 +1193,8 @@
      20
     ],
     "text": {
-     "en": "Wooden bridge"
+     "en": "Wooden bridge",
+     "ru": "Деревянный мост"
     }
    }
   ]
@@ -1105,7 +1213,8 @@
      1
     ],
     "text": {
-     "en": "Abandoned car"
+     "en": "Abandoned car",
+     "ru": "Брошенная машина"
     }
    },
    {
@@ -1114,7 +1223,8 @@
      2
     ],
     "text": {
-     "en": "Apartment balcony"
+     "en": "Apartment balcony",
+     "ru": "Балкон многоэтажки"
     }
    },
    {
@@ -1123,7 +1233,8 @@
      3
     ],
     "text": {
-     "en": "Blackberry hedge"
+     "en": "Blackberry hedge",
+     "ru": "Ежевичная изгородь"
     }
    },
    {
@@ -1132,7 +1243,8 @@
      4
     ],
     "text": {
-     "en": "Busy road"
+     "en": "Busy road",
+     "ru": "Оживлённая дорога"
     }
    },
    {
@@ -1141,7 +1253,8 @@
      5
     ],
     "text": {
-     "en": "Drainpipe outlet"
+     "en": "Drainpipe outlet",
+     "ru": "Сток водосточной трубы"
     }
    },
    {
@@ -1150,7 +1263,8 @@
      6
     ],
     "text": {
-     "en": "Dumped furniture"
+     "en": "Dumped furniture",
+     "ru": "Выброшенная мебель"
     }
    },
    {
@@ -1159,7 +1273,8 @@
      7
     ],
     "text": {
-     "en": "Greenhouse"
+     "en": "Greenhouse",
+     "ru": "Теплица"
     }
    },
    {
@@ -1168,7 +1283,8 @@
      8
     ],
     "text": {
-     "en": "Mouse ruins"
+     "en": "Mouse ruins",
+     "ru": "Мышиные руины"
     }
    },
    {
@@ -1177,7 +1293,8 @@
      9
     ],
     "text": {
-     "en": "Newly built house"
+     "en": "Newly built house",
+     "ru": "Новый дом"
     }
    },
    {
@@ -1186,7 +1303,8 @@
      10
     ],
     "text": {
-     "en": "Overgrown garden bed"
+     "en": "Overgrown garden bed",
+     "ru": "Заросшая грядка"
     }
    },
    {
@@ -1195,7 +1313,8 @@
      11
     ],
     "text": {
-     "en": "Pigeon nest"
+     "en": "Pigeon nest",
+     "ru": "Голубиное гнездо"
     }
    },
    {
@@ -1204,7 +1323,8 @@
      12
     ],
     "text": {
-     "en": "Pile of trash"
+     "en": "Pile of trash",
+     "ru": "Куча мусора"
     }
    },
    {
@@ -1213,7 +1333,8 @@
      13
     ],
     "text": {
-     "en": "Rocky riverbed"
+     "en": "Rocky riverbed",
+     "ru": "Каменистое русло"
     }
    },
    {
@@ -1222,7 +1343,8 @@
      14
     ],
     "text": {
-     "en": "Shopping trolley"
+     "en": "Shopping trolley",
+     "ru": "Магазинная тележка"
     }
    },
    {
@@ -1231,7 +1353,8 @@
      15
     ],
     "text": {
-     "en": "Stagnant pond"
+     "en": "Stagnant pond",
+     "ru": "Стоячий пруд"
     }
    },
    {
@@ -1240,7 +1363,8 @@
      16
     ],
     "text": {
-     "en": "Steel bridge"
+     "en": "Steel bridge",
+     "ru": "Стальной мост"
     }
    },
    {
@@ -1249,7 +1373,8 @@
      17
     ],
     "text": {
-     "en": "Trash-filled skip"
+     "en": "Trash-filled skip",
+     "ru": "Мусорный контейнер, полный хлама"
     }
    },
    {
@@ -1258,7 +1383,8 @@
      18
     ],
     "text": {
-     "en": "Tree-lined footpath"
+     "en": "Tree-lined footpath",
+     "ru": "Тропинка вдоль деревьев"
     }
    },
    {
@@ -1267,7 +1393,8 @@
      19
     ],
     "text": {
-     "en": "Underground car park"
+     "en": "Underground car park",
+     "ru": "Подземная парковка"
     }
    },
    {
@@ -1276,7 +1403,8 @@
      20
     ],
     "text": {
-     "en": "Woodshed"
+     "en": "Woodshed",
+     "ru": "Дровяной сарай"
     }
    }
   ]
@@ -1295,7 +1423,8 @@
      8
     ],
     "text": {
-     "en": "Mouse settlement..."
+     "en": "Mouse settlement...",
+     "ru": "Мышиное поселение…"
     }
    },
    {
@@ -1304,7 +1433,8 @@
      9
     ],
     "text": {
-     "en": "Small mouse farm (What threatens their crops?)"
+     "en": "Small mouse farm (What threatens their crops?)",
+     "ru": "Маленькая мышиная ферма (что угрожает урожаю?)"
     }
    },
    {
@@ -1313,7 +1443,8 @@
      10
     ],
     "text": {
-     "en": "Noblemouse’s castle (What does it defend against?)"
+     "en": "Noblemouse’s castle (What does it defend against?)",
+     "ru": "Замок мыши-дворянина (от чего он защищает?)"
     }
    },
    {
@@ -1322,7 +1453,8 @@
      11
     ],
     "text": {
-     "en": "Friendly mouse roadhouse (What is in the basement?)"
+     "en": "Friendly mouse roadhouse (What is in the basement?)",
+     "ru": "Радушный мышиный придорожный трактир (что в подвале?)"
     }
    },
    {
@@ -1331,7 +1463,8 @@
      12
     ],
     "text": {
-     "en": "Mouse hunting lodge (What is their quarry?)"
+     "en": "Mouse hunting lodge (What is their quarry?)",
+     "ru": "Мышиный охотничий домик (на кого охотятся?)"
     }
    },
    {
@@ -1340,7 +1473,8 @@
      13
     ],
     "text": {
-     "en": "Mining outpost (What have they uncovered?)"
+     "en": "Mining outpost (What have they uncovered?)",
+     "ru": "Шахтёрская застава (что раскопали?)"
     }
    },
    {
@@ -1349,7 +1483,8 @@
      14
     ],
     "text": {
-     "en": "Mouse hermit’s hut (Why do they shun society?)"
+     "en": "Mouse hermit’s hut (Why do they shun society?)",
+     "ru": "Хижина мыши-отшельника (почему он сторонится общества?)"
     }
    },
    {
@@ -1358,7 +1493,8 @@
      15
     ],
     "text": {
-     "en": "Natural caves (What is living here?)"
+     "en": "Natural caves (What is living here?)",
+     "ru": "Природные пещеры (кто в них живёт?)"
     }
    },
    {
@@ -1367,7 +1503,8 @@
      16
     ],
     "text": {
-     "en": "Hedge-knight’s tower (What is their quest?)"
+     "en": "Hedge-knight’s tower (What is their quest?)",
+     "ru": "Башня странствующего рыцаря (в чём его подвиг?)"
     }
    },
    {
@@ -1376,7 +1513,8 @@
      17
     ],
     "text": {
-     "en": "Songbird’s nest (What sad tales do they sing of?)"
+     "en": "Songbird’s nest (What sad tales do they sing of?)",
+     "ru": "Гнездо певчей птицы (о каких печалях она поёт?)"
     }
    },
    {
@@ -1385,7 +1523,8 @@
      18
     ],
     "text": {
-     "en": "Tribe of huge, peaceful beasts (What do they fear?)"
+     "en": "Tribe of huge, peaceful beasts (What do they fear?)",
+     "ru": "Племя огромных мирных зверей (чего они боятся?)"
     }
    },
    {
@@ -1394,7 +1533,8 @@
      19
     ],
     "text": {
-     "en": "Rat bandit hideout (Who do they prey on?)"
+     "en": "Rat bandit hideout (Who do they prey on?)",
+     "ru": "Логово крыс-разбойников (на кого они охотятся?)"
     }
    },
    {
@@ -1403,7 +1543,8 @@
      20
     ],
     "text": {
-     "en": "Crow coven’s spire (What spells do they caw?)"
+     "en": "Crow coven’s spire (What spells do they caw?)",
+     "ru": "Шпиль вороньего шабаша (какие заклинания каркают?)"
     }
    },
    {
@@ -1412,7 +1553,8 @@
      21
     ],
     "text": {
-     "en": "Hive of insects (What do they hunger for?)"
+     "en": "Hive of insects (What do they hunger for?)",
+     "ru": "Улей насекомых (чего они жаждут?)"
     }
    },
    {
@@ -1421,7 +1563,8 @@
      22
     ],
     "text": {
-     "en": "Den of a great predator (What treasure do they guard?)"
+     "en": "Den of a great predator (What treasure do they guard?)",
+     "ru": "Логово великого хищника (какое сокровище он стережёт?)"
     }
    },
    {
@@ -1430,7 +1573,8 @@
      23
     ],
     "text": {
-     "en": "Frog fortress (What lies hidden in the dungeon?)"
+     "en": "Frog fortress (What lies hidden in the dungeon?)",
+     "ru": "Лягушачья крепость (что скрыто в подземелье?)"
     }
    },
    {
@@ -1439,7 +1583,8 @@
      24
     ],
     "text": {
-     "en": "Mouse wizard’s tower (What is spell almost finished?)"
+     "en": "Mouse wizard’s tower (What is spell almost finished?)",
+     "ru": "Башня мыши-волшебника (какое заклинание почти готово?)"
     }
    },
    {
@@ -1448,7 +1593,8 @@
      25
     ],
     "text": {
-     "en": "Dangerous natural feature (How can it be avoided?)"
+     "en": "Dangerous natural feature (How can it be avoided?)",
+     "ru": "Опасное природное место (как его обойти?)"
     }
    },
    {
@@ -1457,7 +1603,8 @@
      26
     ],
     "text": {
-     "en": "Lonely shrine (Who maintains it? What do they worship?)"
+     "en": "Lonely shrine (Who maintains it? What do they worship?)",
+     "ru": "Одинокое святилище (кто за ним ухаживает? кому поклоняются?)"
     }
    },
    {
@@ -1466,7 +1613,8 @@
      27
     ],
     "text": {
-     "en": "Noblemouse’s manor (Why was it abandoned?)"
+     "en": "Noblemouse’s manor (Why was it abandoned?)",
+     "ru": "Усадьба мыши-дворянина (почему её покинули?)"
     }
    },
    {
@@ -1475,7 +1623,8 @@
      28
     ],
     "text": {
-     "en": "Abandoned settlement (What clues did they leave?)"
+     "en": "Abandoned settlement (What clues did they leave?)",
+     "ru": "Заброшенное поселение (какие следы оставили жители?)"
     }
    },
    {
@@ -1484,7 +1633,8 @@
      29
     ],
     "text": {
-     "en": "Ruined watchtower (What did it guard from?)"
+     "en": "Ruined watchtower (What did it guard from?)",
+     "ru": "Разрушенная сторожевая башня (от чего она охраняла?)"
     }
    },
    {
@@ -1493,7 +1643,8 @@
      30
     ],
     "text": {
-     "en": "Natural feature, peaceful and safe (Who gathers here?)"
+     "en": "Natural feature, peaceful and safe (Who gathers here?)",
+     "ru": "Мирное и безопасное природное место (кто здесь собирается?)"
     }
    },
    {
@@ -1502,7 +1653,8 @@
      31
     ],
     "text": {
-     "en": "Natural feature, out of place (How did it form?)"
+     "en": "Natural feature, out of place (How did it form?)",
+     "ru": "Неуместное природное образование (как оно появилось?)"
     }
    },
    {
@@ -1511,7 +1663,8 @@
      32
     ],
     "text": {
-     "en": "Rickety bridge (What does it cross over?)"
+     "en": "Rickety bridge (What does it cross over?)",
+     "ru": "Шаткий мост (через что он перекинут?)"
     }
    },
    {
@@ -1520,7 +1673,8 @@
      33
     ],
     "text": {
-     "en": "Ancient bat cult temple (What was summoned?)"
+     "en": "Ancient bat cult temple (What was summoned?)",
+     "ru": "Древний храм культа летучих мышей (что призвали?)"
     }
    },
    {
@@ -1529,7 +1683,8 @@
      34
     ],
     "text": {
-     "en": "Faerie ring (What business do the faeries have here?)"
+     "en": "Faerie ring (What business do the faeries have here?)",
+     "ru": "Кольцо фей (что феям здесь нужно?)"
     }
    },
    {
@@ -1538,7 +1693,8 @@
      35
     ],
     "text": {
-     "en": "Beetle graveyard (What do the ghosts want?)"
+     "en": "Beetle graveyard (What do the ghosts want?)",
+     "ru": "Кладбище жуков (чего хотят призраки?)"
     }
    },
    {
@@ -1547,7 +1703,8 @@
      36
     ],
     "text": {
-     "en": "Mouse witch’s hut (What does she brew?)"
+     "en": "Mouse witch’s hut (What does she brew?)",
+     "ru": "Хижина мыши-ведьмы (что она варит?)"
     }
    },
    {
@@ -1556,7 +1713,8 @@
      37
     ],
     "text": {
-     "en": "Small, deep pond (What is at the bottom?)"
+     "en": "Small, deep pond (What is at the bottom?)",
+     "ru": "Маленький глубокий пруд (что на дне?)"
     }
    },
    {
@@ -1565,7 +1723,8 @@
      38
     ],
     "text": {
-     "en": "Out-of-season plantlife (Why are they growing here?)"
+     "en": "Out-of-season plantlife (Why are they growing here?)",
+     "ru": "Растения не по сезону (почему они растут здесь?)"
     }
    },
    {
@@ -1574,7 +1733,8 @@
      39
     ],
     "text": {
-     "en": "Owl sorcerer’s nest (What are they searching for?)"
+     "en": "Owl sorcerer’s nest (What are they searching for?)",
+     "ru": "Гнездо совы-чародея (что она ищет?)"
     }
    },
    {
@@ -1583,7 +1743,8 @@
      40
     ],
     "text": {
-     "en": "Strange magical anomaly (Why is it spreading?)"
+     "en": "Strange magical anomaly (Why is it spreading?)",
+     "ru": "Странная магическая аномалия (почему она разрастается?)"
     }
    },
    {
@@ -1592,7 +1753,8 @@
      41
     ],
     "text": {
-     "en": "Crashed Lilliputian airship (How can it be repaired?)"
+     "en": "Crashed Lilliputian airship (How can it be repaired?)",
+     "ru": "Разбитый дирижабль лилипутов (как его починить?)"
     }
    },
    {
@@ -1601,7 +1763,8 @@
      42
     ],
     "text": {
-     "en": "Humming stone (What happens when touched?)"
+     "en": "Humming stone (What happens when touched?)",
+     "ru": "Гудящий камень (что будет, если его коснуться?)"
     }
    },
    {
@@ -1610,7 +1773,8 @@
      43
     ],
     "text": {
-     "en": "Completely lifeless (What disaster has occurred?)"
+     "en": "Completely lifeless (What disaster has occurred?)",
+     "ru": "Ни следа жизни (какая беда случилась?)"
     }
    },
    {
@@ -1619,7 +1783,8 @@
      44
     ],
     "text": {
-     "en": "Regularly used by humans (What do they do here?)"
+     "en": "Regularly used by humans (What do they do here?)",
+     "ru": "Место, куда часто ходят люди (что они здесь делают?)"
     }
    },
    {
@@ -1628,7 +1793,8 @@
      45
     ],
     "text": {
-     "en": "Damaged by humans (What have they done?)"
+     "en": "Damaged by humans (What have they done?)",
+     "ru": "Место, повреждённое людьми (что они натворили?)"
     }
    },
    {
@@ -1637,7 +1803,8 @@
      46
     ],
     "text": {
-     "en": "Ancient ruins of a past civilisation (Who built this?)"
+     "en": "Ancient ruins of a past civilisation (Who built this?)",
+     "ru": "Древние руины былой цивилизации (кто их построил?)"
     }
    },
    {
@@ -1646,7 +1813,8 @@
      47
     ],
     "text": {
-     "en": "Cat lord’s hunting ground (What trophies remain?)"
+     "en": "Cat lord’s hunting ground (What trophies remain?)",
+     "ru": "Охотничьи угодья кошачьего лорда (какие трофеи остались?)"
     }
    },
    {
@@ -1655,7 +1823,8 @@
      48
     ],
     "text": {
-     "en": "Repurposed human construction (How is it used?)"
+     "en": "Repurposed human construction (How is it used?)",
+     "ru": "Приспособленная постройка людей (как её используют?)"
     }
    }
   ]
@@ -1674,7 +1843,8 @@
      1
     ],
     "text": {
-     "en": "Poor (pays d6p)"
+     "en": "Poor (pays d6p)",
+     "ru": "Бедняк (плата d6 з.)"
     }
    },
    {
@@ -1683,7 +1853,8 @@
      2
     ],
     "text": {
-     "en": "Common (pays d6 x 10p)"
+     "en": "Common (pays d6 x 10p)",
+     "ru": "Простолюдин (плата d6 × 10 з.)"
     }
    },
    {
@@ -1692,7 +1863,8 @@
      3
     ],
     "text": {
-     "en": "Common (pays d6 x 10p)"
+     "en": "Common (pays d6 x 10p)",
+     "ru": "Простолюдин (плата d6 × 10 з.)"
     }
    },
    {
@@ -1701,7 +1873,8 @@
      4
     ],
     "text": {
-     "en": "Burghermouse (pays d6 x 50p)"
+     "en": "Burghermouse (pays d6 x 50p)",
+     "ru": "Мышь-бюргер (плата d6 × 50 з.)"
     }
    },
    {
@@ -1710,7 +1883,8 @@
      5
     ],
     "text": {
-     "en": "Guildmouse (pays d4 x 100p)"
+     "en": "Guildmouse (pays d4 x 100p)",
+     "ru": "Мышь-цеховик (плата d4 × 100 з.)"
     }
    },
    {
@@ -1719,7 +1893,8 @@
      6
     ],
     "text": {
-     "en": "Noblemouse (pays d4 x 1000p)"
+     "en": "Noblemouse (pays d4 x 1000p)",
+     "ru": "Мышь-дворянин (плата d4 × 1000 з.)"
     }
    }
   ]
@@ -1738,7 +1913,8 @@
      1
     ],
     "text": {
-     "en": "Star — Brave / Reckless"
+     "en": "Star — Brave / Reckless",
+     "ru": "Звезда — храбрый / безрассудный"
     }
    },
    {
@@ -1747,7 +1923,8 @@
      2
     ],
     "text": {
-     "en": "Wheel — Industrious / Unimaginative"
+     "en": "Wheel — Industrious / Unimaginative",
+     "ru": "Колесо — трудолюбивый / лишённый воображения"
     }
    },
    {
@@ -1756,7 +1933,8 @@
      3
     ],
     "text": {
-     "en": "Acorn — Inquisitive / Stubborn"
+     "en": "Acorn — Inquisitive / Stubborn",
+     "ru": "Жёлудь — любознательный / упрямый"
     }
    },
    {
@@ -1765,7 +1943,8 @@
      4
     ],
     "text": {
-     "en": "Storm — Generous / Wrathful"
+     "en": "Storm — Generous / Wrathful",
+     "ru": "Буря — щедрый / гневливый"
     }
    },
    {
@@ -1774,7 +1953,8 @@
      5
     ],
     "text": {
-     "en": "Moon — Wise / Mysterious"
+     "en": "Moon — Wise / Mysterious",
+     "ru": "Луна — мудрый / загадочный"
     }
    },
    {
@@ -1783,7 +1963,8 @@
      6
     ],
     "text": {
-     "en": "Mother — Nurturing / Worrying"
+     "en": "Mother — Nurturing / Worrying",
+     "ru": "Мать — заботливый / тревожный"
     }
    }
   ]
@@ -1802,7 +1983,8 @@
      1
     ],
     "text": {
-     "en": "Soulful eyes"
+     "en": "Soulful eyes",
+     "ru": "Задумчивые глаза"
     }
    },
    {
@@ -1811,7 +1993,8 @@
      2
     ],
     "text": {
-     "en": "Bright, patched clothes"
+     "en": "Bright, patched clothes",
+     "ru": "Яркая залатанная одежда"
     }
    },
    {
@@ -1820,7 +2003,8 @@
      3
     ],
     "text": {
-     "en": "Wreath of daisies"
+     "en": "Wreath of daisies",
+     "ru": "Венок из ромашек"
     }
    },
    {
@@ -1829,7 +2013,8 @@
      4
     ],
     "text": {
-     "en": "Grubby clothes"
+     "en": "Grubby clothes",
+     "ru": "Грязная одежда"
     }
    },
    {
@@ -1838,7 +2023,8 @@
      5
     ],
     "text": {
-     "en": "Large floppy hat"
+     "en": "Large floppy hat",
+     "ru": "Большая шляпа с обвислыми полями"
     }
    },
    {
@@ -1847,7 +2033,8 @@
      6
     ],
     "text": {
-     "en": "Pockets full of seed"
+     "en": "Pockets full of seed",
+     "ru": "Карманы, полные семечек"
     }
    },
    {
@@ -1856,7 +2043,8 @@
      7
     ],
     "text": {
-     "en": "Bent twig walking stick"
+     "en": "Bent twig walking stick",
+     "ru": "Посох из кривой ветки"
     }
    },
    {
@@ -1865,7 +2053,8 @@
      8
     ],
     "text": {
-     "en": "Carries rusted pinsword"
+     "en": "Carries rusted pinsword",
+     "ru": "Ржавая шпага-булавка"
     }
    },
    {
@@ -1874,7 +2063,8 @@
      9
     ],
     "text": {
-     "en": "Long, wild fur"
+     "en": "Long, wild fur",
+     "ru": "Длинный растрёпанный мех"
     }
    },
    {
@@ -1883,7 +2073,8 @@
      10
     ],
     "text": {
-     "en": "Very, very old"
+     "en": "Very, very old",
+     "ru": "Очень-очень старый"
     }
    },
    {
@@ -1892,7 +2083,8 @@
      11
     ],
     "text": {
-     "en": "Bandaged tail"
+     "en": "Bandaged tail",
+     "ru": "Перевязанный хвост"
     }
    },
    {
@@ -1901,7 +2093,8 @@
      12
     ],
     "text": {
-     "en": "Tail tied with a bow"
+     "en": "Tail tied with a bow",
+     "ru": "Хвост с бантиком"
     }
    },
    {
@@ -1910,7 +2103,8 @@
      13
     ],
     "text": {
-     "en": "Missing an ear"
+     "en": "Missing an ear",
+     "ru": "Нет одного уха"
     }
    },
    {
@@ -1919,7 +2113,8 @@
      14
     ],
     "text": {
-     "en": "Long whiskers"
+     "en": "Long whiskers",
+     "ru": "Длинные усы"
     }
    },
    {
@@ -1928,7 +2123,8 @@
      15
     ],
     "text": {
-     "en": "Twinkling eyes"
+     "en": "Twinkling eyes",
+     "ru": "Искорки в глазах"
     }
    },
    {
@@ -1937,7 +2133,8 @@
      16
     ],
     "text": {
-     "en": "Huge, heavy black cloak"
+     "en": "Huge, heavy black cloak",
+     "ru": "Огромный тяжёлый чёрный плащ"
     }
    },
    {
@@ -1946,7 +2143,8 @@
      17
     ],
     "text": {
-     "en": "Old battle scars"
+     "en": "Old battle scars",
+     "ru": "Старые боевые шрамы"
     }
    },
    {
@@ -1955,7 +2153,8 @@
      18
     ],
     "text": {
-     "en": "Very young"
+     "en": "Very young",
+     "ru": "Совсем юный"
     }
    },
    {
@@ -1964,7 +2163,8 @@
      19
     ],
     "text": {
-     "en": "Shaved fur"
+     "en": "Shaved fur",
+     "ru": "Выбритый мех"
     }
    },
    {
@@ -1973,7 +2173,8 @@
      20
     ],
     "text": {
-     "en": "Braided fur"
+     "en": "Braided fur",
+     "ru": "Мех в косичках"
     }
    }
   ]
@@ -1992,7 +2193,8 @@
      1
     ],
     "text": {
-     "en": "Constantly grooming"
+     "en": "Constantly grooming",
+     "ru": "Без конца прихорашивается"
     }
    },
    {
@@ -2001,7 +2203,8 @@
      2
     ],
     "text": {
-     "en": "Obsessed with weather"
+     "en": "Obsessed with weather",
+     "ru": "Помешан на погоде"
     }
    },
    {
@@ -2010,7 +2213,8 @@
      3
     ],
     "text": {
-     "en": "Very high energy"
+     "en": "Very high energy",
+     "ru": "Неуёмная энергия"
     }
    },
    {
@@ -2019,7 +2223,8 @@
      4
     ],
     "text": {
-     "en": "Traveled, knowledgeable"
+     "en": "Traveled, knowledgeable",
+     "ru": "Много странствовал, много знает"
     }
    },
    {
@@ -2028,7 +2233,8 @@
      5
     ],
     "text": {
-     "en": "Cursed by a wizard"
+     "en": "Cursed by a wizard",
+     "ru": "Проклят волшебником"
     }
    },
    {
@@ -2037,7 +2243,8 @@
      6
     ],
     "text": {
-     "en": "Scares easily"
+     "en": "Scares easily",
+     "ru": "Легко пугается"
     }
    },
    {
@@ -2046,7 +2253,8 @@
      7
     ],
     "text": {
-     "en": "Ashamed of past crimes"
+     "en": "Ashamed of past crimes",
+     "ru": "Стыдится былых преступлений"
     }
    },
    {
@@ -2055,7 +2263,8 @@
      8
     ],
     "text": {
-     "en": "Very competitive"
+     "en": "Very competitive",
+     "ru": "Обожает соревноваться"
     }
    },
    {
@@ -2064,7 +2273,8 @@
      9
     ],
     "text": {
-     "en": "Flamboyant drunkard"
+     "en": "Flamboyant drunkard",
+     "ru": "Шумный пьяница"
     }
    },
    {
@@ -2073,7 +2283,8 @@
      10
     ],
     "text": {
-     "en": "Extremely polite"
+     "en": "Extremely polite",
+     "ru": "Крайне вежлив"
     }
    },
    {
@@ -2082,7 +2293,8 @@
      11
     ],
     "text": {
-     "en": "Unreservedly honest"
+     "en": "Unreservedly honest",
+     "ru": "Честен до неприличия"
     }
    },
    {
@@ -2091,7 +2303,8 @@
      12
     ],
     "text": {
-     "en": "Slow, careful speech"
+     "en": "Slow, careful speech",
+     "ru": "Говорит медленно и осторожно"
     }
    },
    {
@@ -2100,7 +2313,8 @@
      13
     ],
     "text": {
-     "en": "Quick, erratic speech"
+     "en": "Quick, erratic speech",
+     "ru": "Говорит быстро и сбивчиво"
     }
    },
    {
@@ -2109,7 +2323,8 @@
      14
     ],
     "text": {
-     "en": "Secret servant of a cat"
+     "en": "Secret servant of a cat",
+     "ru": "Тайно служит кошке"
     }
    },
    {
@@ -2118,7 +2333,8 @@
      15
     ],
     "text": {
-     "en": "Raised by rats"
+     "en": "Raised by rats",
+     "ru": "Воспитан крысами"
     }
    },
    {
@@ -2127,7 +2343,8 @@
      16
     ],
     "text": {
-     "en": "Outcast from home"
+     "en": "Outcast from home",
+     "ru": "Изгнан из дома"
     }
    },
    {
@@ -2136,7 +2353,8 @@
      17
     ],
     "text": {
-     "en": "Many pet insects"
+     "en": "Many pet insects",
+     "ru": "Держит много насекомых-питомцев"
     }
    },
    {
@@ -2145,7 +2363,8 @@
      18
     ],
     "text": {
-     "en": "Hates being outdoors"
+     "en": "Hates being outdoors",
+     "ru": "Терпеть не может бывать снаружи"
     }
    },
    {
@@ -2154,7 +2373,8 @@
      19
     ],
     "text": {
-     "en": "Local hero"
+     "en": "Local hero",
+     "ru": "Местный герой"
     }
    },
    {
@@ -2163,7 +2383,8 @@
      20
     ],
     "text": {
-     "en": "Very twitchy whiskers"
+     "en": "Very twitchy whiskers",
+     "ru": "Усы всё время подёргиваются"
     }
    }
   ]
@@ -2182,7 +2403,8 @@
      1
     ],
     "text": {
-     "en": "Freedom"
+     "en": "Freedom",
+     "ru": "Свободы"
     }
    },
    {
@@ -2191,7 +2413,8 @@
      2
     ],
     "text": {
-     "en": "Safety"
+     "en": "Safety",
+     "ru": "Безопасности"
     }
    },
    {
@@ -2200,7 +2423,8 @@
      3
     ],
     "text": {
-     "en": "Escape"
+     "en": "Escape",
+     "ru": "Сбежать"
     }
    },
    {
@@ -2209,7 +2433,8 @@
      4
     ],
     "text": {
-     "en": "Excitement"
+     "en": "Excitement",
+     "ru": "Приключений"
     }
    },
    {
@@ -2218,7 +2443,8 @@
      5
     ],
     "text": {
-     "en": "Power"
+     "en": "Power",
+     "ru": "Власти"
     }
    },
    {
@@ -2227,7 +2453,8 @@
      6
     ],
     "text": {
-     "en": "Meaning"
+     "en": "Meaning",
+     "ru": "Смысла"
     }
    },
    {
@@ -2236,7 +2463,8 @@
      7
     ],
     "text": {
-     "en": "Health"
+     "en": "Health",
+     "ru": "Здоровья"
     }
    },
    {
@@ -2245,7 +2473,8 @@
      8
     ],
     "text": {
-     "en": "Wealth"
+     "en": "Wealth",
+     "ru": "Богатства"
     }
    },
    {
@@ -2254,7 +2483,8 @@
      9
     ],
     "text": {
-     "en": "Protection"
+     "en": "Protection",
+     "ru": "Защиты"
     }
    },
    {
@@ -2263,7 +2493,8 @@
      10
     ],
     "text": {
-     "en": "Love"
+     "en": "Love",
+     "ru": "Любви"
     }
    },
    {
@@ -2272,7 +2503,8 @@
      11
     ],
     "text": {
-     "en": "To protect"
+     "en": "To protect",
+     "ru": "Защищать"
     }
    },
    {
@@ -2281,7 +2513,8 @@
      12
     ],
     "text": {
-     "en": "Food"
+     "en": "Food",
+     "ru": "Еды"
     }
    },
    {
@@ -2290,7 +2523,8 @@
      13
     ],
     "text": {
-     "en": "Friendship"
+     "en": "Friendship",
+     "ru": "Дружбы"
     }
    },
    {
@@ -2299,7 +2533,8 @@
      14
     ],
     "text": {
-     "en": "Rest"
+     "en": "Rest",
+     "ru": "Отдыха"
     }
    },
    {
@@ -2308,7 +2543,8 @@
      15
     ],
     "text": {
-     "en": "Knowledge"
+     "en": "Knowledge",
+     "ru": "Знаний"
     }
    },
    {
@@ -2317,7 +2553,8 @@
      16
     ],
     "text": {
-     "en": "Savagery"
+     "en": "Savagery",
+     "ru": "Жестокости"
     }
    },
    {
@@ -2326,7 +2563,8 @@
      17
     ],
     "text": {
-     "en": "Beauty"
+     "en": "Beauty",
+     "ru": "Красоты"
     }
    },
    {
@@ -2335,7 +2573,8 @@
      18
     ],
     "text": {
-     "en": "Revenge"
+     "en": "Revenge",
+     "ru": "Мести"
     }
    },
    {
@@ -2344,7 +2583,8 @@
      19
     ],
     "text": {
-     "en": "To serve"
+     "en": "To serve",
+     "ru": "Служить"
     }
    },
    {
@@ -2353,7 +2593,8 @@
      20
     ],
     "text": {
-     "en": "Fun"
+     "en": "Fun",
+     "ru": "Веселья"
     }
    }
   ]
@@ -2372,7 +2613,8 @@
      1
     ],
     "text": {
-     "en": "Parent"
+     "en": "Parent",
+     "ru": "Родитель"
     }
    },
    {
@@ -2381,7 +2623,8 @@
      2
     ],
     "text": {
-     "en": "Sibling"
+     "en": "Sibling",
+     "ru": "Брат или сестра"
     }
    },
    {
@@ -2390,7 +2633,8 @@
      3
     ],
     "text": {
-     "en": "Cousin"
+     "en": "Cousin",
+     "ru": "Кузен"
     }
    },
    {
@@ -2399,7 +2643,8 @@
      4
     ],
     "text": {
-     "en": "Second cousin"
+     "en": "Second cousin",
+     "ru": "Троюродный родственник"
     }
    },
    {
@@ -2408,7 +2653,8 @@
      5
     ],
     "text": {
-     "en": "Grandparent"
+     "en": "Grandparent",
+     "ru": "Бабушка или дедушка"
     }
    },
    {
@@ -2417,7 +2663,8 @@
      6
     ],
     "text": {
-     "en": "Related, but don’t know it"
+     "en": "Related, but don’t know it",
+     "ru": "Родственники, но не знают об этом"
     }
    },
    {
@@ -2426,7 +2673,8 @@
      7
     ],
     "text": {
-     "en": "Married"
+     "en": "Married",
+     "ru": "Супруги"
     }
    },
    {
@@ -2435,7 +2683,8 @@
      8
     ],
     "text": {
-     "en": "Former lovers"
+     "en": "Former lovers",
+     "ru": "Бывшие возлюбленные"
     }
    },
    {
@@ -2444,7 +2693,8 @@
      9
     ],
     "text": {
-     "en": "In love, unrequited"
+     "en": "In love, unrequited",
+     "ru": "Безответная любовь"
     }
    },
    {
@@ -2453,7 +2703,8 @@
      10
     ],
     "text": {
-     "en": "Drinking buddies"
+     "en": "Drinking buddies",
+     "ru": "Собутыльники"
     }
    },
    {
@@ -2462,7 +2713,8 @@
      11
     ],
     "text": {
-     "en": "Debt owed"
+     "en": "Debt owed",
+     "ru": "Один должен другому"
     }
    },
    {
@@ -2471,7 +2723,8 @@
      12
     ],
     "text": {
-     "en": "Long and tumultuous"
+     "en": "Long and tumultuous",
+     "ru": "Долгие и бурные отношения"
     }
    },
    {
@@ -2480,7 +2733,8 @@
      13
     ],
     "text": {
-     "en": "Sworn enemies"
+     "en": "Sworn enemies",
+     "ru": "Заклятые враги"
     }
    },
    {
@@ -2489,7 +2743,8 @@
      14
     ],
     "text": {
-     "en": "Guild brothers"
+     "en": "Guild brothers",
+     "ru": "Братья по гильдии"
     }
    },
    {
@@ -2498,7 +2753,8 @@
      15
     ],
     "text": {
-     "en": "Childhood friends"
+     "en": "Childhood friends",
+     "ru": "Друзья детства"
     }
    },
    {
@@ -2507,7 +2763,8 @@
      16
     ],
     "text": {
-     "en": "One stole from the other"
+     "en": "One stole from the other",
+     "ru": "Один обокрал другого"
     }
    },
    {
@@ -2516,7 +2773,8 @@
      17
     ],
     "text": {
-     "en": "Worked together"
+     "en": "Worked together",
+     "ru": "Работали вместе"
     }
    },
    {
@@ -2525,7 +2783,8 @@
      18
     ],
     "text": {
-     "en": "Grew up together"
+     "en": "Grew up together",
+     "ru": "Выросли вместе"
     }
    },
    {
@@ -2534,7 +2793,8 @@
      19
     ],
     "text": {
-     "en": "Serve the same lord"
+     "en": "Serve the same lord",
+     "ru": "Служат одному господину"
     }
    },
    {
@@ -2543,7 +2803,8 @@
      20
     ],
     "text": {
-     "en": "Never met before"
+     "en": "Never met before",
+     "ru": "Никогда не встречались"
     }
    }
   ]
@@ -2562,7 +2823,8 @@
      2
     ],
     "text": {
-     "en": "Fireball"
+     "en": "Fireball",
+     "ru": "Огненный шар"
     },
     "item": "spell-fireball"
    },
@@ -2572,7 +2834,8 @@
      3
     ],
     "text": {
-     "en": "Heal"
+     "en": "Heal",
+     "ru": "Исцеление"
     },
     "item": "spell-heal"
    },
@@ -2582,7 +2845,8 @@
      4
     ],
     "text": {
-     "en": "Magic Missile"
+     "en": "Magic Missile",
+     "ru": "Волшебная стрела"
     },
     "item": "spell-magic-missile"
    },
@@ -2592,7 +2856,8 @@
      5
     ],
     "text": {
-     "en": "Fear"
+     "en": "Fear",
+     "ru": "Страх"
     },
     "item": "spell-fear"
    },
@@ -2602,7 +2867,8 @@
      6
     ],
     "text": {
-     "en": "Darkness"
+     "en": "Darkness",
+     "ru": "Тьма"
     },
     "item": "spell-darkness"
    },
@@ -2612,7 +2878,8 @@
      7
     ],
     "text": {
-     "en": "Restore"
+     "en": "Restore",
+     "ru": "Восстановление"
     },
     "item": "spell-restore"
    },
@@ -2622,7 +2889,8 @@
      8
     ],
     "text": {
-     "en": "Be Understood"
+     "en": "Be Understood",
+     "ru": "Понимание"
     },
     "item": "spell-be-understood"
    },
@@ -2632,7 +2900,8 @@
      9
     ],
     "text": {
-     "en": "Ghost Beetle"
+     "en": "Ghost Beetle",
+     "ru": "Призрачный жук"
     },
     "item": "spell-ghost-beetle"
    },
@@ -2642,7 +2911,8 @@
      10
     ],
     "text": {
-     "en": "Light"
+     "en": "Light",
+     "ru": "Свет"
     },
     "item": "spell-light"
    },
@@ -2652,7 +2922,8 @@
      11
     ],
     "text": {
-     "en": "Invisible Ring"
+     "en": "Invisible Ring",
+     "ru": "Невидимое кольцо"
     },
     "item": "spell-invisible-ring"
    },
@@ -2662,7 +2933,8 @@
      12
     ],
     "text": {
-     "en": "Knock"
+     "en": "Knock",
+     "ru": "Отпирание"
     },
     "item": "spell-knock"
    },
@@ -2672,7 +2944,8 @@
      13
     ],
     "text": {
-     "en": "Grease"
+     "en": "Grease",
+     "ru": "Жир"
     },
     "item": "spell-grease"
    },
@@ -2682,7 +2955,8 @@
      14
     ],
     "text": {
-     "en": "Grow"
+     "en": "Grow",
+     "ru": "Рост"
     },
     "item": "spell-grow"
    },
@@ -2692,7 +2966,8 @@
      15
     ],
     "text": {
-     "en": "Invisibility"
+     "en": "Invisibility",
+     "ru": "Невидимость"
     },
     "item": "spell-invisibility"
    },
@@ -2702,7 +2977,8 @@
      16
     ],
     "text": {
-     "en": "Catnip"
+     "en": "Catnip",
+     "ru": "Кошачья мята"
     },
     "item": "spell-catnip"
    }
