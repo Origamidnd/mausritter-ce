@@ -29,7 +29,7 @@
   "documentTypes": {
     "Actor": {
       "character": {
-        "htmlFields": ["notes"]
+        "htmlFields": ["biography", "notes"]
       },
       "hireling": {
         "htmlFields": ["notes"]
@@ -58,7 +58,7 @@
         "htmlFields": ["description"]
       },
       "spell": {
-        "htmlFields": ["description"]
+        "htmlFields": ["description", "recharge"]
       }
     }
   },

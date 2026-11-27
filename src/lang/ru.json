@@ -1,5 +1,249 @@
 {
+  "TYPES": {
+    "Actor": {
+      "character": "Мышь",
+      "hireling": "Подёнщик",
+      "creature": "Существо",
+      "storage": "Хранилище"
+    },
+    "Item": {
+      "item": "Предмет",
+      "weapon": "Оружие",
+      "armor": "Броня",
+      "storage": "Контейнер",
+      "condition": "Состояние",
+      "spell": "Заклинание"
+    }
+  },
   "MAUSRITTER": {
-    "Title": "Mausritter"
+    "Title": "Mausritter",
+    "Stat": {
+      "str": {
+        "long": "Сила",
+        "abbr": "сил"
+      },
+      "dex": {
+        "long": "Ловкость",
+        "abbr": "лов"
+      },
+      "wil": {
+        "long": "Воля",
+        "abbr": "вол"
+      }
+    },
+    "WeaponCategory": {
+      "improvised": "Импровизированное",
+      "light": "Лёгкое",
+      "medium": "Среднее",
+      "heavy": "Тяжёлое",
+      "lightRanged": "Лёгкое дальнее",
+      "heavyRanged": "Тяжёлое дальнее"
+    },
+    "ArmorCategory": {
+      "light": "Лёгкая",
+      "heavy": "Тяжёлая"
+    },
+    "Actor": {
+      "Base": {
+        "FIELDS": {
+          "hp": {
+            "label": "Общая защита",
+            "value": {
+              "label": "ОЗ"
+            },
+            "max": {
+              "label": "Макс. ОЗ"
+            }
+          },
+          "stats": {
+            "label": "Характеристики",
+            "str": {
+              "label": "Сила"
+            },
+            "dex": {
+              "label": "Ловкость"
+            },
+            "wil": {
+              "label": "Воля"
+            }
+          },
+          "notes": {
+            "label": "Заметки"
+          }
+        }
+      },
+      "Character": {
+        "FIELDS": {
+          "level": {
+            "label": "Уровень"
+          },
+          "xp": {
+            "label": "Пункты опыта"
+          },
+          "pips": {
+            "label": "Зёрнышки"
+          },
+          "details": {
+            "label": "Описание",
+            "background": {
+              "label": "Происхождение"
+            },
+            "birthsign": {
+              "label": "Знак рождения"
+            },
+            "coat": {
+              "label": "Окрас"
+            },
+            "look": {
+              "label": "Физическая особенность"
+            }
+          },
+          "biography": {
+            "label": "Биография"
+          }
+        }
+      },
+      "Hireling": {
+        "FIELDS": {
+          "level": {
+            "label": "Уровень"
+          },
+          "xp": {
+            "label": "Пункты опыта"
+          },
+          "wage": {
+            "label": "Плата в день"
+          },
+          "disposition": {
+            "label": "Склонности"
+          }
+        }
+      },
+      "Creature": {
+        "FIELDS": {
+          "armor": {
+            "label": "Броня"
+          },
+          "wants": {
+            "label": "Желание"
+          }
+        }
+      },
+      "Storage": {
+        "FIELDS": {
+          "kind": {
+            "label": "Вид"
+          },
+          "size": {
+            "label": "Размер",
+            "width": {
+              "label": "Ширина"
+            },
+            "height": {
+              "label": "Высота"
+            }
+          }
+        }
+      }
+    },
+    "Item": {
+      "Base": {
+        "FIELDS": {
+          "description": {
+            "label": "Описание"
+          },
+          "size": {
+            "label": "Размер",
+            "width": {
+              "label": "Ширина"
+            },
+            "height": {
+              "label": "Высота"
+            }
+          },
+          "color": {
+            "label": "Цвет карточки"
+          }
+        }
+      },
+      "Gear": {
+        "FIELDS": {
+          "usage": {
+            "label": "Износ",
+            "value": {
+              "label": "Отмечено"
+            },
+            "max": {
+              "label": "Точки применения"
+            }
+          },
+          "cost": {
+            "label": "Цена"
+          },
+          "tag": {
+            "label": "Метка"
+          }
+        }
+      },
+      "Thing": {
+        "FIELDS": {}
+      },
+      "Weapon": {
+        "FIELDS": {
+          "category": {
+            "label": "Вид оружия"
+          },
+          "damage": {
+            "label": "Урон",
+            "one": {
+              "label": "Одна лапа"
+            },
+            "two": {
+              "label": "Обе лапы"
+            }
+          },
+          "twoPaws": {
+            "label": "В обеих лапах"
+          }
+        }
+      },
+      "Armor": {
+        "FIELDS": {
+          "category": {
+            "label": "Вид брони"
+          },
+          "armor": {
+            "label": "Броня"
+          }
+        }
+      },
+      "Container": {
+        "FIELDS": {
+          "contents": {
+            "label": "Содержимое",
+            "value": {
+              "label": "Внутри"
+            },
+            "max": {
+              "label": "Вместимость"
+            }
+          }
+        }
+      },
+      "Condition": {
+        "FIELDS": {
+          "clear": {
+            "label": "Способ избавиться"
+          }
+        }
+      },
+      "Spell": {
+        "FIELDS": {
+          "recharge": {
+            "label": "Перезарядка"
+          }
+        }
+      }
+    }
   }
 }

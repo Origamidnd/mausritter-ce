@@ -1,5 +1,249 @@
 {
+  "TYPES": {
+    "Actor": {
+      "character": "Mouse",
+      "hireling": "Hireling",
+      "creature": "Creature",
+      "storage": "Storage"
+    },
+    "Item": {
+      "item": "Item",
+      "weapon": "Weapon",
+      "armor": "Armour",
+      "storage": "Container",
+      "condition": "Condition",
+      "spell": "Spell"
+    }
+  },
   "MAUSRITTER": {
-    "Title": "Mausritter"
+    "Title": "Mausritter",
+    "Stat": {
+      "str": {
+        "long": "Strength",
+        "abbr": "STR"
+      },
+      "dex": {
+        "long": "Dexterity",
+        "abbr": "DEX"
+      },
+      "wil": {
+        "long": "Will",
+        "abbr": "WIL"
+      }
+    },
+    "WeaponCategory": {
+      "improvised": "Improvised",
+      "light": "Light",
+      "medium": "Medium",
+      "heavy": "Heavy",
+      "lightRanged": "Light ranged",
+      "heavyRanged": "Heavy ranged"
+    },
+    "ArmorCategory": {
+      "light": "Light",
+      "heavy": "Heavy"
+    },
+    "Actor": {
+      "Base": {
+        "FIELDS": {
+          "hp": {
+            "label": "Hit Protection",
+            "value": {
+              "label": "HP"
+            },
+            "max": {
+              "label": "Max HP"
+            }
+          },
+          "stats": {
+            "label": "Attributes",
+            "str": {
+              "label": "Strength"
+            },
+            "dex": {
+              "label": "Dexterity"
+            },
+            "wil": {
+              "label": "Will"
+            }
+          },
+          "notes": {
+            "label": "Notes"
+          }
+        }
+      },
+      "Character": {
+        "FIELDS": {
+          "level": {
+            "label": "Level"
+          },
+          "xp": {
+            "label": "Experience points"
+          },
+          "pips": {
+            "label": "Pips"
+          },
+          "details": {
+            "label": "Details",
+            "background": {
+              "label": "Background"
+            },
+            "birthsign": {
+              "label": "Birthsign"
+            },
+            "coat": {
+              "label": "Coat"
+            },
+            "look": {
+              "label": "Physical detail"
+            }
+          },
+          "biography": {
+            "label": "Biography"
+          }
+        }
+      },
+      "Hireling": {
+        "FIELDS": {
+          "level": {
+            "label": "Level"
+          },
+          "xp": {
+            "label": "Experience points"
+          },
+          "wage": {
+            "label": "Wage per day"
+          },
+          "disposition": {
+            "label": "Disposition"
+          }
+        }
+      },
+      "Creature": {
+        "FIELDS": {
+          "armor": {
+            "label": "Armour"
+          },
+          "wants": {
+            "label": "Wants"
+          }
+        }
+      },
+      "Storage": {
+        "FIELDS": {
+          "kind": {
+            "label": "Type"
+          },
+          "size": {
+            "label": "Size",
+            "width": {
+              "label": "Width"
+            },
+            "height": {
+              "label": "Height"
+            }
+          }
+        }
+      }
+    },
+    "Item": {
+      "Base": {
+        "FIELDS": {
+          "description": {
+            "label": "Description"
+          },
+          "size": {
+            "label": "Size",
+            "width": {
+              "label": "Width"
+            },
+            "height": {
+              "label": "Height"
+            }
+          },
+          "color": {
+            "label": "Card colour"
+          }
+        }
+      },
+      "Gear": {
+        "FIELDS": {
+          "usage": {
+            "label": "Usage",
+            "value": {
+              "label": "Marked"
+            },
+            "max": {
+              "label": "Usage dots"
+            }
+          },
+          "cost": {
+            "label": "Cost"
+          },
+          "tag": {
+            "label": "Tag"
+          }
+        }
+      },
+      "Thing": {
+        "FIELDS": {}
+      },
+      "Weapon": {
+        "FIELDS": {
+          "category": {
+            "label": "Weapon type"
+          },
+          "damage": {
+            "label": "Damage",
+            "one": {
+              "label": "One paw"
+            },
+            "two": {
+              "label": "Both paws"
+            }
+          },
+          "twoPaws": {
+            "label": "Held in both paws"
+          }
+        }
+      },
+      "Armor": {
+        "FIELDS": {
+          "category": {
+            "label": "Armour type"
+          },
+          "armor": {
+            "label": "Armour"
+          }
+        }
+      },
+      "Container": {
+        "FIELDS": {
+          "contents": {
+            "label": "Contents",
+            "value": {
+              "label": "Stored"
+            },
+            "max": {
+              "label": "Capacity"
+            }
+          }
+        }
+      },
+      "Condition": {
+        "FIELDS": {
+          "clear": {
+            "label": "Clear"
+          }
+        }
+      },
+      "Spell": {
+        "FIELDS": {
+          "recharge": {
+            "label": "Recharge"
+          }
+        }
+      }
+    }
   }
 }
