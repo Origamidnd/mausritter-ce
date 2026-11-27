@@ -2,8 +2,6 @@ import { ARMOR_CATEGORIES, WEAPON_CATEGORIES } from "../rules.mjs";
 import * as migrations from "../migrations.mjs";
 import { integer, resource, text } from "./fields.mjs";
 
-const WORN_AREAS = ["paw", "body"];
-
 const { BooleanField, HTMLField, SchemaField, StringField } = foundry.data.fields;
 
 class ItemData extends foundry.abstract.TypeDataModel {
@@ -45,7 +43,7 @@ class GearData extends ItemData {
   }
 
   get worn() {
-    return WORN_AREAS.includes(this.position.area);
+    return this.position.area === "carried";
   }
 
   get depleted() {

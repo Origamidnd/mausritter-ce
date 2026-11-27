@@ -3,6 +3,9 @@
     {{#each areas}}
       <div class="pocket {{key}}">
         <span class="pocket-tag">{{label}}{{#if note}} <small>· {{note}}</small>{{/if}}</span>
+        {{#if (eq key "carried")}}
+          <div class="column-labels"><span>{{localize "MAUSRITTER.Area.carried.paws"}}</span><span>{{localize "MAUSRITTER.Area.carried.body"}}</span></div>
+        {{/if}}
         <div class="area-grid" data-area="{{key}}" data-cols="{{cols}}" data-rows="{{rows}}"
           style="--cols: {{cols}}; --rows: {{rows}};">
           {{#each slots}}<div class="slot" style="grid-column: {{col}}; grid-row: {{row}};"></div>{{/each}}

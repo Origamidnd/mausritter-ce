@@ -1,0 +1,1752 @@
+[
+ {
+  "key": "improvised",
+  "type": "weapon",
+  "name": {
+   "en": "Improvised weapon",
+   "ru": "Импровизированное оружие"
+  },
+  "system": {
+   "cost": 1,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "improvised",
+   "damage": {
+    "one": "d6",
+    "two": "d6"
+   }
+  },
+  "tag": {
+   "en": "Always mark usage after a fight",
+   "ru": "Всегда отмечай применение после боя"
+  }
+ },
+ {
+  "key": "dagger",
+  "type": "weapon",
+  "name": {
+   "en": "Dagger",
+   "ru": "Кинжал"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "light",
+   "damage": {
+    "one": "d6",
+    "two": ""
+   }
+  }
+ },
+ {
+  "key": "needle",
+  "type": "weapon",
+  "name": {
+   "en": "Needle",
+   "ru": "Игла"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "light",
+   "damage": {
+    "one": "d6",
+    "two": ""
+   }
+  }
+ },
+ {
+  "key": "sword",
+  "type": "weapon",
+  "name": {
+   "en": "Sword",
+   "ru": "Меч"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "medium",
+   "damage": {
+    "one": "d6",
+    "two": "d8"
+   }
+  }
+ },
+ {
+  "key": "axe",
+  "type": "weapon",
+  "name": {
+   "en": "Axe",
+   "ru": "Топор"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "medium",
+   "damage": {
+    "one": "d6",
+    "two": "d8"
+   }
+  }
+ },
+ {
+  "key": "hammer",
+  "type": "weapon",
+  "name": {
+   "en": "Hammer",
+   "ru": "Молот"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "medium",
+   "damage": {
+    "one": "d6",
+    "two": "d8"
+   }
+  }
+ },
+ {
+  "key": "pickaxe",
+  "type": "weapon",
+  "name": {
+   "en": "Pickaxe",
+   "ru": "Кирка"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "medium",
+   "damage": {
+    "one": "d6",
+    "two": "d8"
+   }
+  }
+ },
+ {
+  "key": "spear",
+  "type": "weapon",
+  "name": {
+   "en": "Spear",
+   "ru": "Копьё"
+  },
+  "system": {
+   "cost": 40,
+   "size": {
+    "width": 1,
+    "height": 2
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "heavy",
+   "damage": {
+    "one": "",
+    "two": "d10"
+   }
+  }
+ },
+ {
+  "key": "trashhook",
+  "type": "weapon",
+  "name": {
+   "en": "Trashhook",
+   "ru": "Мусорный крюк"
+  },
+  "system": {
+   "cost": 40,
+   "size": {
+    "width": 1,
+    "height": 2
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "heavy",
+   "damage": {
+    "one": "",
+    "two": "d10"
+   }
+  }
+ },
+ {
+  "key": "sling",
+  "type": "weapon",
+  "name": {
+   "en": "Sling",
+   "ru": "Праща"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "lightRanged",
+   "damage": {
+    "one": "d6",
+    "two": ""
+   }
+  }
+ },
+ {
+  "key": "bow",
+  "type": "weapon",
+  "name": {
+   "en": "Bow",
+   "ru": "Лук"
+  },
+  "system": {
+   "cost": 40,
+   "size": {
+    "width": 1,
+    "height": 2
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "heavyRanged",
+   "damage": {
+    "one": "",
+    "two": "d8"
+   }
+  }
+ },
+ {
+  "key": "stones",
+  "type": "item",
+  "name": {
+   "en": "Stones, pouch",
+   "ru": "Камни, мешочек"
+  },
+  "system": {
+   "cost": 1,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "tag": {
+   "en": "Ammunition, body slot",
+   "ru": "Амуниция, ячейка тела"
+  }
+ },
+ {
+  "key": "arrows",
+  "type": "item",
+  "name": {
+   "en": "Arrows, quiver",
+   "ru": "Стрелы, колчан"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "tag": {
+   "en": "Ammunition, body slot",
+   "ru": "Амуниция, ячейка тела"
+  }
+ },
+ {
+  "key": "light-armour",
+  "type": "armor",
+  "name": {
+   "en": "Light armour",
+   "ru": "Лёгкая броня"
+  },
+  "system": {
+   "cost": 150,
+   "size": {
+    "width": 2,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "light",
+   "armor": 1
+  }
+ },
+ {
+  "key": "shield-jerkin",
+  "type": "armor",
+  "name": {
+   "en": "Shield & jerkin",
+   "ru": "Щит и куртка"
+  },
+  "system": {
+   "cost": 150,
+   "size": {
+    "width": 2,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "light",
+   "armor": 1
+  }
+ },
+ {
+  "key": "heavy-armour",
+  "type": "armor",
+  "name": {
+   "en": "Heavy armour",
+   "ru": "Тяжёлая броня"
+  },
+  "system": {
+   "cost": 500,
+   "size": {
+    "width": 1,
+    "height": 2
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "heavy",
+   "armor": 1
+  }
+ },
+ {
+  "key": "lead-coat",
+  "type": "armor",
+  "name": {
+   "en": "Lead coat",
+   "ru": "Свинцовый плащ"
+  },
+  "system": {
+   "cost": 500,
+   "size": {
+    "width": 1,
+    "height": 2
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   },
+   "category": "heavy",
+   "armor": 1
+  }
+ },
+ {
+  "key": "torches",
+  "type": "item",
+  "name": {
+   "en": "Torches",
+   "ru": "Связка факелов"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "tag": {
+   "en": "Mark usage every 6 Turns",
+   "ru": "Отмечай применение каждые 6 ходов"
+  }
+ },
+ {
+  "key": "lantern",
+  "type": "item",
+  "name": {
+   "en": "Lantern",
+   "ru": "Лампа"
+  },
+  "system": {
+   "cost": 50,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "tag": {
+   "en": "Refill with oil",
+   "ru": "Заправляется маслом"
+  }
+ },
+ {
+  "key": "electric-lantern",
+  "type": "item",
+  "name": {
+   "en": "Electric lantern",
+   "ru": "Электрический фонарь"
+  },
+  "system": {
+   "cost": 200,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 6
+   }
+  },
+  "tag": {
+   "en": "Recharge with batteries",
+   "ru": "Нужны батарейки"
+  }
+ },
+ {
+  "key": "rations",
+  "type": "item",
+  "name": {
+   "en": "Rations",
+   "ru": "Пайки"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "dried-mushroom",
+  "type": "item",
+  "name": {
+   "en": "Dried mushroom",
+   "ru": "Сушёный гриб"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  },
+  "tag": {
+   "en": "As rations",
+   "ru": "Как пайки"
+  }
+ },
+ {
+  "key": "pip-purse",
+  "type": "storage",
+  "name": {
+   "en": "Pip purse",
+   "ru": "Кошелёк для зёрнышек"
+  },
+  "system": {
+   "cost": 0,
+   "usage": {
+    "value": 0,
+    "max": 0
+   },
+   "contents": {
+    "value": 0,
+    "max": 250
+   }
+  }
+ },
+ {
+  "key": "cookpots",
+  "type": "item",
+  "name": {
+   "en": "Cookpots",
+   "ru": "Котелки"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "bottle-of-milk",
+  "type": "item",
+  "name": {
+   "en": "Bottle of milk",
+   "ru": "Бутылка молока"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "incense-stick",
+  "type": "item",
+  "name": {
+   "en": "Incense stick",
+   "ru": "Ароматная палочка"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "shears",
+  "type": "item",
+  "name": {
+   "en": "Shears",
+   "ru": "Ножницы"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "flask-of-coffee",
+  "type": "item",
+  "name": {
+   "en": "Flask of coffee",
+   "ru": "Фляга кофе"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "holy-symbol",
+  "type": "item",
+  "name": {
+   "en": "Holy symbol",
+   "ru": "Священный символ"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "pole",
+  "type": "item",
+  "name": {
+   "en": "Wooden pole, 6\"",
+   "ru": "Деревянный шест, 6 дюймов"
+  },
+  "system": {
+   "cost": 1,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "barrel-of-ale",
+  "type": "item",
+  "name": {
+   "en": "Small barrel of ale",
+   "ru": "Бочонок эля"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "net",
+  "type": "item",
+  "name": {
+   "en": "Net",
+   "ru": "Сеть"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "metal-file",
+  "type": "item",
+  "name": {
+   "en": "Metal file",
+   "ru": "Напильник"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "wire",
+  "type": "item",
+  "name": {
+   "en": "Wire, spool",
+   "ru": "Проволока, моток"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "twine",
+  "type": "item",
+  "name": {
+   "en": "Twine, roll",
+   "ru": "Бечёвка, моток"
+  },
+  "system": {
+   "cost": 40,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "bat-teeth",
+  "type": "item",
+  "name": {
+   "en": "Bag of bat teeth",
+   "ru": "Мешочек зубов летучей мыши"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "mirror",
+  "type": "item",
+  "name": {
+   "en": "Mirror",
+   "ru": "Зеркало"
+  },
+  "system": {
+   "cost": 200,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "fishhook",
+  "type": "item",
+  "name": {
+   "en": "Fishhook",
+   "ru": "Рыболовный крючок"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "thread",
+  "type": "item",
+  "name": {
+   "en": "Thread, spool",
+   "ru": "Нитки, катушка"
+  },
+  "system": {
+   "cost": 20,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "iou",
+  "type": "item",
+  "name": {
+   "en": "20p IOU from a noblemouse",
+   "ru": "Долговая расписка на 20 з. от дворянина-мыши"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "wooden-spikes",
+  "type": "item",
+  "name": {
+   "en": "Wooden spikes",
+   "ru": "Деревянные колышки"
+  },
+  "system": {
+   "cost": 1,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "soap",
+  "type": "item",
+  "name": {
+   "en": "Soap",
+   "ru": "Мыло"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "goggles",
+  "type": "item",
+  "name": {
+   "en": "Goggles",
+   "ru": "Очки-консервы"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "chain",
+  "type": "item",
+  "name": {
+   "en": "Chain, 6\"",
+   "ru": "Цепь, 6 дюймов"
+  },
+  "system": {
+   "cost": 40,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spore-mask",
+  "type": "item",
+  "name": {
+   "en": "Spore mask",
+   "ru": "Маска от спор"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "shovel",
+  "type": "item",
+  "name": {
+   "en": "Shovel",
+   "ru": "Лопата"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "quill-ink",
+  "type": "item",
+  "name": {
+   "en": "Quill & ink",
+   "ru": "Перо и чернила"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "compass",
+  "type": "item",
+  "name": {
+   "en": "Compass",
+   "ru": "Компас"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "cheese",
+  "type": "item",
+  "name": {
+   "en": "Block of cheese",
+   "ru": "Кусок сыра"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "glue",
+  "type": "item",
+  "name": {
+   "en": "Glue",
+   "ru": "Клей"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "tent",
+  "type": "item",
+  "name": {
+   "en": "Tent",
+   "ru": "Палатка"
+  },
+  "system": {
+   "cost": 80,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "treasure-map",
+  "type": "item",
+  "name": {
+   "en": "Treasure map, dubious",
+   "ru": "Карта сокровищ, сомнительная"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "whistle",
+  "type": "item",
+  "name": {
+   "en": "Whistle",
+   "ru": "Свисток"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "bedroll",
+  "type": "item",
+  "name": {
+   "en": "Bedroll",
+   "ru": "Спальник"
+  },
+  "system": {
+   "cost": 10,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "documents",
+  "type": "item",
+  "name": {
+   "en": "Documents, sealed",
+   "ru": "Документы, запечатанные"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "musical-instrument",
+  "type": "item",
+  "name": {
+   "en": "Musical instrument",
+   "ru": "Музыкальный инструмент"
+  },
+  "system": {
+   "cost": 200,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "disguise-kit",
+  "type": "item",
+  "name": {
+   "en": "Disguise kit",
+   "ru": "Набор для маскировки"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "loaded-dice",
+  "type": "item",
+  "name": {
+   "en": "Set of loaded dice",
+   "ru": "Набор шулерских костей"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "bucket",
+  "type": "item",
+  "name": {
+   "en": "Bucket",
+   "ru": "Ведро"
+  },
+  "system": {
+   "cost": 5,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "honey",
+  "type": "item",
+  "name": {
+   "en": "Jar of honey",
+   "ru": "Горшочек мёда"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "obscure-book",
+  "type": "item",
+  "name": {
+   "en": "Scrap of obscure book",
+   "ru": "Обрывок таинственной книги"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "felt-hat",
+  "type": "item",
+  "name": {
+   "en": "Felt hat",
+   "ru": "Фетровая шляпа"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "perfume",
+  "type": "item",
+  "name": {
+   "en": "Perfume",
+   "ru": "Духи"
+  },
+  "system": {
+   "cost": 50,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "loyal-beetle",
+  "type": "item",
+  "name": {
+   "en": "Hireling: loyal beetle",
+   "ru": "Подёнщик: верный жук"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 0
+   }
+  }
+ },
+ {
+  "key": "drunken-torchbearer",
+  "type": "item",
+  "name": {
+   "en": "Hireling: drunken torchbearer",
+   "ru": "Подёнщик: пьяный факелоносец"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 0
+   }
+  }
+ },
+ {
+  "key": "pack-rat",
+  "type": "item",
+  "name": {
+   "en": "Hireling: pack rat",
+   "ru": "Подёнщик: вьючная крыса"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 0
+   }
+  }
+ },
+ {
+  "key": "spell-fireball",
+  "type": "spell",
+  "name": {
+   "en": "Fireball",
+   "ru": "Огненный шар"
+  },
+  "description": {
+   "en": "<p>Shoot a fireball up to 24\". Deal [SUM] + [DICE] damage to all creatures within 6\".</p>",
+   "ru": "<p>Выпусти огненный шар на расстояние до 24\". Он наносит [сум] + [мощь] урона всем существам в радиусе 6\".</p>"
+  },
+  "recharge": {
+   "en": "<p>Burn in the heart of a raging fire for three days and nights.</p>",
+   "ru": "<p>Три дня и три ночи пролежать в сердце бушующего пламени.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-heal",
+  "type": "spell",
+  "name": {
+   "en": "Heal",
+   "ru": "Исцеление"
+  },
+  "description": {
+   "en": "<p>Heal [SUM] STR damage and remove the Injured Condition from a creature.</p>",
+   "ru": "<p>Исцели [сум] урона силе и сними с существа состояние «Ранен».</p>"
+  },
+  "recharge": {
+   "en": "<p>Cut self for d6 STR damage, sprinkle the spell with the blood.</p>",
+   "ru": "<p>Нанеси себе d6 урона силе и окропи заклинание своей кровью.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-magic-missile",
+  "type": "spell",
+  "name": {
+   "en": "Magic Missile",
+   "ru": "Волшебная стрела"
+  },
+  "description": {
+   "en": "<p>Deal [SUM] + [DICE] damage to a creature within sight.</p>",
+   "ru": "<p>Нанеси [сум] + [мощь] урона существу в пределах видимости.</p>"
+  },
+  "recharge": {
+   "en": "<p>Drop from a height of at least 30ft. Touch the spell within one Turn.</p>",
+   "ru": "<p>Упасть с высоты не меньше 30 футов. Коснись заклинания в течение хода.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-fear",
+  "type": "spell",
+  "name": {
+   "en": "Fear",
+   "ru": "Страх"
+  },
+  "description": {
+   "en": "<p>Give the Frightened Condition to [DICE] creatures.</p>",
+   "ru": "<p>[мощь] существ получают состояние «Испуган».</p>"
+  },
+  "recharge": {
+   "en": "<p>Receive the Frightened Condition from a hostile creature while carrying the spell.</p>",
+   "ru": "<p>Получи состояние «Испуган» от враждебного существа, держа заклинание при себе.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-darkness",
+  "type": "spell",
+  "name": {
+   "en": "Darkness",
+   "ru": "Тьма"
+  },
+  "description": {
+   "en": "<p>Create a [SUM] x 2\" diameter sphere of pure darkness for [DICE] Turns.</p>",
+   "ru": "<p>Создай сферу непроглядной тьмы диаметром [сум] × 2\" на [мощь] ходов.</p>"
+  },
+  "recharge": {
+   "en": "<p>Leave uncovered in a lightless place for three days.</p>",
+   "ru": "<p>Оставить открытым в месте без единого луча света на три дня.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-restore",
+  "type": "spell",
+  "name": {
+   "en": "Restore",
+   "ru": "Восстановление"
+  },
+  "description": {
+   "en": "<p>Remove Exhausted or Frightened Condition from [DICE] + 1 creatures</p>",
+   "ru": "<p>Сними состояние «Изнурён» или «Испуган» с [мощь] + 1 существ.</p>"
+  },
+  "recharge": {
+   "en": "<p>Bury in a peaceful field or riverbank for three days.</p>",
+   "ru": "<p>Закопать в тихом поле или на берегу реки на три дня.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-be-understood",
+  "type": "spell",
+  "name": {
+   "en": "Be Understood",
+   "ru": "Понимание"
+  },
+  "description": {
+   "en": "<p>Make your meaning clear to [DICE] creatures of another species for [DICE] Turns.</p>",
+   "ru": "<p>Твои слова становятся понятны [мощь] существам другого вида на [мощь] ходов.</p>"
+  },
+  "recharge": {
+   "en": "<p>Give away freely to a creature of another species.</p>",
+   "ru": "<p>Отдать безвозмездно существу другого вида.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-ghost-beetle",
+  "type": "spell",
+  "name": {
+   "en": "Ghost Beetle",
+   "ru": "Призрачный жук"
+  },
+  "description": {
+   "en": "<p>Create an illusory beetle that can carry 6 inventory slots for [DICE] x 6 Turns.</p>",
+   "ru": "<p>Создай призрачного жука, который несёт 6 ячеек снаряжения, на [мощь] × 6 ходов.</p>"
+  },
+  "recharge": {
+   "en": "<p>Bury in a beetle graveyard for three nights.</p>",
+   "ru": "<p>Закопать на кладбище жуков на три ночи.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-light",
+  "type": "spell",
+  "name": {
+   "en": "Light",
+   "ru": "Свет"
+  },
+  "description": {
+   "en": "<p>Force [DICE] creatures to make a WIL save or become stunned. Alternately, create light as bright as a torch for [SUM] turns.</p>",
+   "ru": "<p>Заставь [мощь] существ сделать спасбросок воли, иначе они оглушены. Либо создай свет, яркий как факел, на [сум] ходов.</p>"
+  },
+  "recharge": {
+   "en": "<p>Catch in the first light of a sunrise and the last light of sunset for three days.</p>",
+   "ru": "<p>Ловить первый луч рассвета и последний луч заката три дня подряд.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-invisible-ring",
+  "type": "spell",
+  "name": {
+   "en": "Invisible Ring",
+   "ru": "Невидимое кольцо"
+  },
+  "description": {
+   "en": "<p>Creates [DICE] x 6\" ring of force. It is invisible and immovable. Lasts [DICE] Turns.</p>",
+   "ru": "<p>Создай кольцо силы диаметром [мощь] × 6\". Оно невидимо и неподвижно. Держится [мощь] ходов.</p>"
+  },
+  "recharge": {
+   "en": "<p>Build an iron ring the same size as last cast. Pass the spell though it. Dissolves the ring.</p>",
+   "ru": "<p>Выковать железное кольцо того же размера, что при прошлом чтении, и провести сквозь него заклинание. Кольцо растворится.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-knock",
+  "type": "spell",
+  "name": {
+   "en": "Knock",
+   "ru": "Отпирание"
+  },
+  "description": {
+   "en": "<p>Open a door or container, as if a Save were made with STR score of 10 + [DICE] x 4.</p>",
+   "ru": "<p>Открой дверь или контейнер так, будто сделан спасбросок силы со значением 10 + [мощь] × 4.</p>"
+  },
+  "recharge": {
+   "en": "<p>Put in a locked box, inside a locked box, inside a locked box. Leave for three days.</p>",
+   "ru": "<p>Положить в запертую шкатулку, в запертой шкатулке, в запертой шкатулке. Оставить на три дня.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-grease",
+  "type": "spell",
+  "name": {
+   "en": "Grease",
+   "ru": "Жир"
+  },
+  "description": {
+   "en": "<p>Cover [DICE] x 6\" area in slippery, flammable grease. Creatures in the area must make a DEX save or fall prone.</p>",
+   "ru": "<p>Покрой область [мощь] × 6\" скользким горючим жиром. Существа в ней делают спасбросок ловкости, иначе падают.</p>"
+  },
+  "recharge": {
+   "en": "<p>Rub all over in animal fat. Leave until it putrefies.</p>",
+   "ru": "<p>Натереть животным жиром и оставить, пока он не протухнет.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-grow",
+  "type": "spell",
+  "name": {
+   "en": "Grow",
+   "ru": "Рост"
+  },
+  "description": {
+   "en": "<p>Grow a creature to [DICE] + 1 times its original size for 1 Turn.</p>",
+   "ru": "<p>Увеличь существо в [мощь] + 1 раз на 1 ход.</p>"
+  },
+  "recharge": {
+   "en": "<p>Leave in the highest branches of a tall tree for three days.</p>",
+   "ru": "<p>Оставить в верхних ветвях высокого дерева на три дня.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-invisibility",
+  "type": "spell",
+  "name": {
+   "en": "Invisibility",
+   "ru": "Невидимость"
+  },
+  "description": {
+   "en": "<p>Make creature invisible for [DICE] Turns. Any movement reduces duration by 1 Turn.</p>",
+   "ru": "<p>Сделай существо невидимым на [мощь] ходов. Любое движение сокращает срок на 1 ход.</p>"
+  },
+  "recharge": {
+   "en": "<p>Go a day without opening your eyes once, while holding the spell.</p>",
+   "ru": "<p>Провести день, ни разу не открыв глаз и держа заклинание в лапах.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ },
+ {
+  "key": "spell-catnip",
+  "type": "spell",
+  "name": {
+   "en": "Catnip",
+   "ru": "Кошачья мята"
+  },
+  "description": {
+   "en": "<p>Turn object into an irresistible lure for cats. Lasts [DICE] Turns.</p>",
+   "ru": "<p>Преврати предмет в неотразимую приманку для кошек. Держится [мощь] ходов.</p>"
+  },
+  "recharge": {
+   "en": "<p>Give a cat a gift it truly desires.</p>",
+   "ru": "<p>Подарить кошке то, чего она по-настоящему желает.</p>"
+  },
+  "system": {
+   "cost": 0,
+   "size": {
+    "width": 1,
+    "height": 1
+   },
+   "usage": {
+    "value": 0,
+    "max": 3
+   }
+  }
+ }
+]

@@ -15,6 +15,7 @@ for (const dir of ["module", "templates", "lang", "assets"]) {
   if (existsSync(from)) await cp(from, path.join(out, dir), { recursive: true });
 }
 await cp(path.join(root, "src", "system.json"), path.join(out, "system.json"));
+await cp(path.join(root, "content"), path.join(out, "data"), { recursive: true });
 
 const FONTS = {
   kurale: ["latin-400", "cyrillic-400"],

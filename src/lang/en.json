@@ -307,11 +307,10 @@
       "notes": "Notes"
     },
     "Area": {
-      "paw": {
-        "label": "Paws"
-      },
-      "body": {
-        "label": "Body"
+      "carried": {
+        "label": "Paws & body",
+        "paws": "Paws",
+        "body": "Body"
       },
       "pack": {
         "label": "Pack",
@@ -346,6 +345,16 @@
       "ArmorValue": "{armor} armour",
       "Effect": "Effect",
       "SpellEffect": "Effect"
+    },
+    "Generator": {
+      "Title": "Roll a mouse",
+      "Reroll": "Reroll",
+      "Create": "Create",
+      "Swap": "Swap two attributes",
+      "NoSwap": "Keep as rolled",
+      "Gear": "Gear",
+      "Weapon": "Weapon of your choice",
+      "Extra": "Pick one extra item"
     }
   }
 }

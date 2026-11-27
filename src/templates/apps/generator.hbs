@@ -1,0 +1,46 @@
+<div class="mausritter generator">
+  <label class="name-row">
+    <span>{{localize "Name"}}</span>
+    <input type="text" name="name" value="{{mouse.name}}" />
+  </label>
+
+  <div class="rolled-stats">
+    {{#each stats}}
+      <div><span>{{label}}</span><strong>{{value}}</strong></div>
+    {{/each}}
+    <div><span>{{localize "MAUSRITTER.Sheet.Hp"}}</span><strong>{{mouse.hp}}</strong></div>
+    <div><span>{{localize "MAUSRITTER.Actor.Character.FIELDS.pips.label"}}</span><strong>{{mouse.pips}}</strong></div>
+  </div>
+
+  <label>
+    <span>{{localize "MAUSRITTER.Generator.Swap"}}</span>
+    <select name="swap">
+      <option value="">{{localize "MAUSRITTER.Generator.NoSwap"}}</option>
+      {{#each swaps}}<option value="{{key}}">{{label}}</option>{{/each}}
+    </select>
+  </label>
+
+  <dl>
+    <dt>{{localize "MAUSRITTER.Actor.Character.FIELDS.details.background.label"}}</dt><dd>{{mouse.background}}</dd>
+    <dt>{{localize "MAUSRITTER.Actor.Character.FIELDS.details.birthsign.label"}}</dt><dd>{{mouse.birthsign}}</dd>
+    <dt>{{localize "MAUSRITTER.Actor.Character.FIELDS.details.coat.label"}}</dt><dd>{{mouse.coat}}</dd>
+    <dt>{{localize "MAUSRITTER.Actor.Character.FIELDS.details.look.label"}}</dt><dd>{{mouse.look}}</dd>
+    <dt>{{localize "MAUSRITTER.Generator.Gear"}}</dt><dd>{{#each gear}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</dd>
+  </dl>
+
+  <label>
+    <span>{{localize "MAUSRITTER.Generator.Weapon"}}</span>
+    <select name="weapon">
+      {{#each weapons}}<option value="{{key}}">{{name}}</option>{{/each}}
+    </select>
+  </label>
+
+  {{#if choose.length}}
+    <fieldset>
+      <legend>{{localize "MAUSRITTER.Generator.Extra"}}</legend>
+      {{#each choose}}
+        <label class="radio"><input type="radio" name="extra" value="{{key}}" {{#if @first}}checked{{/if}} /> {{name}}</label>
+      {{/each}}
+    </fieldset>
+  {{/if}}
+</div>

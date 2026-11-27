@@ -1,7 +1,7 @@
 import { ATTACK_DICE, fillSpellTokens, marksUsage, spellOutcome } from "../rules.mjs";
 import { postCard } from "../chat.mjs";
 import { choose, t } from "../dialogs.mjs";
-import { place } from "../inventory.mjs";
+import { place, WIELDABLE } from "../inventory.mjs";
 
 export class MausritterItem extends foundry.documents.Item {
   get inventoryEntry() {
@@ -10,6 +10,7 @@ export class MausritterItem extends foundry.documents.Item {
       size: this.system.size,
       position: this.system.position,
       condition: this.type === "condition",
+      wieldable: WIELDABLE.includes(this.type),
     };
   }
 

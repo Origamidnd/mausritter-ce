@@ -3,20 +3,22 @@
 
 import { MAX_GRIT } from "./rules.mjs";
 
+export const WIELDABLE = ["weapon", "armor"];
+
 export function layoutFor(type, { grit = 0, width = 3, height = 2 } = {}) {
   switch (type) {
+    // Paws and body share one 2×2 area: column 0 is the paws, column 1 the body, so light armour
+    // (off paw + body) and two-handed weapons (both paws) fit as the rules describe.
     case "character":
       return [
-        { key: "paw", cols: 1, rows: 2 },
-        { key: "body", cols: 1, rows: 2 },
+        { key: "carried", cols: 2, rows: 2 },
         { key: "pack", cols: 3, rows: 2 },
         { key: "grit", cols: Math.min(grit, MAX_GRIT), rows: 1, conditionsOnly: true },
       ];
     case "hireling":
       return [
-        { key: "paw", cols: 1, rows: 2 },
-        { key: "body", cols: 1, rows: 2 },
-        { key: "pack", cols: 1, rows: 2 },
+        { key: "carried", cols: 2, rows: 2 },
+        { key: "pack", cols: 2, rows: 1 },
       ];
     case "storage":
       return [{ key: "store", cols: width, rows: height }];
@@ -42,9 +44,13 @@ export function fits(layout, placed, block, { condition = false } = {}) {
   return !placed.some((other) => !self(other) && overlaps(other, block));
 }
 
-export function findFree(layout, placed, { id, w, h, condition = false }) {
-  for (const area of layout) {
-    if (area.conditionsOnly) continue;
+// Weapons and armour try the paws and body first; everything else goes to the pack first.
+export function findFree(layout, placed, { id, w, h, condition = false, wieldable = false }) {
+  const areas = layout.filter((area) => !area.conditionsOnly);
+  const preferred = wieldable
+    ? areas
+    : [...areas.filter((a) => a.key !== "carried"), ...areas.filter((a) => a.key === "carried")];
+  for (const area of preferred) {
     for (const [bw, bh, rotated] of [
       [w, h, false],
       [h, w, true],
@@ -64,7 +70,7 @@ export function findFree(layout, placed, { id, w, h, condition = false }) {
 // Where an item goes: the requested spot if it fits, else its stored spot, else the first free one.
 export function place(layout, placed, entry, target = entry.position) {
   const { w, h } = footprint(entry);
-  const { condition } = entry;
+  const { condition, wieldable } = entry;
   if (target?.area) {
     const block = {
       id: entry.id,
@@ -77,7 +83,12 @@ export function place(layout, placed, entry, target = entry.position) {
     };
     if (fits(layout, placed, block, { condition })) return block;
   }
-  return findFree(layout, placed, { id: entry.id, ...footprint({ size: entry.size }), condition });
+  return findFree(layout, placed, {
+    id: entry.id,
+    ...footprint({ size: entry.size }),
+    condition,
+    wieldable,
+  });
 }
 
 // Places items in order; whatever does not fit ends up in `overflow`: the actor is encumbered.

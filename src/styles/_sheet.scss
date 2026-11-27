@@ -312,6 +312,17 @@
     }
   }
 
+  .column-labels {
+    display: grid;
+    grid-template-columns: repeat(2, var(--mr-cell));
+    gap: var(--mr-gap);
+    margin: -4px 0 4px;
+    text-align: center;
+    font: 700 11px var(--mr-label);
+    letter-spacing: 0.06em;
+    color: var(--mr-faded);
+  }
+
   .area-grid {
     display: grid;
     grid-template-columns: repeat(var(--cols), var(--mr-cell));
@@ -418,6 +429,11 @@
         max-height: 100%;
         border: 0;
         object-fit: contain;
+
+        // Foundry's stock SVG icons are white; turn them into ink on the light card.
+        &[src$=".svg"] {
+          filter: invert(0.85);
+        }
       }
     }
 
@@ -573,4 +589,69 @@
   .details input {
     width: 7em;
   }
+}
+
+/* ---- Character generator ---- */
+.mausritter.generator {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    > span {
+      flex: 0 0 45%;
+      font-weight: bold;
+    }
+  }
+
+  .name-row input {
+    font-size: 18px;
+  }
+
+  .rolled-stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    text-align: center;
+
+    span {
+      display: block;
+      font-size: 12px;
+      opacity: 0.75;
+    }
+
+    strong {
+      font-size: 22px;
+    }
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: 45% 1fr;
+    gap: 2px 8px;
+    margin: 0;
+
+    dt {
+      font-weight: bold;
+    }
+
+    dd {
+      margin: 0;
+    }
+  }
+
+  fieldset {
+    margin: 0;
+  }
+
+  .radio > input {
+    flex: 0 0 auto;
+  }
+}
+
+.mr-create-mouse {
+  flex-basis: 100%;
 }

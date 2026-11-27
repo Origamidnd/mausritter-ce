@@ -7,6 +7,7 @@ import { activateCardButtons, CARD_TEMPLATE } from "./chat.mjs";
 import * as macros from "./macros.mjs";
 import * as actorSheets from "./sheets/actor-sheet.mjs";
 import { MausritterItemSheet } from "./sheets/item-sheet.mjs";
+import { createMouse } from "./apps/generator.mjs";
 
 const TEMPLATES = [CARD_TEMPLATE, "systems/mausritter-ce/templates/actor/card.hbs"];
 
@@ -56,7 +57,7 @@ Hooks.once("init", () => {
 
   registerSheets();
   foundry.applications.handlebars.loadTemplates(TEMPLATES);
-  game.mausritter = { rollSave: macros.rollSave, useItem: macros.useItem };
+  game.mausritter = { rollSave: macros.rollSave, useItem: macros.useItem, createMouse };
 });
 
 Hooks.on("renderChatMessageHTML", activateCardButtons);
@@ -64,4 +65,14 @@ Hooks.on("hotbarDrop", (bar, data, slot) => {
   if (data.type !== "Item") return;
   macros.createItemMacro(data, slot);
   return false;
+});
+
+Hooks.on("renderActorDirectory", (app, html) => {
+  if (!game.user.can("ACTOR_CREATE") || html.querySelector(".mr-create-mouse")) return;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "mr-create-mouse";
+  button.innerHTML = `<i class="fa-solid fa-dice"></i> ${game.i18n.localize("MAUSRITTER.Generator.Title")}`;
+  button.addEventListener("click", () => createMouse());
+  html.querySelector(".header-actions")?.append(button);
 });

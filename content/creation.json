@@ -1,0 +1,805 @@
+{
+ "starting": [
+  "torches",
+  "rations"
+ ],
+ "weapons": [
+  "improvised",
+  "dagger",
+  "needle",
+  "sword",
+  "axe",
+  "hammer",
+  "pickaxe",
+  "spear",
+  "trashhook",
+  "sling",
+  "bow"
+ ],
+ "backgrounds": [
+  {
+   "hp": 1,
+   "pips": 1,
+   "name": {
+    "en": "Test subject",
+    "ru": "Подопытный"
+   },
+   "items": [
+    "spell-magic-missile",
+    "lead-coat"
+   ]
+  },
+  {
+   "hp": 1,
+   "pips": 2,
+   "name": {
+    "en": "Kitchen forager",
+    "ru": "Кухонный добытчик"
+   },
+   "items": [
+    "shield-jerkin",
+    "cookpots"
+   ]
+  },
+  {
+   "hp": 1,
+   "pips": 3,
+   "name": {
+    "en": "Cage dweller",
+    "ru": "Обитатель клетки"
+   },
+   "items": [
+    "spell-be-understood",
+    "bottle-of-milk"
+   ]
+  },
+  {
+   "hp": 1,
+   "pips": 4,
+   "name": {
+    "en": "Hedge witch",
+    "ru": "Ведьма живых изгородей"
+   },
+   "items": [
+    "spell-heal",
+    "incense-stick"
+   ]
+  },
+  {
+   "hp": 1,
+   "pips": 5,
+   "name": {
+    "en": "Leatherworker",
+    "ru": "Кожевник"
+   },
+   "items": [
+    "shield-jerkin",
+    "shears"
+   ]
+  },
+  {
+   "hp": 1,
+   "pips": 6,
+   "name": {
+    "en": "Street tough",
+    "ru": "Уличный громила"
+   },
+   "items": [
+    "dagger",
+    "flask-of-coffee"
+   ]
+  },
+  {
+   "hp": 2,
+   "pips": 1,
+   "name": {
+    "en": "Mendicant priest",
+    "ru": "Нищенствующий жрец"
+   },
+   "items": [
+    "spell-restore",
+    "holy-symbol"
+   ]
+  },
+  {
+   "hp": 2,
+   "pips": 2,
+   "name": {
+    "en": "Beetleherd",
+    "ru": "Пастух жуков"
+   },
+   "items": [
+    "loyal-beetle",
+    "pole"
+   ]
+  },
+  {
+   "hp": 2,
+   "pips": 3,
+   "name": {
+    "en": "Ale brewer",
+    "ru": "Пивовар"
+   },
+   "items": [
+    "drunken-torchbearer",
+    "barrel-of-ale"
+   ]
+  },
+  {
+   "hp": 2,
+   "pips": 4,
+   "name": {
+    "en": "Fishermouse",
+    "ru": "Рыбак"
+   },
+   "items": [
+    "net",
+    "needle"
+   ]
+  },
+  {
+   "hp": 2,
+   "pips": 5,
+   "name": {
+    "en": "Blacksmith",
+    "ru": "Кузнец"
+   },
+   "items": [
+    "hammer",
+    "metal-file"
+   ]
+  },
+  {
+   "hp": 2,
+   "pips": 6,
+   "name": {
+    "en": "Wireworker",
+    "ru": "Проволочник"
+   },
+   "items": [
+    "wire",
+    "electric-lantern"
+   ]
+  },
+  {
+   "hp": 3,
+   "pips": 1,
+   "name": {
+    "en": "Woodcutter",
+    "ru": "Дровосек"
+   },
+   "items": [
+    "axe",
+    "twine"
+   ]
+  },
+  {
+   "hp": 3,
+   "pips": 2,
+   "name": {
+    "en": "Bat cultist",
+    "ru": "Культист летучих мышей"
+   },
+   "items": [
+    "spell-darkness",
+    "bat-teeth"
+   ]
+  },
+  {
+   "hp": 3,
+   "pips": 3,
+   "name": {
+    "en": "Tin miner",
+    "ru": "Оловянный рудокоп"
+   },
+   "items": [
+    "pickaxe",
+    "lantern"
+   ]
+  },
+  {
+   "hp": 3,
+   "pips": 4,
+   "name": {
+    "en": "Trash collector",
+    "ru": "Мусорщик"
+   },
+   "items": [
+    "trashhook",
+    "mirror"
+   ]
+  },
+  {
+   "hp": 3,
+   "pips": 5,
+   "name": {
+    "en": "Wall rover",
+    "ru": "Скиталец по стенам"
+   },
+   "items": [
+    "fishhook",
+    "thread"
+   ]
+  },
+  {
+   "hp": 3,
+   "pips": 6,
+   "name": {
+    "en": "Merchant",
+    "ru": "Торговец"
+   },
+   "items": [
+    "pack-rat",
+    "iou"
+   ]
+  },
+  {
+   "hp": 4,
+   "pips": 1,
+   "name": {
+    "en": "Raft crew",
+    "ru": "Плотогон"
+   },
+   "items": [
+    "hammer",
+    "wooden-spikes"
+   ]
+  },
+  {
+   "hp": 4,
+   "pips": 2,
+   "name": {
+    "en": "Worm wrangler",
+    "ru": "Укротитель червей"
+   },
+   "items": [
+    "pole",
+    "soap"
+   ]
+  },
+  {
+   "hp": 4,
+   "pips": 3,
+   "name": {
+    "en": "Sparrow rider",
+    "ru": "Наездник воробьёв"
+   },
+   "items": [
+    "fishhook",
+    "goggles"
+   ]
+  },
+  {
+   "hp": 4,
+   "pips": 4,
+   "name": {
+    "en": "Sewer guide",
+    "ru": "Проводник по канализации"
+   },
+   "items": [
+    "metal-file",
+    "thread"
+   ]
+  },
+  {
+   "hp": 4,
+   "pips": 5,
+   "name": {
+    "en": "Prison guard",
+    "ru": "Тюремный стражник"
+   },
+   "items": [
+    "chain",
+    "spear"
+   ]
+  },
+  {
+   "hp": 4,
+   "pips": 6,
+   "name": {
+    "en": "Fungus farmer",
+    "ru": "Грибовод"
+   },
+   "items": [
+    "dried-mushroom",
+    "spore-mask"
+   ]
+  },
+  {
+   "hp": 5,
+   "pips": 1,
+   "name": {
+    "en": "Dam builder",
+    "ru": "Строитель запруд"
+   },
+   "items": [
+    "shovel",
+    "wooden-spikes"
+   ]
+  },
+  {
+   "hp": 5,
+   "pips": 2,
+   "name": {
+    "en": "Cartographer",
+    "ru": "Картограф"
+   },
+   "items": [
+    "quill-ink",
+    "compass"
+   ]
+  },
+  {
+   "hp": 5,
+   "pips": 3,
+   "name": {
+    "en": "Trap thief",
+    "ru": "Вор из мышеловок"
+   },
+   "items": [
+    "cheese",
+    "glue"
+   ]
+  },
+  {
+   "hp": 5,
+   "pips": 4,
+   "name": {
+    "en": "Vagabond",
+    "ru": "Бродяга"
+   },
+   "items": [
+    "tent",
+    "treasure-map"
+   ]
+  },
+  {
+   "hp": 5,
+   "pips": 5,
+   "name": {
+    "en": "Grain farmer",
+    "ru": "Хлебопашец"
+   },
+   "items": [
+    "spear",
+    "whistle"
+   ]
+  },
+  {
+   "hp": 5,
+   "pips": 6,
+   "name": {
+    "en": "Message runner",
+    "ru": "Гонец"
+   },
+   "items": [
+    "bedroll",
+    "documents"
+   ]
+  },
+  {
+   "hp": 6,
+   "pips": 1,
+   "name": {
+    "en": "Troubadour",
+    "ru": "Трубадур"
+   },
+   "items": [
+    "musical-instrument",
+    "disguise-kit"
+   ]
+  },
+  {
+   "hp": 6,
+   "pips": 2,
+   "name": {
+    "en": "Gambler",
+    "ru": "Игрок"
+   },
+   "items": [
+    "loaded-dice",
+    "mirror"
+   ]
+  },
+  {
+   "hp": 6,
+   "pips": 3,
+   "name": {
+    "en": "Sap tapper",
+    "ru": "Сборщик сока"
+   },
+   "items": [
+    "bucket",
+    "wooden-spikes"
+   ]
+  },
+  {
+   "hp": 6,
+   "pips": 4,
+   "name": {
+    "en": "Bee keeper",
+    "ru": "Пчеловод"
+   },
+   "items": [
+    "honey",
+    "net"
+   ]
+  },
+  {
+   "hp": 6,
+   "pips": 5,
+   "name": {
+    "en": "Librarian",
+    "ru": "Библиотекарь"
+   },
+   "items": [
+    "obscure-book",
+    "quill-ink"
+   ]
+  },
+  {
+   "hp": 6,
+   "pips": 6,
+   "name": {
+    "en": "Pauper noblemouse",
+    "ru": "Обедневший дворянин"
+   },
+   "items": [
+    "felt-hat",
+    "perfume"
+   ]
+  }
+ ],
+ "birthsigns": [
+  {
+   "en": "Star — brave / reckless",
+   "ru": "Звезда — храбрый / безрассудный"
+  },
+  {
+   "en": "Wheel — industrious / unimaginative",
+   "ru": "Колесо — трудолюбивый / лишённый воображения"
+  },
+  {
+   "en": "Acorn — inquisitive / stubborn",
+   "ru": "Жёлудь — любознательный / упрямый"
+  },
+  {
+   "en": "Storm — generous / wrathful",
+   "ru": "Буря — щедрый / гневливый"
+  },
+  {
+   "en": "Moon — wise / mysterious",
+   "ru": "Луна — мудрый / загадочный"
+  },
+  {
+   "en": "Mother — nurturing / worrying",
+   "ru": "Мать — заботливый / тревожный"
+  }
+ ],
+ "coat": {
+  "colors": [
+   {
+    "en": "chocolate",
+    "ru": "шоколадный"
+   },
+   {
+    "en": "black",
+    "ru": "чёрный"
+   },
+   {
+    "en": "white",
+    "ru": "белый"
+   },
+   {
+    "en": "tan",
+    "ru": "рыжевато-коричневый"
+   },
+   {
+    "en": "grey",
+    "ru": "серый"
+   },
+   {
+    "en": "blue",
+    "ru": "голубой"
+   }
+  ],
+  "patterns": [
+   {
+    "en": "solid",
+    "ru": "однотонный"
+   },
+   {
+    "en": "brindle",
+    "ru": "тигровый"
+   },
+   {
+    "en": "patchy",
+    "ru": "пятнистый"
+   },
+   {
+    "en": "banded",
+    "ru": "полосатый"
+   },
+   {
+    "en": "marbled",
+    "ru": "мраморный"
+   },
+   {
+    "en": "flecked",
+    "ru": "крапчатый"
+   }
+  ]
+ },
+ "details": [
+  {
+   "en": "Scarred body",
+   "ru": "Шрамы по всему телу"
+  },
+  {
+   "en": "Corpulent body",
+   "ru": "Тучное тело"
+  },
+  {
+   "en": "Skeletal body",
+   "ru": "Тощее тело"
+  },
+  {
+   "en": "Willowy body",
+   "ru": "Гибкое тело"
+  },
+  {
+   "en": "Tiny body",
+   "ru": "Крошечное тело"
+  },
+  {
+   "en": "Massive body",
+   "ru": "Огромное тело"
+  },
+  {
+   "en": "War paint",
+   "ru": "Боевая раскраска"
+  },
+  {
+   "en": "Foreign clothes",
+   "ru": "Чужеземная одежда"
+  },
+  {
+   "en": "Elegant clothes",
+   "ru": "Изысканная одежда"
+  },
+  {
+   "en": "Patched clothes",
+   "ru": "Залатанная одежда"
+  },
+  {
+   "en": "Fashionable clothes",
+   "ru": "Модная одежда"
+  },
+  {
+   "en": "Unwashed clothes",
+   "ru": "Нестираная одежда"
+  },
+  {
+   "en": "Missing ear",
+   "ru": "Нет одного уха"
+  },
+  {
+   "en": "Lumpy face",
+   "ru": "Шишковатая морда"
+  },
+  {
+   "en": "Beautiful face",
+   "ru": "Красивая морда"
+  },
+  {
+   "en": "Round face",
+   "ru": "Круглая морда"
+  },
+  {
+   "en": "Delicate face",
+   "ru": "Тонкая морда"
+  },
+  {
+   "en": "Elongated face",
+   "ru": "Вытянутая морда"
+  },
+  {
+   "en": "Groomed fur",
+   "ru": "Ухоженный мех"
+  },
+  {
+   "en": "Dreadlocks",
+   "ru": "Мех в дредах"
+  },
+  {
+   "en": "Dyed fur",
+   "ru": "Крашеный мех"
+  },
+  {
+   "en": "Shaved fur",
+   "ru": "Выбритый мех"
+  },
+  {
+   "en": "Frizzy fur",
+   "ru": "Курчавый мех"
+  },
+  {
+   "en": "Silky fur",
+   "ru": "Шелковистый мех"
+  },
+  {
+   "en": "Night black eyes",
+   "ru": "Чёрные как ночь глаза"
+  },
+  {
+   "en": "Eye patch",
+   "ru": "Повязка на глазу"
+  },
+  {
+   "en": "Blood red eyes",
+   "ru": "Кроваво-красные глаза"
+  },
+  {
+   "en": "Wise eyes",
+   "ru": "Мудрые глаза"
+  },
+  {
+   "en": "Sharp eyes",
+   "ru": "Острый взгляд"
+  },
+  {
+   "en": "Luminous eyes",
+   "ru": "Светящиеся глаза"
+  },
+  {
+   "en": "Cropped tail",
+   "ru": "Обрубленный хвост"
+  },
+  {
+   "en": "Whip-like tail",
+   "ru": "Хвост как хлыст"
+  },
+  {
+   "en": "Tufted tail",
+   "ru": "Хвост с кисточкой"
+  },
+  {
+   "en": "Stubby tail",
+   "ru": "Короткий хвост"
+  },
+  {
+   "en": "Prehensile tail",
+   "ru": "Цепкий хвост"
+  },
+  {
+   "en": "Curly tail",
+   "ru": "Завитый хвост"
+  }
+ ],
+ "names": {
+  "first": {
+   "en": [
+    "Ash",
+    "Barley",
+    "Bramble",
+    "Burdock",
+    "Clover",
+    "Dandelion",
+    "Elder",
+    "Fennel",
+    "Hazel",
+    "Juniper",
+    "Larch",
+    "Linden",
+    "Maple",
+    "Mallow",
+    "Nettle",
+    "Oakley",
+    "Pip",
+    "Poppy",
+    "Rowan",
+    "Rue",
+    "Sage",
+    "Sorrel",
+    "Tansy",
+    "Teasel",
+    "Thistle",
+    "Thyme",
+    "Vetch",
+    "Willow",
+    "Yarrow",
+    "Wren",
+    "Moss",
+    "Fern",
+    "Acorn",
+    "Chestnut",
+    "Hawthorn",
+    "Bryony"
+   ],
+   "ru": [
+    "Ольха",
+    "Ячменька",
+    "Ежевичка",
+    "Лопушок",
+    "Клевер",
+    "Одуванчик",
+    "Бузина",
+    "Укропка",
+    "Орешек",
+    "Можжевелка",
+    "Лиственница",
+    "Липка",
+    "Клёник",
+    "Мальва",
+    "Крапивка",
+    "Дубок",
+    "Зёрнышко",
+    "Маковка",
+    "Рябинка",
+    "Рута",
+    "Шалфей",
+    "Щавелька",
+    "Пижма",
+    "Ворсянка",
+    "Чертополох",
+    "Тимьян",
+    "Вика",
+    "Ивушка",
+    "Тысячелистник",
+    "Пеночка",
+    "Мох",
+    "Папоротник",
+    "Жёлудь",
+    "Каштан",
+    "Боярышник",
+    "Бриония"
+   ]
+  },
+  "family": {
+   "en": [
+    "Alderhollow",
+    "Barleybrook",
+    "Brambleford",
+    "Burrowell",
+    "Cheesewright",
+    "Crumbwick",
+    "Dewbottom",
+    "Fernhill",
+    "Hedgerow",
+    "Mossbank",
+    "Nettlecombe",
+    "Oakroot",
+    "Puddleby",
+    "Rootwhistle",
+    "Seedfield",
+    "Stonewall",
+    "Thimbleby",
+    "Tuftfoot",
+    "Underbough",
+    "Whiskerley"
+   ],
+   "ru": [
+    "Ольховка",
+    "Ячменный Ручей",
+    "Ежевичный Брод",
+    "Норушкин",
+    "Сыроделов",
+    "Крошкин",
+    "Росинкин",
+    "Папоротников",
+    "Живоизгородов",
+    "Мшистый Берег",
+    "Крапивин",
+    "Дубовый Корень",
+    "Лужицын",
+    "Корнесвист",
+    "Зерновой",
+    "Каменная Стена",
+    "Напёрсткин",
+    "Хохолков",
+    "Подветвин",
+    "Усатов"
+   ]
+  }
+ }
+}
