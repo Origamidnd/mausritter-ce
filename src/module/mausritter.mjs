@@ -9,6 +9,7 @@ import * as actorSheets from "./sheets/actor-sheet.mjs";
 import { MausritterItemSheet } from "./sheets/item-sheet.mjs";
 import { createMouse } from "./apps/generator.mjs";
 import { contentLanguage } from "./content.mjs";
+import { migrateWorld, registerMigrationSetting } from "./world-migration.mjs";
 
 const TEMPLATES = [CARD_TEMPLATE, "systems/mausritter-ce/templates/actor/card.hbs"];
 
@@ -57,10 +58,12 @@ Hooks.once("init", () => {
   });
 
   registerSheets();
+  registerMigrationSetting();
   foundry.applications.handlebars.loadTemplates(TEMPLATES);
   game.mausritter = { rollSave: macros.rollSave, useItem: macros.useItem, createMouse };
 });
 
+Hooks.once("ready", migrateWorld);
 Hooks.on("renderChatMessageHTML", activateCardButtons);
 Hooks.on("hotbarDrop", (bar, data, slot) => {
   if (data.type !== "Item") return;

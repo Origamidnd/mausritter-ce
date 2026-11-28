@@ -1,7 +1,7 @@
 import { ATTACK_DICE, fillSpellTokens, marksUsage, spellOutcome } from "../rules.mjs";
 import { postCard } from "../chat.mjs";
 import { choose, t } from "../dialogs.mjs";
-import { place, WIELDABLE } from "../inventory.mjs";
+import { place, positionOf, WIELDABLE } from "../inventory.mjs";
 
 export class MausritterItem extends foundry.documents.Item {
   get inventoryEntry() {
@@ -25,8 +25,7 @@ export class MausritterItem extends foundry.documents.Item {
       const block = place(layout, placed, item.inventoryEntry);
       if (!block) continue;
       placed.push(block);
-      const { area, x, y, rotated } = block;
-      item.updateSource({ "system.position": { area, x, y, rotated } });
+      item.updateSource({ "system.position": positionOf(block) });
     }
   }
 

@@ -1,6 +1,6 @@
-import { contentLanguage, itemData, localized } from "../content.mjs";
+import { contentLanguage, itemData, loadData, localized } from "../content.mjs";
 import { rollMouse, swapStats } from "../generator.mjs";
-import { arrange, layoutFor, WIELDABLE } from "../inventory.mjs";
+import { arrange, layoutFor, positionOf, WIELDABLE } from "../inventory.mjs";
 import { STATS } from "../rules.mjs";
 import { t } from "../dialogs.mjs";
 
@@ -12,22 +12,9 @@ const TEMPLATE = "systems/mausritter-ce/templates/apps/generator.hbs";
 const roll = (sides) => Math.ceil(CONFIG.Dice.randomUniform() * sides);
 const SWAPS = STATS.flatMap((a, i) => STATS.slice(i + 1).map((b) => `${a}-${b}`));
 
-let content;
-function loadContent() {
-  content ??= Promise.all(
-    ["creation", "items"].map((name) =>
-      foundry.utils.fetchJsonWithTimeout(`systems/mausritter-ce/data/${name}.json`),
-    ),
-  )
-    .then(([creation, items]) => ({
-      creation,
-      items: new Map(items.map((item) => [item.key, item])),
-    }))
-    .catch((error) => {
-      content = undefined;
-      throw error;
-    });
-  return content;
+async function loadContent() {
+  const [creation, items] = await Promise.all([loadData("creation"), loadData("items")]);
+  return { creation, items: new Map(items.map((item) => [item.key, item])) };
 }
 
 function contentItem(items, key) {
@@ -84,8 +71,7 @@ function startingItems(keys, items, lang) {
     wieldable: WIELDABLE.includes(item.type),
   }));
   const { placed } = arrange(layoutFor("character"), entries);
-  for (const { id, area, x, y, rotated } of placed)
-    data[id].system.position = { area, x, y, rotated };
+  for (const block of placed) data[block.id].system.position = positionOf(block);
   return data;
 }
 

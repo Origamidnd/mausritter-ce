@@ -360,6 +360,11 @@
       "Gear": "Gear",
       "Weapon": "Weapon of your choice",
       "Extra": "Pick one extra item"
+    },
+    "Migration": {
+      "Start": "Updating world data for Mausritter CE. Keep the world open until it finishes.",
+      "Done": "World data updated for Mausritter CE.",
+      "Failed": "Some world data could not be updated ({count}). The browser console has the details."
     }
   }
 }

@@ -123,3 +123,35 @@ describe("gritForLevel", () => {
     expect([1, 2, 3, 4, 5, 9].map(gritForLevel)).toEqual([0, 1, 2, 2, 3, 3]);
   });
 });
+
+describe("legacy references", () => {
+  it("recognises paths into the old system folder only", () => {
+    expect(m.isLegacyPath("systems/mausritter/images/icons/Sword.png")).toBe(true);
+    expect(m.isLegacyPath("systems/mausritter-ce/assets/items/sword.webp")).toBe(false);
+    expect(m.isLegacyPath(null)).toBe(false);
+  });
+
+  it("detects sheets registered by the old system", () => {
+    expect(m.legacySheet({ core: { sheetClass: "mausritter.MausritterActorSheet" } })).toBe(true);
+    expect(m.legacySheet({ core: { sheetClass: "mausritter-ce.CharacterSheet" } })).toBe(false);
+    expect(m.legacySheet({})).toBe(false);
+  });
+});
+
+describe("token deltas", () => {
+  it("lays the legacy delta values over the current ones", () => {
+    const source = {
+      hp: { value: 9, max: 9 },
+      stats: { str: { value: 5, max: 10 }, strength: { value: 3 } },
+      health: { value: 2 },
+    };
+    m.migrateActor(source);
+    expect(source).toEqual({ hp: { value: 2, max: 9 }, stats: { str: { value: 3, max: 10 } } });
+  });
+
+  it("keeps only the halves a partial legacy delta stores", () => {
+    const source = { health: { value: 2 }, stats: { will: { value: 4 } }, level: { xp: 50 } };
+    m.migrateActor(source);
+    expect(source).toEqual({ hp: { value: 2 }, stats: { wil: { value: 4 } }, xp: 50 });
+  });
+});

@@ -1,6 +1,6 @@
 // Turns entries from content/*.json into Foundry document data, in the reader's language.
 
-const DEFAULT_IMG = {
+export const DEFAULT_IMG = {
   weapon: "icons/svg/sword.svg",
   armor: "icons/svg/shield.svg",
   spell: "icons/svg/book.svg",
@@ -8,6 +8,18 @@ const DEFAULT_IMG = {
   condition: "icons/svg/aura.svg",
   item: "icons/svg/item-bag.svg",
 };
+
+const loaded = new Map();
+
+// Fetches a file from the system's data folder once; a failed fetch is tried again next call.
+export function loadData(name) {
+  if (!loaded.has(name)) {
+    const request = foundry.utils.fetchJsonWithTimeout(`systems/mausritter-ce/data/${name}.json`);
+    request.catch(() => loaded.delete(name));
+    loaded.set(name, request);
+  }
+  return loaded.get(name);
+}
 
 export const localized = (text, lang) => (text ? (text[lang] ?? text.en) : "");
 

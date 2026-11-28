@@ -17,11 +17,21 @@ const toNumber = (value, fallback = 0) => {
   return Number.isFinite(n) ? n : fallback;
 };
 
-const pair = (old) => ({ value: toNumber(old?.value), max: toNumber(old?.max) });
+// Token deltas store only what changed, so a half missing from the legacy pair stays missing.
+const pair = (old) =>
+  Object.fromEntries(
+    ["value", "max"].filter((k) => old?.[k] !== undefined).map((k) => [k, toNumber(old[k])]),
+  );
 
 const dieSize = (die) => Number(/d(\d+)/i.exec(die)?.[1] ?? 0);
 
 const isObject = (value) => typeof value === "object" && value !== null;
+
+// Legacy art lived in the old system's folder, which is gone once the world switches systems.
+export const isLegacyPath = (path) =>
+  typeof path === "string" && path.startsWith("systems/mausritter/");
+
+export const legacySheet = (flags) => !!flags?.core?.sheetClass?.startsWith("mausritter.");
 
 function takeDescription(source) {
   const description = source.description;
@@ -30,21 +40,25 @@ function takeDescription(source) {
   return description;
 }
 
+// A synthetic token actor merges a legacy delta over an already migrated base actor, so legacy
+// values are laid over current ones instead of being skipped.
 export function migrateActor(source) {
   if (source.health) {
-    source.hp ??= pair(source.health);
+    source.hp = { ...source.hp, ...pair(source.health) };
     delete source.health;
   }
   const stats = source.stats;
   if (stats) {
     for (const [legacy, key] of Object.entries(LEGACY_STATS)) {
-      if (legacy in stats) stats[key] = pair(stats[legacy]);
+      if (legacy in stats) stats[key] = { ...stats[key], ...pair(stats[legacy]) };
       delete stats[legacy];
     }
   }
   if (isObject(source.level)) {
-    source.xp ??= toNumber(source.level.xp);
-    source.level = toNumber(source.level.value, 1);
+    const { value, xp } = source.level;
+    delete source.level;
+    if (xp !== undefined) source.xp = toNumber(xp);
+    if (value !== undefined) source.level = toNumber(value, 1);
   }
 }
 

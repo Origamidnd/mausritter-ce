@@ -104,6 +104,8 @@ export function place(layout, placed, entry, target = entry.position) {
   });
 }
 
+export const positionOf = ({ area, x, y, rotated }) => ({ area, x, y, rotated });
+
 // Places items in order; whatever does not fit ends up in `overflow`: the actor is encumbered.
 export function arrange(layout, items) {
   const placed = [];
