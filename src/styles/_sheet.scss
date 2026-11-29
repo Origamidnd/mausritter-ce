@@ -1,6 +1,7 @@
 @mixin bare-button {
   width: auto;
   height: auto;
+  min-height: 0;
   margin: 0;
   padding: 0;
   border: 0;
@@ -450,7 +451,7 @@
       display: -webkit-box;
       max-height: 2.2em;
       overflow: hidden;
-      font: 15px/1.08 var(--mr-display);
+      font: 14px/1.05 var(--mr-display);
       text-align: left;
       -webkit-box-orient: vertical;
       -webkit-line-clamp: 2;
@@ -460,15 +461,18 @@
       }
     }
 
+    // The damage or armour box sits beside the drawing, not over it: a one-cell card is too
+    // small for the two to overlap.
     .art {
-      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 3px;
       min-height: 0;
       overflow: hidden;
 
       img {
-        position: absolute;
-        inset: 0;
-        width: 100%;
+        flex: 1;
+        min-width: 0;
         height: 100%;
         border: 0;
         object-fit: contain;
@@ -485,11 +489,8 @@
     }
 
     .stat-box {
-      position: absolute;
-      top: 0;
-      right: 0;
-      z-index: 1;
-      padding: 0 5px;
+      flex: none;
+      padding: 0 4px;
       border: 1.5px solid var(--mr-ink);
       border-radius: 5px;
       background: #fff;
@@ -501,11 +502,13 @@
     }
 
     .foot {
+      display: -webkit-box;
       overflow: hidden;
-      font-size: 11px;
+      font-size: 10px;
+      line-height: 1.1;
       color: var(--mr-soft);
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
     }
 
     &.spell .title::before {
@@ -518,19 +521,15 @@
       .effect {
         display: -webkit-box;
         overflow: hidden;
-        font-size: 11.5px;
-        line-height: 1.25;
+        font-size: 11px;
+        line-height: 1.2;
         -webkit-box-orient: vertical;
-        -webkit-line-clamp: 3;
+        -webkit-line-clamp: 4;
       }
 
       .clear {
         font-size: 11px;
         line-height: 1.2;
-
-        b {
-          display: block;
-        }
       }
     }
 
@@ -562,14 +561,14 @@
 
   .usage-dots {
     display: flex;
-    min-height: 22px;
+    min-height: 20px;
     margin-left: -5px;
 
     .dot {
       display: grid;
       place-items: center;
       width: 22px;
-      height: 22px;
+      height: 20px;
       cursor: pointer;
 
       &::before {

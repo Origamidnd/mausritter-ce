@@ -9,8 +9,8 @@
   </div>
   <button type="button" class="title" data-action="useItem" data-tooltip="{{name}}">{{name}}</button>
   {{#if (eq type "condition")}}
-    <div class="effect">{{effect}}</div>
-    {{#if clear}}<div class="clear"><b>{{localize "MAUSRITTER.Item.Condition.FIELDS.clear.label"}}:</b> {{clear}}</div>{{/if}}
+    <div class="effect" data-tooltip="{{effect}}">{{effect}}</div>
+    {{#if clear}}<div class="clear"><b>{{localize "MAUSRITTER.Sheet.Clear"}}:</b> {{clear}}</div>{{/if}}
   {{else}}
     <span class="usage-dots" data-tooltip="MAUSRITTER.Sheet.UsageHint">
       {{#each dots}}<button type="button" class="dot {{#if this}}marked{{/if}}" data-action="markUsage"

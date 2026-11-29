@@ -337,6 +337,7 @@
     },
     "Sheet": {
       "Label": "Mausritter CE sheet",
+      "Clear": "Clear",
       "AddItem": "Add item",
       "Xp": "XP",
       "Hp": "Hit Protection",
