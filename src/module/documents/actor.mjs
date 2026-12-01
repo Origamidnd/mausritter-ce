@@ -2,6 +2,7 @@ import { SAVE_FORMULAS, splitDamage } from "../rules.mjs";
 import { arrange, layoutFor } from "../inventory.mjs";
 import { postCard } from "../chat.mjs";
 import { choose, t } from "../dialogs.mjs";
+import { contentLanguage, itemData, loadData } from "../content.mjs";
 
 const statName = (stat) => t(`MAUSRITTER.Stat.${stat}.long`);
 
@@ -86,9 +87,9 @@ export class MausritterActor extends foundry.documents.Actor {
   }
 
   async addCondition(key) {
-    await this.createEmbeddedDocuments("Item", [
-      { name: t(`MAUSRITTER.Condition.${key}`), type: "condition", img: "icons/svg/aura.svg" },
-    ]);
+    const conditions = await loadData("conditions");
+    const entry = conditions.find((condition) => condition.key === key);
+    await this.createEmbeddedDocuments("Item", [itemData(entry, contentLanguage(game.i18n.lang))]);
   }
 
   async rest(kind) {

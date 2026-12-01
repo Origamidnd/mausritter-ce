@@ -295,13 +295,6 @@
       "SelectTokens": "Select one or more tokens first",
       "ItemMissing": "Item not found"
     },
-    "Condition": {
-      "exhausted": "Exhausted",
-      "frightened": "Frightened",
-      "hungry": "Hungry",
-      "injured": "Injured",
-      "drained": "Drained"
-    },
     "Tab": {
       "inventory": "Inventory",
       "notes": "Notes",
@@ -344,6 +337,7 @@
       "Grit": "Grit",
       "Rotate": "Rotate",
       "Edit": "Edit",
+      "Name": "Name",
       "Delete": "Delete",
       "DeleteConfirm": "Delete {item}?",
       "UsageHint": "Click to mark usage, right-click to clear",
