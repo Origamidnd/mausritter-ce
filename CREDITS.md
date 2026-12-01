@@ -16,7 +16,8 @@ Rules text in the compendiums comes from the Mausritter System Reference Documen
 Russian text is our own translation of the SRD. Mouse name tables are our own.
 
 Item card art (`assets/items/`) is by Isaac Williams, taken from the official Mausritter
-"Item & Condition cards", used as the Mausritter Third Party Licence allows for item card art.
+"Item & Condition cards" (https://mausritter.com/#resources), which Losing Games releases under
+CC BY 4.0; the Mausritter Third Party Licence also allows item card art.
 
 ## Fonts
 

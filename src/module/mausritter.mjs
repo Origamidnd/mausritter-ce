@@ -10,6 +10,7 @@ import { MausritterItemSheet } from "./sheets/item-sheet.mjs";
 import { createMouse } from "./apps/generator.mjs";
 import { contentLanguage } from "./content.mjs";
 import { migrateWorld, registerMigrationSetting } from "./world-migration.mjs";
+import { registerTests } from "./quench.mjs";
 
 const TEMPLATES = [CARD_TEMPLATE, "systems/mausritter-ce/templates/actor/card.hbs"];
 
@@ -64,6 +65,7 @@ Hooks.once("init", () => {
 });
 
 Hooks.once("ready", migrateWorld);
+Hooks.once("quenchReady", registerTests);
 Hooks.on("renderChatMessageHTML", activateCardButtons);
 Hooks.on("hotbarDrop", (bar, data, slot) => {
   if (data.type !== "Item") return;
