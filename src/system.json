@@ -12,6 +12,11 @@
       "name": "Origamidnd"
     }
   ],
+  "url": "https://github.com/Origamidnd/mausritter-ce",
+  "bugs": "https://github.com/Origamidnd/mausritter-ce/issues",
+  "readme": "https://github.com/Origamidnd/mausritter-ce#readme",
+  "license": "LICENSE",
+  "manifest": "https://github.com/Origamidnd/mausritter-ce/releases/latest/download/system.json",
   "esmodules": ["module/mausritter.mjs"],
   "styles": ["css/mausritter.css"],
   "languages": [

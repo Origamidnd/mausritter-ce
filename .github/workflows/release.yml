@@ -1,0 +1,41 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+      - name: Check the tag matches system.json
+        run: |
+          version=$(node -p 'require("./src/system.json").version')
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match system.json version $version"
+            exit 1
+          fi
+
+      - name: Pack
+        run: cd dist/mausritter-ce && zip -qr ../mausritter-ce.zip .
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            dist/mausritter-ce.zip dist/mausritter-ce/system.json \
+            --title "$GITHUB_REF_NAME" --generate-notes

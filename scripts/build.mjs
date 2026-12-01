@@ -16,12 +16,14 @@ for (const dir of ["module", "templates", "lang", "assets"]) {
   if (existsSync(from)) await cp(from, path.join(out, dir), { recursive: true });
 }
 const manifest = JSON.parse(await readFile(path.join(root, "src", "system.json"), "utf8"));
+// The release workflow publishes the archive under the tag v<version>.
+const download = `${manifest.url}/releases/download/v${manifest.version}/mausritter-ce.zip`;
 await writeFile(
   path.join(out, "system.json"),
-  JSON.stringify({ ...manifest, ...manifestPacks() }, null, 2),
+  JSON.stringify({ ...manifest, download, ...manifestPacks() }, null, 2),
 );
 await cp(path.join(root, "content"), path.join(out, "data"), { recursive: true });
-await cp(path.join(root, "CREDITS.md"), path.join(out, "CREDITS.md"));
+for (const file of ["CREDITS.md", "LICENSE"]) await cp(path.join(root, file), path.join(out, file));
 
 const FONTS = {
   overpass: ["latin-400", "cyrillic-400", "latin-600", "cyrillic-600", "latin-700", "cyrillic-700"],
