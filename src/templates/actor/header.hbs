@@ -2,7 +2,7 @@
   <header class="head">
     <div class="portrait-col">
       <img class="portrait" src="{{actor.img}}" alt="" data-action="editImage" data-edit="img" />
-      {{#if system.hp}}
+      {{#if (and system.hp (not limited))}}
         <div class="box hp {{#if hurt}}hurt{{/if}}">
           <span class="key">{{localize "MAUSRITTER.Sheet.Hp"}}</span>
           <input class="val" type="number" name="system.hp.value" value="{{system.hp.value}}" min="0"
@@ -15,21 +15,23 @@
 
     <div class="identity">
       <input class="name" type="text" name="name" value="{{actor.name}}" aria-label="{{localize 'MAUSRITTER.Sheet.Name'}}" />
-      <dl class="ledger">
-        {{#each ledger}}
-          <dt>{{label}}</dt>
-          <dd>
-            {{#if multiline}}
-              <textarea name="{{name}}" rows="2">{{value}}</textarea>
-            {{else}}
-              <input type="{{type}}" name="{{name}}" value="{{value}}" {{#if min}}min="{{min}}"{{/if}} />
-            {{/if}}
-          </dd>
-        {{/each}}
-      </dl>
+      {{#unless limited}}
+        <dl class="ledger">
+          {{#each ledger}}
+            <dt>{{label}}</dt>
+            <dd>
+              {{#if multiline}}
+                <textarea name="{{name}}" rows="2">{{value}}</textarea>
+              {{else}}
+                <input type="{{type}}" name="{{name}}" value="{{value}}" {{#if min}}min="{{min}}"{{/if}} />
+              {{/if}}
+            </dd>
+          {{/each}}
+        </dl>
+      {{/unless}}
     </div>
 
-    {{#if system.level}}
+    {{#if (and system.level (not limited))}}
       <div class="rank">
         <span class="label">{{localize "MAUSRITTER.Actor.Character.FIELDS.level.label"}}</span>
         <input class="lvl" type="number" name="system.level" value="{{system.level}}" min="1" />
@@ -42,7 +44,7 @@
     {{/if}}
   </header>
 
-  {{#if boxes.length}}
+  {{#if (and boxes.length (not limited))}}
     <section class="stats">
       {{#each boxes}}
         <div class="box">

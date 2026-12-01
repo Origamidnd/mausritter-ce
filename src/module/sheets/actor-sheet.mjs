@@ -134,7 +134,14 @@ export class MausritterActorSheet extends HandlebarsApplicationMixin(ActorSheetV
       nextLevelXp: system.level
         ? xpForLevel(system.level + 1).toLocaleString(game.i18n.lang)
         : null,
+      limited: actor.limited,
     });
+  }
+
+  // Limited permission shows who the actor is, not their stats or gear.
+  _configureRenderParts(options) {
+    const parts = super._configureRenderParts(options);
+    return this.actor.limited ? { header: parts.header } : parts;
   }
 
   async _preparePartContext(partId, context, options) {
